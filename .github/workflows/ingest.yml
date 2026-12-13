@@ -10,6 +10,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: bank-data
   cancel-in-progress: false
@@ -26,3 +27,8 @@ jobs:
           node-version: 20
       - name: 새 파일 넣기·검수 결과 반영 (항상 최신 main 위에서, 겹치면 다시)
         run: bash tools/publish.sh "편지함 반영 ($(TZ=Asia/Seoul date +'%m-%d %H:%M'))" node tools/ingest.mjs
+      - name: 검수 대기 목록을 이슈에 올리기 (Gemini 가 읽어요)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/review-issue.mjs
