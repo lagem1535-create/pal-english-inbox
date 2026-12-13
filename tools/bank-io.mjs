@@ -69,6 +69,8 @@ export function problems(q) {
   else {
     if (new Set(q.c.map((x) => x.trim().toLowerCase())).size !== q.c.length) e.push('c-dup');
     if (!Number.isInteger(q.a) || q.a < 0 || q.a >= q.c.length) e.push('a');
+    // x: 정답으로 같이 인정하는 보기 번호(복수 정답, 없어도 돼요). 정답과 겹치지 않게, 오답이 하나는 남게 최대 2개까지
+    if (q.x !== undefined && (!Array.isArray(q.x) || !q.x.length || q.x.length > 2 || q.x.length > q.c.length - 2 || new Set(q.x).size !== q.x.length || q.x.some((i) => !Number.isInteger(i) || i < 0 || i >= q.c.length || i === q.a))) e.push('x');
   }
   if ((q.ty === 'vocab' || (q.ty === 'grammar' && q.tp !== 'g-basic')) && !String(q.s).includes('_____')) e.push('blank');
   if ((q.ty === 'reading' || q.ty === 'listening') && (typeof q.p !== 'string' || q.p.length < 60 || q.p.length > 3600)) e.push('p');
