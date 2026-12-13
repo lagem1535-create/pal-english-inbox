@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During the school history festival, Daniel volunteered to guide visitors through the local museum exhibit. At first, he worried that nobody would listen to his explanation about nineteenth-century farming tools. When a group of sixth graders stopped by a wooden plow, Daniel asked how heavy they thought it might be. Several students guessed wildly, which broke the ice right away. Daniel then showed how farmers used draft animals to pull the plow through tough soil. By the end of the afternoon, visitors were asking thoughtful questions about how daily life had changed over two hundred years. Daniel left feeling proud that he had turned dry facts into an engaging story.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Daniel made a history exhibit interesting for visitors",
+          "Farming tools were banned from the school festival",
+          "Daniel disliked talking to younger students",
+          "The museum closed early in the morning"
+        ],
+        "a": 0,
+        "why": "대니얼이 질문을 던져 분위기를 풀고 농기구 이야기를 흥미롭게 풀어내며 보람을 느꼈다는 내용이 핵심입니다."
+      },
+      {
+        "s": "How did Daniel first get the sixth graders' attention?",
+        "c": [
+          "By asking them to guess the plow's weight",
+          "By handing out printed tests",
+          "By ringing a loud bell",
+          "By turning off the exhibit lights"
+        ],
+        "a": 0,
+        "why": "지문의 'Daniel asked how heavy they thought it might be. Several students guessed wildly, which broke the ice right away.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What does 'broke the ice' mean in this context?",
+        "c": [
+          "Eased initial awkwardness and started friendly interaction",
+          "Melted frozen water on the floor",
+          "Canceled the festival schedule",
+          "Damaged a glass display"
+        ],
+        "a": 0,
+        "why": "처음 어색한 분위기를 깨고 자연스럽게 대화가 이어지도록 만들었다는 뜻입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Many teenagers choose part-time weekend jobs or volunteer roles to explore future careers. Working at a bookstore, bakery, or community center helps students see what daily tasks really look like behind the scenes. It also builds practical skills such as managing time, speaking politely with customers, and solving small problems calmly. However, taking on too many hours can cut into sleep and schoolwork. Experts suggest starting with just a few hours a week so students can balance responsibilities without feeling overwhelmed. Exploring a field early gives helpful clues about what you enjoy—and what you might prefer to avoid.",
+    "qs": [
+      {
+        "s": "Why is the passage written?",
+        "c": [
+          "To explain both the benefits and limits of teen work or volunteering",
+          "To argue that teenagers should quit school",
+          "To advertise a specific bookstore chain",
+          "To compare winter and summer vacations"
+        ],
+        "a": 0,
+        "why": "직업 탐색과 실용 기술 습득 같은 장점과 함께 과도한 시간 투입의 부작용 및 균형 조절 조언을 함께 다루고 있습니다."
+      },
+      {
+        "s": "What problem can happen if students work too many hours?",
+        "c": [
+          "It can reduce sleep and hurt schoolwork",
+          "It guarantees a promotion immediately",
+          "It removes the need for rest",
+          "It makes schedules disappear"
+        ],
+        "a": 0,
+        "why": "지문의 'However, taking on too many hours can cut into sleep and schoolwork.'에서 직접 확인할 수 있습니다."
+      },
+      {
+        "s": "What do experts recommend for beginners?",
+        "c": [
+          "Starting with only a few hours per week",
+          "Working full-time every weekday",
+          "Ignoring school assignments",
+          "Avoiding all contact with people"
+        ],
+        "a": 0,
+        "why": "지문의 'Experts suggest starting with just a few hours a week so students can balance responsibilities without feeling overwhelmed.'에서 확인됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Chloe: Have you picked a destination for our family spring trip yet, Minho?\nMinho: Mom wants to visit Gyeongju for historic sites, while Dad hopes to hike near the coast.\nChloe: Both sound great! How about spending two days in Gyeongju and one day by the sea?\nMinho: That could work if the drive between them isn't too long.\nChloe: Let's check the map and train times tonight so we don't spend half the trip in the car.\nMinho: Good idea. I'll look up local food spots near both places, too.",
+    "qs": [
+      {
+        "s": "What is Minho's dad interested in doing?",
+        "c": [
+          "Hiking near the coast",
+          "Visiting a theme park",
+          "Shopping at a night market",
+          "Taking a cooking class"
+        ],
+        "a": 0,
+        "why": "민호의 첫 대사 'while Dad hopes to hike near the coast.'에서 아버지가 해안가 근처 하이킹을 바란다는 것을 알 수 있습니다."
+      },
+      {
+        "s": "What does Chloe suggest for the trip schedule?",
+        "c": [
+          "Two days in Gyeongju and one day by the sea",
+          "Staying at home for three days",
+          "Flying abroad without a plan",
+          "Skipping Gyeongju completely"
+        ],
+        "a": 0,
+        "why": "클로이의 대사 'How about spending two days in Gyeongju and one day by the sea?'에서 일정 제안이 나타납니다."
+      },
+      {
+        "s": "Why does Chloe want to check the map and train times?",
+        "c": [
+          "To avoid spending too much time driving in a car",
+          "To buy a new bicycle",
+          "To cancel the trip early",
+          "To pack winter coats"
+        ],
+        "a": 0,
+        "why": "클로이의 말 'so we don't spend half the trip in the car.'에서 이동 시간으로 여행의 절반을 쓰지 않으려는 목적을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Regular physical activity supports not only strong muscles but also clear thinking during the school day. Brief movement breaks between study sessions can refresh tired eyes and reset focus. Even a brisk twenty-minute walk outdoors helps many students return to their desks with calmer energy. Still, exercise does not have to mean joining a competitive team if you prefer solo activities like swimming, cycling, or stretching at home. The most effective routine is one you can keep up steadily rather than an intense plan you quit after three days. Building small active habits pays off over time.",
+    "qs": [
+      {
+        "s": "What is the author's main claim?",
+        "c": [
+          "Steady, enjoyable exercise supports both body and focus",
+          "Only team sports count as real exercise",
+          "Studying requires sitting still for hours without breaks",
+          "Outdoor walks are harmful during daytime"
+        ],
+        "a": 0,
+        "why": "지속 가능하고 자신에게 맞는 신체 활동이 신체 건강과 집중력 유지에 도움이 된다는 것이 글쓴이의 핵심 주장입니다."
+      },
+      {
+        "s": "According to the passage, why is a routine you can keep up steadily important?",
+        "c": [
+          "Intense plans that are quit quickly are less effective",
+          "Short-term plans cost more money",
+          "Steady habits require no effort at all",
+          "Competitive games are always indoors"
+        ],
+        "a": 0,
+        "why": "지문의 'The most effective routine is one you can keep up steadily rather than an intense plan you quit after three days.'에서 근거를 찾을 수 있습니다."
+      },
+      {
+        "s": "Which activity is mentioned as a solo option in the passage?",
+        "c": [
+          "Cycling",
+          "Ice hockey",
+          "Relay sprinting",
+          "Orchestra conducting"
+        ],
+        "a": 0,
+        "why": "지문의 'if you prefer solo activities like swimming, cycling, or stretching at home.'에서 cycling이 언급됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Jisoo noticed that her younger brother always left his headphones and notebooks scattered across the living room table. Instead of arguing with him every evening, she placed a small woven basket beside his bookshelf. When he came home from school, Jisoo showed him how quickly he could drop his gear into the basket on the way to his room. At first, he forgot twice, so Jisoo gently reminded him without nagging. Within two weeks, the living room table stayed clear almost every night. Jisoo realized that a simple system worked better than repeated complaints.",
+    "qs": [
+      {
+        "s": "What solution did Jisoo try first?",
+        "c": [
+          "Putting a small basket near his bookshelf",
+          "Throwing away his notebooks",
+          "Locking the living room door",
+          "Buying a new television"
+        ],
+        "a": 0,
+        "why": "지문의 'she placed a small woven basket beside his bookshelf.'에서 지수가 먼저 시도한 해결책을 알 수 있습니다."
+      },
+      {
+        "s": "How did Jisoo react when her brother forgot at first?",
+        "c": [
+          "She gave a gentle reminder without nagging",
+          "She shouted angrily at him",
+          "She hid his dinner",
+          "She broke his headphones"
+        ],
+        "a": 0,
+        "why": "지문의 'At first, he forgot twice, so Jisoo gently reminded him without nagging.'에서 확인됩니다."
+      },
+      {
+        "s": "What lesson did Jisoo learn by the end?",
+        "c": [
+          "A simple system can beat repeated complaints",
+          "Living rooms should never have tables",
+          "Brothers never change habits",
+          "Bookshelves block doorways"
+        ],
+        "a": 0,
+        "why": "지문의 'Jisoo realized that a simple system worked better than repeated complaints.'에서 깨달음이 직접 제시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Urban tree planting programs do more than add shade along busy city streets. Leaves trap certain airborne particles and release moisture that cools nearby sidewalks during hot summer afternoons. Trees along roadways can also soften traffic noise slightly for people walking or living close by. In addition, green spaces give birds and insects places to rest and feed within crowded neighborhoods. Cities that plant trees must also water and protect young saplings during their first few years so the roots grow strong. Careful care ensures those trees thrive for decades.",
+    "qs": [
+      {
+        "s": "What is one summer benefit of street trees mentioned in the passage?",
+        "c": [
+          "They release moisture that cools nearby sidewalks",
+          "They replace all city buses",
+          "They turn asphalt into snow",
+          "They stop rain from falling"
+        ],
+        "a": 0,
+        "why": "지문의 'Leaves trap certain airborne particles and release moisture that cools nearby sidewalks during hot summer afternoons.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "Why do cities need to care for young saplings in their first few years?",
+        "c": [
+          "So their roots grow strong",
+          "Because adult trees stop growing leaves",
+          "To keep birds away from parks",
+          "To make sidewalks narrower"
+        ],
+        "a": 0,
+        "why": "지문의 'water and protect young saplings during their first few years so the roots grow strong.'에서 이유가 명시되어 있습니다."
+      },
+      {
+        "s": "Which group benefits from urban green spaces according to the text?",
+        "c": [
+          "Birds and insects",
+          "Deep-sea whales",
+          "Polar bears",
+          "Desert camels"
+        ],
+        "a": 0,
+        "why": "지문의 'green spaces give birds and insects places to rest and feed within crowded neighborhoods.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Nadia: Did you finish reading the short story for literature club, Kevin?\nKevin: Almost! I'm on the last two pages. The ending surprised me.\nNadia: Same here. I expected the main character to move away, not stay and help rebuild the town.\nKevin: That choice showed how much she cared about her neighbors.\nNadia: True. Are you bringing notes to today's meeting?\nKevin: Yes, I marked two paragraphs where the mood shifts suddenly.",
+    "qs": [
+      {
+        "s": "What surprised both Nadia and Kevin about the story?",
+        "c": [
+          "The ending",
+          "The cover font",
+          "The price of the book",
+          "The number of chapters"
+        ],
+        "a": 0,
+        "why": "케빈이 'The ending surprised me.'라고 하자 나디아도 'Same here.'라고 동의하며 결말에 놀랐음을 나타냅니다."
+      },
+      {
+        "s": "What did Nadia expect the main character to do?",
+        "c": [
+          "Move away",
+          "Win a medal",
+          "Buy a boat",
+          "Write a letter to the mayor"
+        ],
+        "a": 0,
+        "why": "나디아의 대사 'I expected the main character to move away'에서 예상했던 행동이 나타납니다."
+      },
+      {
+        "s": "What did Kevin mark in the book?",
+        "c": [
+          "Two paragraphs where the mood shifts suddenly",
+          "Every page with a picture",
+          "The dictionary at the back",
+          "The author's birthday"
+        ],
+        "a": 0,
+        "why": "케빈의 마지막 말 'I marked two paragraphs where the mood shifts suddenly.'에서 표시한 부분을 알 수 있습니다."
+      }
+    ]
+  }
+]
