@@ -1,0 +1,138 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Attention Robotics Club Members: Our regional competition takes place this Saturday at North Middle School. Please arrive at the main gym by 8:15 a.m. for safety checks and battery testing. Bring your team badge, spare cables, and a laptop with your latest code saved. Teams that miss the safety check will not be allowed onto the competition mat.",
+    "qs": [
+      {
+        "s": "What happens to a team that misses the safety check?",
+        "c": [
+          "It cannot enter the competition mat",
+          "It starts with bonus points",
+          "It gets an extra hour to practice",
+          "It moves to another school"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'Teams that miss the safety check will not be allowed onto the competition mat.'에 명확히 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Jisu: Did you finish reading the history article for tomorrow's class? Taeho: Almost. I'm on the last page now. It explains how trade routes helped people share ideas and goods across distant regions. Jisu: True. I liked the part about travelers learning new map skills. Taeho: Same here. Let's list three key points together before we log off.",
+    "qs": [
+      {
+        "s": "What are Jisu and Taeho planning to do before logging off?",
+        "c": [
+          "List three key points from the article together",
+          "Take a practice quiz on map skills",
+          "Visit the school library right away",
+          "Write a new history article"
+        ],
+        "a": 0,
+        "why": "태호의 마지막 발화 'Let's list three key points together before we log off.'가 근거입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Part-Time Library Helper Wanted: Green Valley Library is looking for polite middle school volunteers to help sort picture books and return shelves every Sunday from 1 p.m. to 4 p.m. No prior experience is needed, and our staff will show you the shelf system on your first day. Volunteers receive community service hours and a free book voucher each month.",
+    "qs": [
+      {
+        "s": "What is NOT mentioned in the notice?",
+        "c": [
+          "A required minimum score on a reading test",
+          "When the volunteer shift takes place",
+          "Whether prior experience is required",
+          "What volunteers receive for helping"
+        ],
+        "a": 0,
+        "why": "독서 시험 최소 점수 요건은 지문에 언급되지 않았고, 시간·경력 불필요·혜택(봉사시간과 월간 도서 교환권)은 모두 제시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During our spring trip to Busan, my family stayed near a quiet harbor. We watched fishing boats return at dawn and walked along a coastal trail lined with wild camellias. For lunch, we shared warm wheat noodles and fried dumplings at a small shop. Even though a light rain started in the afternoon, walking under a shared umbrella made the day memorable.",
+    "qs": [
+      {
+        "s": "How did the afternoon rain affect the narrator's trip?",
+        "c": [
+          "Walking under a shared umbrella helped make the day memorable",
+          "It forced the family to cancel their harbor stay",
+          "It stopped all boats from returning in the morning",
+          "It made them skip lunch completely"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'Even though a light rain started in the afternoon, walking under a shared umbrella made the day memorable.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Regular stretching and short walking breaks can reduce stiffness during long study hours. Sitting in one position for too long tightens the back and neck and lowers focus. Standing up for five minutes every hour helps refresh your mind without taking much time away from homework. Small daily habits like these protect your body while keeping your study routine steady.",
+    "qs": [
+      {
+        "s": "What does the writer recommend during long study hours?",
+        "c": [
+          "Taking short walking breaks and stretching regularly",
+          "Sitting still for hours without standing up",
+          "Skipping homework to exercise all afternoon",
+          "Avoiding all breaks until exams finish"
+        ],
+        "a": 0,
+        "why": "첫 문장과 세 번째 문장에서 규칙적인 스트레칭과 매시간 5분 정도 일어서서 걷는 짧은 휴식을 권장합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Many students join after-school clubs to explore new interests and build friendships outside regular classes. Whether a club focuses on photography, debate, or cooking, members learn how to plan projects and listen to different opinions. Taking on a small role, such as keeping notes or organizing materials, also builds responsibility. However, joining too many clubs at once can leave students tired and rushed with schoolwork. Choosing one or two activities that match your schedule and genuine curiosity helps you get the most value without losing balance. Over time, regular club meetings can turn a casual interest into a lasting strength.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Finding the Right Balance in After-School Clubs",
+          "Why Students Should Quit All School Activities",
+          "How to Cook Meals in Every Club Meeting",
+          "Rules for Grading Photography Contests"
+        ],
+        "a": 0,
+        "why": "방과 후 동아리의 장점과 과도한 참여의 단점을 짚으며 일정과 흥미에 맞춰 균형 있게 선택할 것을 조언하는 글이므로 제목으로 가장 적절합니다."
+      },
+      {
+        "s": "According to the passage, what can happen if a student joins too many clubs?",
+        "c": [
+          "They may feel tired and rushed with schoolwork",
+          "They are banned from taking notes in class",
+          "They must lead every club meeting alone",
+          "They lose all credit for regular classes"
+        ],
+        "a": 0,
+        "why": "네 번째 문장 'However, joining too many clubs at once can leave students tired and rushed with schoolwork.'에 직접 나와 있습니다."
+      },
+      {
+        "s": "Why does the author suggest taking on a small role in a club?",
+        "c": [
+          "It helps students develop responsibility",
+          "It replaces the need to attend meetings",
+          "It guarantees first prize in every contest",
+          "It shortens regular class hours"
+        ],
+        "a": 0,
+        "why": "세 번째 문장 'Taking on a small role, such as keeping notes or organizing materials, also builds responsibility.'가 근거입니다."
+      }
+    ]
+  }
+]
