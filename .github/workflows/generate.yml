@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -31,18 +33,6 @@ jobs:
           mkdir -p "$RUNNER_TEMP/src"
           curl -fsSL --retry 3 https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2 | bunzip2 > "$RUNNER_TEMP/src/eng_sentences.tsv"
           curl -fsSL --retry 3 https://raw.githubusercontent.com/first20hours/google-10000-english/master/google-10000-english-no-swears.txt -o "$RUNNER_TEMP/src/freq.txt"
-      - name: 문제 만들기 (시드에 시각을 섞어 03시·15시 결과가 다르게)
-        run: node tools/bank-auto.mjs --sentences "$RUNNER_TEMP/src/eng_sentences.tsv" --freq "$RUNNER_TEMP/src/freq.txt" --per "${{ github.event.inputs.per || '30' }}" --seed "$(TZ=Asia/Seoul date +%H)"
-      - name: 검수 대기 목록 새로 만들기
-        run: node tools/ingest.mjs
-      - name: 무결성 검사
-        run: node tools/bank-check.mjs
-      - name: 변경이 있으면 커밋
+      - name: 문제 만들고 올리기 (항상 최신 main 위에서, 겹치면 다시)
         run: |
-          if [ -z "$(git status --porcelain)" ]; then echo "변경 없음"; exit 0; fi
-          git config user.name "pal-english-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A data review
-          git commit -m "단어·문법 자동 생성 ($(TZ=Asia/Seoul date +%m-%d\ %H:%M))"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          bash tools/publish.sh "단어·문법 자동 생성 ($(TZ=Asia/Seoul date +'%m-%d %H:%M'))" bash -c 'node tools/bank-auto.mjs --sentences "$RUNNER_TEMP/src/eng_sentences.tsv" --freq "$RUNNER_TEMP/src/freq.txt" --per "${{ github.event.inputs.per || '"'"'30'"'"' }}" --seed "$(TZ=Asia/Seoul date +%H)" && node tools/ingest.mjs'

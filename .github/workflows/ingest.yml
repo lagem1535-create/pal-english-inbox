@@ -19,19 +19,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: 새 파일 넣기·검수 결과 반영
-        run: node tools/ingest.mjs
-      - name: 무결성 검사
-        run: node tools/bank-check.mjs
-      - name: 변경이 있으면 커밋
-        run: |
-          if [ -z "$(git status --porcelain)" ]; then echo "변경 없음"; exit 0; fi
-          git config user.name "pal-english-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A data review
-          git commit -m "편지함 반영 ($(TZ=Asia/Seoul date +%m-%d\ %H:%M))"
-          git pull --rebase origin main
-          git push origin HEAD:main
+      - name: 새 파일 넣기·검수 결과 반영 (항상 최신 main 위에서, 겹치면 다시)
+        run: bash tools/publish.sh "편지함 반영 ($(TZ=Asia/Seoul date +'%m-%d %H:%M'))" node tools/ingest.mjs
