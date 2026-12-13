@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-13T12:22:33.824Z",
- "total": 8,
- "reviewed": 8,
+ "updatedAt": "2026-12-13T12:23:45.118Z",
+ "total": 24,
+ "reviewed": 24,
  "quarantined": 0,
  "byLevel": {
   "elementary": {
@@ -13,13 +13,13 @@
   "middle": {
    "vocab": 0,
    "grammar": 0,
-   "reading": 0,
+   "reading": 8,
    "listening": 0
   },
   "high": {
    "vocab": 0,
    "grammar": 0,
-   "reading": 0,
+   "reading": 8,
    "listening": 0
   }
  },
@@ -27,9 +27,16 @@
   "elementary|r-info": 2,
   "elementary|r-dialog": 1,
   "elementary|r-story": 4,
-  "elementary|r-essay": 1
+  "elementary|r-essay": 1,
+  "middle|r-info": 5,
+  "middle|r-dialog": 1,
+  "middle|r-story": 1,
+  "middle|r-essay": 1,
+  "high|r-info": 2,
+  "high|r-dialog": 1,
+  "high|r-essay": 5
  },
  "days": {
-  "2026-12-13": 8
+  "2026-12-13": 24
  }
 }
