@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-13T12:18:51.238Z",
- "total": 0,
- "reviewed": 0,
+ "updatedAt": "2026-12-13T12:22:18.093Z",
+ "total": 8,
+ "reviewed": 8,
  "quarantined": 0,
  "byLevel": {
   "elementary": {
    "vocab": 0,
    "grammar": 0,
-   "reading": 0,
+   "reading": 8,
    "listening": 0
   },
   "middle": {
@@ -23,6 +23,13 @@
    "listening": 0
   }
  },
- "byTopic": {},
- "days": {}
+ "byTopic": {
+  "elementary|r-info": 2,
+  "elementary|r-dialog": 1,
+  "elementary|r-story": 4,
+  "elementary|r-essay": 1
+ },
+ "days": {
+  "2026-12-13": 8
+ }
 }
