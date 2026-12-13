@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Convenience in digital tools often arrives paired with subtle cognitive trade-offs that are easy to overlook in everyday routines. When an application automatically formats citations, summarizes articles, or schedules reminders, it frees working memory for higher-order planning. Yet outsourcing a task repeatedly can gradually dull a person's capacity to notice structural flaws or judge whether an automated output actually fits a nuanced context. A summary may sound fluent while omitting a crucial qualification that changes the meaning of an argument. [A] Critical evaluation requires enough background familiarity to spot what is missing, not merely what is phrased smoothly. [B] Furthermore, relying on frictionless shortcuts can make learners impatient with productive struggle, even though working through an awkward draft or a difficult proof is often where genuine understanding takes root. [C] Designing thoughtful habits does not mean rejecting helpful software altogether; rather, it means keeping human judgment active at checkpoints where accuracy and depth matter most. [D] When people treat tools as assistants that still require verification rather than substitutes for thinking, efficiency and competence can reinforce one another instead of drifting apart.",
+    "qs": [
+      {
+        "s": "Which title best captures the main argument of the passage?",
+        "c": [
+          "Balancing Digital Convenience with Active Human Judgment",
+          "Why All Automated Tools Should Be Banned from Classrooms",
+          "How Faster Typing Guarantees Deeper Long-Term Memory",
+          "The Decline of Paper Notebooks in Modern Offices"
+        ],
+        "a": 0,
+        "why": "마지막 두 문장인 'keeping human judgment active at checkpoints where accuracy and depth matter most'와 'When people treat tools as assistants that still require verification...'가 중심 주장을 요약합니다."
+      },
+      {
+        "s": "Look at the four brackets [A], [B], [C], and [D]. Where would the sentence 'Smooth prose can easily mask an incomplete or distorted premise.' best fit?",
+        "c": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "앞 문장 'A summary may sound fluent while omitting a crucial qualification...'에 이어 매끄러운 문장이 불완전하거나 왜곡된 전제를 가릴 수 있음을 보충하고, 바로 뒤 [A] 다음 문장이 비판적 검토의 필요성을 이어받으므로 [A]가 가장 자연스럽습니다."
+      },
+      {
+        "s": "Which statement is NOT supported by the passage?",
+        "c": [
+          "Automated tools can occasionally leave out important qualifications while sounding fluent.",
+          "Struggling through difficult tasks can help build genuine understanding.",
+          "Using digital assistants always eliminates the need to verify results.",
+          "Keeping judgment active at key checkpoints helps combine efficiency with competence."
+        ],
+        "a": 2,
+        "why": "지문은 'tools as assistants that still require verification'라고 명시하므로, 검증의 필요성을 항상 없앤다는 선택지는 글의 내용과 어긋납니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Economic historians frequently note that monetary stability depends not only on central bank rules but also on public confidence in how those rules are applied. When households and businesses trust that purchasing power will remain reasonably predictable, they plan investments, wage negotiations, and savings over longer horizons. Conversely, if actors suspect that short-term pressures will override price stability, expectations can shift rapidly, prompting defensive behavior such as hoarding goods or demanding steep price adjustments in advance. [A] Such shifts in expectation can become self-fulfilling even before formal policy changes take effect. [B] Transparent communication helps anchor expectations because people can interpret policy adjustments within a clear framework rather than reacting to rumors. [C] Nevertheless, credibility is hard-won and fragile: years of consistent stewardship can be undermined when policy signals appear contradictory or politically driven. [D] Ultimately, institutional credibility acts as a quiet stabilizer that reduces friction across economic decisions.",
+    "qs": [
+      {
+        "s": "In which position marked [A] through [D] would the sentence 'In that way, anticipation alone can reshape market dynamics.' fit most logically?",
+        "c": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "앞 문장에서 사재기나 선제적 가격 조정 같은 방어적 행동을 언급한 뒤, [A] 위치에 들어가 기대 자체만으로 시장 역학이 달라질 수 있음을 정리하고 이어지는 'Such shifts in expectation...'과 연결됩니다."
+      },
+      {
+        "s": "What role does transparent communication play according to the passage?",
+        "c": [
+          "It helps anchor expectations within a clear policy framework",
+          "It guarantees zero price changes across all industries",
+          "It replaces the need for economic planning",
+          "It prevents households from saving money"
+        ],
+        "a": 0,
+        "why": "지문의 'Transparent communication helps anchor expectations because people can interpret policy adjustments within a clear framework...'에서 직접 확인할 수 있습니다."
+      },
+      {
+        "s": "What does 'fragile' most nearly mean in the passage's discussion of credibility?",
+        "c": [
+          "Easily damaged or weakened",
+          "Legally mandatory",
+          "Mathematically fixed",
+          "Locally isolated"
+        ],
+        "a": 0,
+        "why": "뒤따르는 'years of consistent stewardship can be undermined when policy signals appear contradictory...'에서 신뢰가 쉽게 훼손될 수 있음을 보여주므로 'Easily damaged or weakened'가 적절합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "When Clara joined the community orchestra's percussion section, she expected her role to consist mostly of counting long rests and striking a cymbal once every few minutes. During the first rehearsal for a contemporary piece, however, the conductor asked the percussionists to experiment with everyday objects—tapping glass bottles, brushing sandpaper blocks, and lightly rolling marbles across a wooden tray. At first, Clara felt self-conscious holding a marble tray in front of seasoned string players. Yet as the brass section swelled and the soft rolling sound wove beneath the melody, she realized the texture gave the whole passage an eerie, wind-swept depth. By the final run-through, Clara stopped treating the unconventional instruments as novelties and listened closely to how her timing shaped the ensemble's balance.",
+    "qs": [
+      {
+        "s": "How did Clara's attitude toward her percussion role change during rehearsal?",
+        "c": [
+          "She moved from feeling self-conscious to listening carefully to ensemble balance",
+          "She decided to switch permanently to the violin section",
+          "She concluded that quiet sounds never matter in an orchestra",
+          "She refused to play any non-traditional objects"
+        ],
+        "a": 0,
+        "why": "초반의 'felt self-conscious'에서 후반의 'stopped treating the unconventional instruments as novelties and listened closely to how her timing shaped the ensemble's balance'로 변화했습니다."
+      },
+      {
+        "s": "Why did the rolling marbles add a distinct effect to the music?",
+        "c": [
+          "Their soft sound blended beneath the melody and created an eerie, wind-swept depth",
+          "They drowned out every other instrument in the hall",
+          "They kept a rigid military march tempo throughout",
+          "They replaced the conductor's baton"
+        ],
+        "a": 0,
+        "why": "지문의 'as the brass section swelled and the soft rolling sound wove beneath the melody, she realized the texture gave the whole passage an eerie, wind-swept depth.'에서 근거를 찾을 수 있습니다."
+      },
+      {
+        "s": "Which detail is NOT mentioned in the passage?",
+        "c": [
+          "Clara's initial expectation about counting long rests",
+          "Experimenting with glass bottles and sandpaper blocks",
+          "Clara's awareness of how her timing affected balance",
+          "The exact ticket price for the public concert"
+        ],
+        "a": 3,
+        "why": "공연 입장료에 대한 언급은 지문 어디에도 나오지 않으며, 나머지 세 항목은 모두 지문에 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Dr. Han: Your preliminary wind-tunnel results look promising, Joon, though I want to probe one assumption in your model.\nJoon: Sure, Dr. Han. Are you referring to the surface roughness parameter?\nDr. Han: Exactly. You assumed uniform roughness across the entire wing test piece, yet our 3D-printed prototype had slight layer variations near the trailing edge.\nJoon: That's fair. I treated the surface as uniform to keep the initial simulation tractable before adding localized variations.\nDr. Han: That makes sense for a first pass, provided we don't mistake a simplified baseline for final validation. If we compare the baseline against a run that includes the trailing-edge variance, we'll see whether the lift curve shifts noticeably.\nJoon: I'll run both side by side tonight and log the discrepancy before tomorrow's team review.",
+    "qs": [
+      {
+        "s": "What is the main point of disagreement or caution raised by Dr. Han?",
+        "c": [
+          "A simplified uniform-surface model should not be treated as final validation without testing edge variations",
+          "Wind-tunnel experiments should be abandoned in favor of guesswork",
+          "The 3D-printed prototype must be discarded before testing",
+          "Team reviews are unnecessary once a simulation finishes"
+        ],
+        "a": 0,
+        "why": "닥터 한은 'provided we don't mistake a simplified baseline for final validation'라고 말하며 뒷전 가장자리 변동을 반영한 비교 검증을 권고합니다."
+      },
+      {
+        "s": "Why did Joon initially treat the surface roughness as uniform?",
+        "c": [
+          "To keep the first simulation manageable before adding localized variations",
+          "Because the prototype had no trailing edge",
+          "To avoid recording any test results",
+          "Because Dr. Han forbade using parameters"
+        ],
+        "a": 0,
+        "why": "준의 대사 'I treated the surface as uniform to keep the initial simulation tractable before adding localized variations.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What does 'tractable' most closely mean in Joon's explanation?",
+        "c": [
+          "Manageable or feasible to handle",
+          "Legally binding",
+          "Visually colorful",
+          "Irreversible"
+        ],
+        "a": 0,
+        "why": "초기 시뮬레이션을 다룰 수 있고 계산·처리하기 쉬운 상태로 유지한다는 문맥이므로 'Manageable or feasible to handle'이 적절합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Conservation projects often measure success by counting protected hectares or planted saplings, yet ecological recovery depends just as heavily on connectivity across landscapes. A forested patch surrounded by highways and farmland can become an isolated island where small populations face limited genetic exchange and seasonal food bottlenecks. Corridors—such as vegetated overpasses, hedgerows, or restored stream banks—allow animals to disperse safely between habitats over time. [A] However, building a corridor without understanding species movement patterns can waste resources if animals avoid noisy or poorly placed crossings. [B] Effective planning combines ecological data with local land-use realities so wildlife movement and human infrastructure can coexist without constant conflict. [C] Long-term restoration is rarely a single dramatic event; instead, it unfolds through patient monitoring and adaptive adjustments as ecosystems respond. [D] Ignoring connectivity risks locking species into shrinking pockets even when formal boundaries look impressive on a map.",
+    "qs": [
+      {
+        "s": "Which title best summarizes the passage?",
+        "c": [
+          "Why Habitat Connectivity Matters Beyond Protected Boundaries",
+          "How to Eliminate All Highways in Rural Regions",
+          "Why Forests Grow Faster Without Animal Movement",
+          "A History of National Parks in the Nineteenth Century"
+        ],
+        "a": 0,
+        "why": "보호 면적 자체보다 서식지 간 연결성과 통로 설계의 중요성을 강조하는 글 전체의 핵심을 가장 잘 담고 있습니다."
+      },
+      {
+        "s": "Where in the passage—[A], [B], [C], or [D]—would the sentence 'For example, a bridge placed far from regular migration paths may see little use.' best fit?",
+        "c": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "종들의 이동 패턴을 이해하지 않고 통로를 만들면 동물이 피할 수 있다는 [A] 직전 문장의 구체적 예시로 이어지기에 [A]가 가장 알맞습니다."
+      },
+      {
+        "s": "According to the passage, what can happen to an isolated forest patch?",
+        "c": [
+          "Small populations may face restricted genetic exchange and seasonal food shortages",
+          "Animals automatically stop needing seasonal food",
+          "Highways disappear from surrounding land",
+          "Genetic diversity increases rapidly without migration"
+        ],
+        "a": 0,
+        "why": "지문의 'become an isolated island where small populations face limited genetic exchange and seasonal food bottlenecks.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Scientific peer review is designed to filter out obvious methodological errors and clarify claims before findings enter wider scholarly circulation, yet it is neither a guarantee of absolute truth nor immune to blind spots. Reviewers often volunteer limited time to evaluate complex datasets, unfamiliar interdisciplinary methods, or novel frameworks that challenge established assumptions. When research bridges two fields, specialists in one discipline may overlook subtle flaws in another's statistical or experimental conventions. [A] Moreover, conservative incentives can sometimes reward incremental tweaks while making radical or negative results harder to publish. [B] Open data practices, transparent methods, and post-publication replication help compensate for these limitations by allowing the broader scientific community to test claims over time. [C] Viewing peer review as one stage in an ongoing self-correcting process rather than a final stamp of infallibility fosters healthier skepticism. [D] Progress in science relies less on single verdicts than on cumulative scrutiny.",
+    "qs": [
+      {
+        "s": "Which statement does NOT match the passage?",
+        "c": [
+          "Peer review guarantees absolute truth for every published study.",
+          "Interdisciplinary work can pose challenges when reviewers lack familiarity with another field's conventions.",
+          "Open data and replication can help address limits of pre-publication review.",
+          "Scientific progress depends on ongoing scrutiny rather than a single verdict."
+        ],
+        "a": 0,
+        "why": "지문은 동료 심사가 'neither a guarantee of absolute truth nor immune to blind spots'라고 명확히 밝히고 있습니다."
+      },
+      {
+        "s": "Look at [A], [B], [C], and [D]. Where would 'Because novel ideas sometimes face skepticism, promising work can experience delays.' best fit?",
+        "c": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "기존 가정을 흔드는 새로운 틀이나 급진적 결과가 출판 과정에서 겪을 수 있는 한계를 다루는 흐름([A] 직전·직후 문장)에 잘 맞습니다."
+      },
+      {
+        "s": "What does 'incremental' most closely mean in the passage?",
+        "c": [
+          "Gradual and small in step-by-step additions",
+          "Completely fictional",
+          "Financially profitable",
+          "Geographically remote"
+        ],
+        "a": 0,
+        "why": "급진적 결과와 대비되며 점진적이고 소폭의 개선을 뜻하므로 'Gradual and small in step-by-step additions'가 정답입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "When Mateo took over his grandfather's small neighborhood repair workshop, the shelves were crowded with decades of unlabeled jars, spare springs, and hand-drawn diagrams. Rather than tossing everything out in a weekend cleanup, Mateo spent three weeks sorting parts by function and sketching clear notes on what each tool was built to fix. One rainy Tuesday, a neighbor brought in a vintage desk lamp whose brass switch had failed; standard modern parts would not fit the housing. Mateo opened a drawer labeled 'switches and contacts,' found an older mechanism with matching dimensions, and paired it with a freshly wound spring. Repairing the lamp took less than an hour, and the neighbor smiled as the warm light flickered on. Mateo realized that preserving institutional knowledge was just as valuable as buying new gear.",
+    "qs": [
+      {
+        "s": "Why was Mateo able to fix the vintage desk lamp quickly?",
+        "c": [
+          "He had organized older parts and found a matching mechanism in his sorted drawer",
+          "He ordered a brand-new lamp from overseas",
+          "He replaced the entire brass housing with plastic",
+          "He threw away all spare springs the week before"
+        ],
+        "a": 0,
+        "why": "지문에서 마테오가 부품을 기능별로 정리해 두었고, 'switches and contacts' 서랍에서 치수가 맞는 옛 부품을 찾아 수리했다고 설명합니다."
+      },
+      {
+        "s": "What did Mateo do before doing a massive throw-away cleanup?",
+        "c": [
+          "He sorted parts by function and sketched notes on what tools were built to fix",
+          "He closed the workshop permanently",
+          "He sold all hand-drawn diagrams",
+          "He stopped using lamps at night"
+        ],
+        "a": 0,
+        "why": "지문의 'Rather than tossing everything out in a weekend cleanup, Mateo spent three weeks sorting parts by function and sketching clear notes...'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What conclusion does Mateo reach at the end of the passage?",
+        "c": [
+          "Preserving accumulated knowledge matters just as much as buying new equipment",
+          "Old tools should never be kept in workshops",
+          "Desk lamps cannot be repaired with older parts",
+          "Organizing takes more time than repairing"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'Mateo realized that preserving institutional knowledge was just as valuable as buying new gear.'에서 직접 확인할 수 있습니다."
+      }
+    ]
+  }
+]
