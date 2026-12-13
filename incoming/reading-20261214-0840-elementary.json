@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Leo wants to see the stars at night. He takes his small telescope into the yard. First, he looks at the bright moon. It has many dark spots and craters. Next, he points the tube at a shining dot. His dad says that dot is a planet, not a star. Leo smiles and learns something new. A cool breeze blows through the grass. Leo goes inside to warm up and draw what he saw in his notebook.",
+    "qs": [
+      {
+        "s": "What does Leo look at first?",
+        "c": [
+          "The bright moon",
+          "A red bird",
+          "A tall tree",
+          "A fast train"
+        ],
+        "a": 0,
+        "why": "지문의 'First, he looks at the bright moon.'에서 레오가 가장 먼저 본 대상이 밝은 달임을 알 수 있습니다."
+      },
+      {
+        "s": "What does Leo do after going inside?",
+        "c": [
+          "He washes his bike",
+          "He draws what he saw",
+          "He cooks dinner",
+          "He reads a comic"
+        ],
+        "a": 1,
+        "why": "지문의 'Leo goes inside to warm up and draw what he saw in his notebook.'에서 실내에 들어간 뒤 본 것을 공책에 그린다는 것을 확인할 수 있습니다."
+      },
+      {
+        "s": "Why does Leo smile in the story?",
+        "c": [
+          "He finds a lost toy",
+          "He learns something new",
+          "He wins a race",
+          "He eats ice cream"
+        ],
+        "a": 1,
+        "why": "지문의 'His dad says that dot is a planet, not a star. Leo smiles and learns something new.'를 통해 새 사실을 알게 된 맥락을 추론할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Pancakes are a fun food to make at home. You mix flour, milk, an egg, and a little sugar in a bowl. Then you pour a spoonful onto a warm pan. Small bubbles pop on top. When the edges look dry, you flip the pancake over. Cook the other side until it turns light brown. Many people put sweet syrup or fresh fruit on top. Warm pancakes taste great for breakfast on a slow morning.",
+    "qs": [
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "How to make pancakes",
+          "How to grow apples",
+          "How to wash dishes",
+          "How to ride a bus"
+        ],
+        "a": 0,
+        "why": "지문 전체가 팬케이크 반죽을 만들고 팬에 구워 토핑을 얹는 방법을 설명하므로 주제는 'How to make pancakes'입니다."
+      },
+      {
+        "s": "When should you flip the pancake over?",
+        "c": [
+          "Before pouring the batter",
+          "When the edges look dry",
+          "When the pan is cold",
+          "After eating half of it"
+        ],
+        "a": 1,
+        "why": "지문의 'When the edges look dry, you flip the pancake over.'에서 가장자리가 말라 보일 때 뒤집는다고 명시되어 있습니다."
+      },
+      {
+        "s": "What does 'pop' most likely mean in the passage?",
+        "c": [
+          "Burst open lightly",
+          "Freeze solid",
+          "Turn into bread",
+          "Fall to the floor"
+        ],
+        "a": 0,
+        "why": "지문의 'Small bubbles pop on top.'에서 따뜻한 팬 위 반죽 표면에 작은 거품이 톡톡 터져 오르는 모습을 뜻합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Mia: Are you ready for the school relay race, Sam?\nSam: A little nervous, Mia. I practiced running fast yesterday.\nMia: You did great in gym class last week. Just run smoothly and pass the baton carefully.\nSam: Thanks! What if I drop the baton?\nMia: Don't worry. We practiced handoffs three times. Stay calm and watch my hand.\nSam: Okay, I feel better now. Let's cheer for our team!",
+    "qs": [
+      {
+        "s": "What are Mia and Sam getting ready for?",
+        "c": [
+          "A school relay race",
+          "A piano concert",
+          "A camping trip",
+          "A math test"
+        ],
+        "a": 0,
+        "why": "미아의 첫 대사 'Are you ready for the school relay race, Sam?'에서 두 사람이 학교 계주 경기를 준비하고 있음을 알 수 있습니다."
+      },
+      {
+        "s": "How many times did they practice handoffs?",
+        "c": [
+          "One time",
+          "Two times",
+          "Three times",
+          "Five times"
+        ],
+        "a": 2,
+        "why": "미아의 대사 'We practiced handoffs three times.'에서 바통 넘기기 연습을 세 번 했다고 직접 언급합니다."
+      },
+      {
+        "s": "How does Sam feel at the end of the talk?",
+        "c": [
+          "Angrier than before",
+          "More relaxed and ready",
+          "Too sleepy to walk",
+          "Hungry for lunch"
+        ],
+        "a": 1,
+        "why": "샘의 마지막 대사 'Okay, I feel better now. Let's cheer for our team!'에서 마음이 한결 나아지고 응원할 기분이 된 것을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Playing a musical instrument helps students in many ways. First, practicing a song teaches patience. A hard part may take many tries before it sounds right. Second, playing music helps students listen carefully to rhythm and sound. It also lets children share feelings without using many words. Even ten minutes of practice a day can build a good habit. Learning an instrument is not always easy, yet the joy of playing a song makes the effort worthwhile.",
+    "qs": [
+      {
+        "s": "What is the main point of the passage?",
+        "c": [
+          "Musical instruments are too loud for homes",
+          "Learning an instrument brings helpful benefits",
+          "Students should never practice on weekends",
+          "Songs only need one note"
+        ],
+        "a": 1,
+        "why": "악기 연주가 인내심, 듣기 능력, 감정 표현, 좋은 습관 등 유익한 점을 준다는 글쓴이의 주장이 중심 내용입니다."
+      },
+      {
+        "s": "How much practice a day can help build a good habit?",
+        "c": [
+          "Even ten minutes",
+          "Four full hours",
+          "Zero minutes",
+          "Only on holidays"
+        ],
+        "a": 0,
+        "why": "지문의 'Even ten minutes of practice a day can build a good habit.'에서 하루 10분 연습도 좋은 습관을 만드는 데 도움이 된다고 했습니다."
+      },
+      {
+        "s": "What does the writer think about practicing a hard part?",
+        "c": [
+          "It is a waste of time",
+          "It can take many tries and teaches patience",
+          "It should be skipped always",
+          "It is only for teachers"
+        ],
+        "a": 1,
+        "why": "지문의 'First, practicing a song teaches patience. A hard part may take many tries before it sounds right.'에서 근거를 찾을 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Hana brings a small bag of leftover rice to the park pond. Three gray ducks paddle toward the edge. Hana remembers her teacher's rule: bread is bad for ducks, while plain grains or peas are safer. She tosses a few grains onto the shallow water. The ducks gobble them up and splash happily. A big green frog hops onto a rock nearby. Hana watches quietly and takes a photo with her tablet before heading home.",
+    "qs": [
+      {
+        "s": "What does Hana give the ducks?",
+        "c": [
+          "A few plain grains",
+          "Sweet chocolate cake",
+          "Cold soda",
+          "Old sneakers"
+        ],
+        "a": 0,
+        "why": "지문의 'She tosses a few grains onto the shallow water.'에서 하나가 오리들에게 곡식 낱알을 던져 준 것을 알 수 있습니다."
+      },
+      {
+        "s": "Which animal hops onto a nearby rock?",
+        "c": [
+          "A big green frog",
+          "A brown horse",
+          "A white rabbit",
+          "A yellow canary"
+        ],
+        "a": 0,
+        "why": "지문의 'A big green frog hops onto a rock nearby.'에서 가까이 있는 바위에 뛰어오른 동물이 큰 초록 개구리임을 확인할 수 있습니다."
+      },
+      {
+        "s": "Why does Hana avoid giving bread to the ducks?",
+        "c": [
+          "She remembers bread is bad for ducks",
+          "She has no hands",
+          "The ducks hate all food",
+          "The pond is frozen"
+        ],
+        "a": 0,
+        "why": "지문의 'Hana remembers her teacher's rule: bread is bad for ducks, while plain grains or peas are safer.'에서 이유를 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Plastic waste can hurt sea animals and beaches if people throw it away carelessly. Many schools now run recycling bins for cans, paper, and clean plastic bottles. Before tossing a bottle in the bin, students rinse it and take off the cap. Clean recycling helps factories turn old items into new things, like backpacks or benches. Using a reusable water bottle every day also cuts down on trash. Small actions by many people keep our earth cleaner.",
+    "qs": [
+      {
+        "s": "What do students do to a bottle before putting it in the bin?",
+        "c": [
+          "Rinse it and remove the cap",
+          "Paint it black",
+          "Hide it under a desk",
+          "Cut it into triangles"
+        ],
+        "a": 0,
+        "why": "지문의 'Before tossing a bottle in the bin, students rinse it and take off the cap.'에서 병을 헹구고 뚜껑을 떼어낸다고 설명합니다."
+      },
+      {
+        "s": "What is one way to make less trash every day?",
+        "c": [
+          "Use a reusable water bottle",
+          "Leave lights on all night",
+          "Buy more single-use bags",
+          "Drop wrappers on the grass"
+        ],
+        "a": 0,
+        "why": "지문의 'Using a reusable water bottle every day also cuts down on trash.'에서 다회용 물병 사용이 쓰레기를 줄이는 방법이라고 했습니다."
+      },
+      {
+        "s": "What can old recycled items become?",
+        "c": [
+          "New things like backpacks or benches",
+          "Real clouds in the sky",
+          "Fresh water in lakes",
+          "Wild bears"
+        ],
+        "a": 0,
+        "why": "지문의 'Clean recycling helps factories turn old items into new things, like backpacks or benches.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Joon: Look at the screen, Sora! The new coding app is running.\nSora: Cool! What does your character do when you press the spacebar?\nJoon: It jumps over the moving blocks and collects stars.\nSora: Nice! Did you fix the bug from yesterday?\nJoon: Yes, I changed the speed number from ten to five. Now it is much easier to play.\nSora: Let me try one round after you finish this level.",
+    "qs": [
+      {
+        "s": "What happens when the spacebar is pressed?",
+        "c": [
+          "The character jumps over blocks",
+          "The computer turns off",
+          "Music stops playing",
+          "A map is printed"
+        ],
+        "a": 0,
+        "why": "준의 대사 'It jumps over the moving blocks and collects stars.'에서 스페이스바를 누를 때 캐릭터가 움직이는 블록을 넘는다고 했습니다."
+      },
+      {
+        "s": "How did Joon fix yesterday's bug?",
+        "c": [
+          "By changing the speed number from ten to five",
+          "By deleting the whole app",
+          "By unplugging the mouse",
+          "By drawing a new room"
+        ],
+        "a": 0,
+        "why": "준의 대사 'Yes, I changed the speed number from ten to five.'에서 버그 수정 방법을 직접 말합니다."
+      },
+      {
+        "s": "What does Sora want to do soon?",
+        "c": [
+          "Play a round after Joon finishes the level",
+          "Go to sleep immediately",
+          "Sell the tablet",
+          "Walk to the library alone"
+        ],
+        "a": 0,
+        "why": "소라의 마지막 말 'Let me try one round after you finish this level.'에서 한 판 해 보고 싶다는 뜻을 알 수 있습니다."
+      }
+    ]
+  }
+]
