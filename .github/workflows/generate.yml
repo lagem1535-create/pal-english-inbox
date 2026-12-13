@@ -1,0 +1,48 @@
+# 단어·문법 자동 생성 — 한국 03:17 과 15:17 (UTC 18:17, 06:17)
+#   Tatoeba 영어 문장(CC BY 2.0 FR) + google-10000-english 단어표로 빈칸 문제를 만들어 data/ 에 v=1(검수 전)로 넣어요.
+#   끝나면 review/pending.ndjson(검수 대기 목록)을 새로 만들어요 → 한국 05:00 / 21:00 Gemini 검수 작업이 읽어요.
+name: generate
+on:
+  schedule:
+    - cron: '17 18 * * *'
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      per:
+        description: '학교급·유형마다 만들 문제 수'
+        required: false
+        default: '30'
+permissions:
+  contents: write
+concurrency:
+  group: bank-data
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 문장·단어표 내려받기
+        run: |
+          mkdir -p "$RUNNER_TEMP/src"
+          curl -fsSL --retry 3 https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2 | bunzip2 > "$RUNNER_TEMP/src/eng_sentences.tsv"
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/first20hours/google-10000-english/master/google-10000-english-no-swears.txt -o "$RUNNER_TEMP/src/freq.txt"
+      - name: 문제 만들기 (시드에 시각을 섞어 03시·15시 결과가 다르게)
+        run: node tools/bank-auto.mjs --sentences "$RUNNER_TEMP/src/eng_sentences.tsv" --freq "$RUNNER_TEMP/src/freq.txt" --per "${{ github.event.inputs.per || '30' }}" --seed "$(TZ=Asia/Seoul date +%H)"
+      - name: 검수 대기 목록 새로 만들기
+        run: node tools/ingest.mjs
+      - name: 무결성 검사
+        run: node tools/bank-check.mjs
+      - name: 변경이 있으면 커밋
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "변경 없음"; exit 0; fi
+          git config user.name "pal-english-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data review
+          git commit -m "단어·문법 자동 생성 ($(TZ=Asia/Seoul date +%m-%d\ %H:%M))"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,37 @@
+# Gemini 가 incoming/ 에 올린 파일 처리 — 올라올 때마다 + 한국 22:30 (Pal 로 보내기 30분 전, 안전망)
+#   MCP 로 올리는 커밋은 사용자 토큰이라 이 워크플로를 깨워요. (이 저장소의 Actions 커밋은 다른 워크플로를 깨우지 않아요)
+name: ingest
+on:
+  push:
+    branches: [main]
+    paths: ['incoming/**']
+  schedule:
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bank-data
+  cancel-in-progress: false
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 새 파일 넣기·검수 결과 반영
+        run: node tools/ingest.mjs
+      - name: 무결성 검사
+        run: node tools/bank-check.mjs
+      - name: 변경이 있으면 커밋
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "변경 없음"; exit 0; fi
+          git config user.name "pal-english-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data review
+          git commit -m "편지함 반영 ($(TZ=Asia/Seoul date +%m-%d\ %H:%M))"
+          git pull --rebase origin main
+          git push origin HEAD:main
