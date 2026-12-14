@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Drinking enough water every day helps your body stay healthy and strong. Water carries food and energy to different parts of your body. It also keeps your skin soft and helps your brain think clearly at school. When you run and play outside, you lose water through sweat. So you should drink a glass of water before you feel very thirsty. Carrying a reusable water bottle in your bag is an easy way to remember.",
+    "qs": [
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "How to make sweet drinks at home",
+          "Why drinking water every day is important",
+          "Why students should play outside more",
+          "How to clean a reusable water bottle"
+        ],
+        "a": 1,
+        "why": "첫 문장 'Drinking enough water every day helps your body stay healthy and strong.'에서 매일 충분한 물을 마시는 것이 건강에 왜 중요한지 설명하고 있습니다."
+      },
+      {
+        "s": "According to the passage, what happens when you run and play outside?",
+        "c": [
+          "Your brain stops thinking clearly.",
+          "Your skin becomes very dry right away.",
+          "You lose water from your body through sweat.",
+          "You forget where you put your school bag."
+        ],
+        "a": 2,
+        "why": "'When you run and play outside, you lose water through sweat.' 문장에 밖에서 뛰고 놀 때 땀을 통해 수분을 잃는다고 나와 있습니다."
+      },
+      {
+        "s": "Why does the writer suggest carrying a reusable water bottle?",
+        "c": [
+          "To help you remember to drink water",
+          "To keep your school books dry",
+          "To share juice with your friends",
+          "To make your backpack heavier"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'Carrying a reusable water bottle in your bag is an easy way to remember.'에서 물 마시는 것을 쉽게 기억하기 위해서라고 설명합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Today was Mina's first day as a library helper at her school. At lunchtime, many younger students came to borrow picture books. Mina showed them how to scan their library cards at the desk. One little boy looked sad because he could not find a book about trains. Mina smiled and walked with him to the science shelf. Together, they found a bright blue book with big train photos. The boy thanked her happily.",
+    "qs": [
+      {
+        "s": "What is the story mainly about?",
+        "c": [
+          "Mina helping students on her first day at the school library",
+          "A boy who lost his library card at lunchtime",
+          "Mina reading a science book about fast trains",
+          "A new rule for borrowing books at school"
+        ],
+        "a": 0,
+        "why": "첫 문장 'Today was Mina's first day as a library helper at her school.'과 이어지는 내용을 통해 미나가 학교 도서관 도우미 첫날 학생들을 도와준 이야기임을 알 수 있습니다."
+      },
+      {
+        "s": "Why did the little boy look sad?",
+        "c": [
+          "He forgot to bring his lunch.",
+          "He could not find a book about trains.",
+          "He broke the scanner at the desk.",
+          "He did not like the blue picture book."
+        ],
+        "a": 1,
+        "why": "'One little boy looked sad because he could not find a book about trains.' 문장에서 기차에 관한 책을 찾지 못해 슬퍼했다고 나와 있습니다."
+      },
+      {
+        "s": "How did the boy feel at the end of the story?",
+        "c": [
+          "Bored",
+          "Angry",
+          "Happy",
+          "Tired"
+        ],
+        "a": 2,
+        "why": "마지막 문장 'The boy thanked her happily.'를 통해 소년이 기뻐했음을 추론할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Dad: Emma, Grandma is coming for dinner this Saturday. Let's make something special for her.\nEmma: Great idea! What does Grandma like to eat?\nDad: She loves warm vegetable soup and fresh fruit salad. Can you help me wash the apples and strawberries?\nEmma: Sure! I can also set the table with her favorite blue plates.\nDad: Thank you, Emma. Let's write a shopping list first so we do not forget anything at the market.",
+    "qs": [
+      {
+        "s": "Why are Dad and Emma talking?",
+        "c": [
+          "To plan a special dinner for Grandma",
+          "To choose a birthday gift for Dad",
+          "To clean the kitchen after breakfast",
+          "To buy new blue plates online"
+        ],
+        "a": 0,
+        "why": "아빠의 첫 말 'Grandma is coming for dinner this Saturday. Let's make something special for her.'에서 할머니를 위한 특별한 저녁 식사를 계획하고 있음을 알 수 있습니다."
+      },
+      {
+        "s": "What will Emma do to help her dad?",
+        "c": [
+          "Cook the vegetable soup by herself",
+          "Go to the market alone",
+          "Wash fruit and set the table",
+          "Bake a chocolate cake for Saturday"
+        ],
+        "a": 2,
+        "why": "아빠가 사과와 딸기 씻는 것을 도와줄 수 있는지 묻자 Emma가 'Sure! I can also set the table with her favorite blue plates.'라고 답했으므로 과일을 씻고 식탁을 차릴 것입니다."
+      },
+      {
+        "s": "What will Dad and Emma probably do next?",
+        "c": [
+          "Eat dinner right away",
+          "Write a shopping list",
+          "Call Grandma on the phone",
+          "Wash the blue plates"
+        ],
+        "a": 1,
+        "why": "마지막에 아빠가 'Let's write a shopping list first so we do not forget anything at the market.'라고 제안했으므로 다음으로 장보기 목록을 작성할 것입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Being a good friend does not mean you have to buy expensive gifts. Small actions often mean much more. First, listen carefully when your friend is talking about a problem. Sometimes people just need someone to hear them. Second, say kind words when your friend feels nervous before a test or a game. Finally, share your time by playing together or helping with homework. Kindness and _______ are the best ways to build a strong friendship.",
+    "qs": [
+      {
+        "s": "What is the writer's main message?",
+        "c": [
+          "Friends should always study together before tests.",
+          "Expensive gifts make friendships last longer.",
+          "Small kind actions make you a good friend.",
+          "It is hard to make friends at school."
+        ],
+        "a": 2,
+        "why": "첫 두 문장 'Being a good friend does not mean you have to buy expensive gifts. Small actions often mean much more.'에서 작은 친절한 행동이 좋은 친구가 되는 길이라는 요지를 밝히고 있습니다."
+      },
+      {
+        "s": "Which is NOT mentioned as a way to be a good friend?",
+        "c": [
+          "Listening carefully to a friend",
+          "Saying kind words",
+          "Helping with homework",
+          "Buying lunch every day"
+        ],
+        "a": 3,
+        "why": "본문에는 잘 들어주기(listen carefully), 다정한 말 건네기(say kind words), 숙제 도와주기(helping with homework)가 언급되었으나 매일 점심 사주기는 나오지 않습니다."
+      },
+      {
+        "s": "Which word best fits in the blank?",
+        "c": [
+          "care",
+          "anger",
+          "money",
+          "noise"
+        ],
+        "a": 0,
+        "why": "글 전체가 친구의 이야기를 들어주고, 격려하고, 시간을 나누는 배려에 대해 말하고 있으므로 빈칸에는 'care(보살핌, 배려)'가 가장 알맞습니다."
+      }
+    ]
+  }
+]
