@@ -44,7 +44,7 @@ for (const n of names) {
 }
 fs.writeFileSync(doneFile, JSON.stringify(done, null, 1) + '\n');
 // 검수 대기 목록 새로 만들기
-const pend = run('bank-review.mjs', ['list', '--limit', '150']);
+const pend = run('bank-review.mjs', ['list', '--limit', '300']);
 fs.mkdirSync(path.join(ROOT, 'review'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'review', 'pending.ndjson'), pend.out.split('\n').filter((l) => l.startsWith('{')).join('\n') + '\n');
 console.log(`처리 ${names.length}개 파일 · 새 문항 ${added} · ${(pend.out.match(/검수 대기 (\d+)개/) || [])[0] || ''}`);

@@ -6,6 +6,7 @@
 // 같은 문법 묶음의 다른 형태(문법)예요. 정답이 원문이라 틀릴 수 없지만 "오답 보기도 들어갈 수 있는" 모호함은 남을 수 있어서
 // v=1(검수 전)로 넣고, 매일 Claude 예약 작업이 읽어 보고 v=2(통과) 또는 격리해요.
 import fs from 'node:fs';
+import { makers } from './grammar-extra.mjs';
 import { fp, readAll, append, readQuarantine, today, problems, writeMeta } from './bank-io.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
@@ -25,17 +26,27 @@ const CONTR = new Set(["i'm", "don't", "it's", "can't", "isn't", "he's", "she's"
 
 const PREPS = ['in', 'on', 'at', 'to', 'for', 'with', 'of', 'from', 'by', 'about', 'into', 'over', 'under', 'between', 'through', 'during', 'before', 'after', 'near', 'across'];
 const CLOSED = new Set([...PREPS, 'the', 'a', 'an', 'i', 'me', 'my', 'mine', 'you', 'your', 'he', 'him', 'his', 'she', 'her', 'hers', 'it', 'its', 'we', 'us', 'our', 'they', 'them', 'their', 'this', 'that', 'these', 'those', 'and', 'but', 'or', 'so', 'if', 'when', 'while', 'because', 'than', 'then', 'is', 'am', 'are', 'was', 'were', 'be', 'been', 'being', 'do', 'does', 'did', 'have', 'has', 'had', 'will', 'would', 'can', 'could', 'should', 'may', 'might', 'must', 'not', 'no', 'yes', 'what', 'who', 'where', 'why', 'how', 'which', 'there', 'here', 'very', 'too', 'also', 'just', 'some', 'any', 'all', 'one', 'two', 'three', 'out', 'up', 'down', 'off', 'as', 'like', 'more', 'most', 'much', 'many']);
+const MODALS = ['can', 'could', 'will', 'would', 'should', 'must', 'may', 'might'];
+const CONJ = ['and', 'but', 'or', 'because', 'so', 'if', 'while', 'although', 'though'];
+const WH = ['what', 'where', 'when', 'who', 'why', 'how', 'which', 'whose'];
+// auto: true 는 오답이 정답처럼 보일 일이 거의 없는 안전한 묶음 → 검수 없이 바로 통과(v=2). 나머지는 검수 전(v=1)으로 넣어요.
 const GROUPS = [
-  { tp: 'g-be', set: ['am', 'is', 'are'], d: 1, note: '주어에 맞는 be동사: I → am, he/she/it/단수 → is, you/we/they/복수 → are.' },
-  { tp: 'g-have', set: ['has', 'have'], d: 2, note: '주어가 3인칭 단수(he, she, it)이면 has, 그 밖에는 have 예요. (do/does/will/to 뒤에는 항상 have)' },
-  { tp: 'g-pron', set: ['I', 'me', 'my'], d: 1, note: '주어 자리는 I, 목적어 자리는 me, 명사 앞(소유)은 my 예요.' },
-  { tp: 'g-pron', set: ['he', 'him', 'his'], d: 1, note: '주어 he / 목적어 him / 소유 his.' },
+  { tp: 'g-be', set: ['am', 'is', 'are'], d: 1, auto: true, note: '주어에 맞는 be동사: I → am, he/she/it/단수 → is, you/we/they/복수 → are.' },
+  { tp: 'g-have', set: ['has', 'have'], d: 2, auto: true, note: '주어가 3인칭 단수(he, she, it)이면 has, 그 밖에는 have 예요. (do/does/will/to 뒤에는 항상 have)' },
+  { tp: 'g-pron', set: ['I', 'me', 'my'], d: 1, auto: true, note: '주어 자리는 I, 목적어 자리는 me, 명사 앞(소유)은 my 예요.' },
+  { tp: 'g-pron', set: ['he', 'him', 'his'], d: 1, auto: true, note: '주어 he / 목적어 him / 소유 his.' },
   { tp: 'g-pron', set: ['she', 'her', 'hers'], d: 1, note: '주어 she / 목적어·소유 her / 소유대명사 hers.' },
-  { tp: 'g-pron', set: ['we', 'us', 'our'], d: 1, note: '주어 we / 목적어 us / 소유 our.' },
-  { tp: 'g-pron', set: ['they', 'them', 'their'], d: 1, note: '주어 they / 목적어 them / 소유 their.' },
-  { tp: 'g-art', set: ['a', 'an'], d: 1, note: '다음 단어가 자음 소리로 시작하면 a, 모음 소리로 시작하면 an.' },
-  { tp: 'g-prep', set: PREPS, d: 2, note: '전치사는 뒤의 말과 함께 굳어진 표현이 많아요. 문장 전체의 뜻을 보고 골라요.', pick4: true }
+  { tp: 'g-pron', set: ['we', 'us', 'our'], d: 1, auto: true, note: '주어 we / 목적어 us / 소유 our.' },
+  { tp: 'g-pron', set: ['they', 'them', 'their'], d: 1, auto: true, note: '주어 they / 목적어 them / 소유 their.' },
+  { tp: 'g-art', set: ['a', 'an'], d: 1, auto: true, note: '다음 단어가 자음 소리로 시작하면 a, 모음 소리로 시작하면 an.' },
+  { tp: 'g-prep', set: PREPS, d: 2, note: '전치사는 뒤의 말과 함께 굳어진 표현이 많아요. 문장 전체의 뜻을 보고 골라요.', pick4: true },
+  { tp: 'g-modal', set: MODALS, d: 2, note: '조동사는 가능(can/could)·미래(will/would)·충고(should)·의무(must)·추측(may/might)의 뜻을 더해요. 문장의 뜻과 시제를 봐요.', pick4: true },
+  { tp: 'g-do', set: ['do', 'does', 'did'], d: 2, note: 'do/does 는 현재(주어가 he/she/it 이면 does), did 는 과거 의문문·부정문에 써요.' },
+  { tp: 'g-conj', set: CONJ, d: 2, note: '접속사는 앞뒤의 관계(그리고·그러나·또는·이유·조건·양보)를 보고 골라요.', pick4: true },
+  { tp: 'g-wh', set: WH, d: 2, note: '의문사: what(무엇) where(어디) when(언제) who(누구) why(왜) how(어떻게) which(어느 것) whose(누구의).', pick4: true },
+  { tp: 'g-tense', extra: 'tense' }, { tp: 'g-plural', extra: 'plural' }, { tp: 'g-compare', extra: 'compare' }, { tp: 'g-pos', extra: 'pos' }
 ];
+const X = makers({ pick, shuffle, blank: (s, t) => blank(s, t), cap: (w, t) => cap(w, t) });
 
 /* ---------- 문장 고르기 ---------- */
 const sentences = []; // {id, text, toks:[{w,lw,i,j}], lv}
@@ -86,28 +97,28 @@ function makeGrammar(s, g) {
   if (!cands.length) return null;
   const t = pick(cands);
   let opts;
-  if (g.pick4) { const others = shuffle(PREPS.filter((p) => p !== t.lw)).slice(0, 3); opts = [t.lw].concat(others); }
+  if (g.pick4) { const others = shuffle(g.set.filter((p) => p.toLowerCase() !== t.lw)).slice(0, 3); opts = [t.lw].concat(others); }
   else opts = [t.lw].concat(set.filter((x) => x !== t.lw));
   const order = shuffle(opts.map((_, i) => i)), c = order.map((i) => (t.w === 'I' || t.i > 0 ? (g.tp === 'g-pron' && opts[i] === 'i' ? 'I' : opts[i]) : cap(opts[i], t)));
   const ans = order.indexOf(0);
-  return { lv: s.lv, ty: 'grammar', tp: g.tp, d: g.d, s: '빈칸에 알맞은 말은?\n' + blank(s, t), c: c.map((x) => (x === 'i' ? 'I' : x)), a: ans, why: `정답: ${c[ans]}\n${g.note}\n완성된 문장: ${s.text}`, src: 'tatoeba:' + s.id };
+  return { lv: s.lv, ty: 'grammar', tp: g.tp, d: g.d, s: '빈칸에 알맞은 말은?\n' + blank(s, t), c: c.map((x) => (x === 'i' ? 'I' : x)), a: ans, why: `정답: ${c[ans]}\n${g.note}\n완성된 문장: ${s.text}`, src: 'tatoeba:' + s.id, auto: !!g.auto };
 }
 
 /* ---------- 오늘 분량 만들기 ---------- */
 const out = [], stat = {};
 for (const lv of ['elementary', 'middle', 'high']) {
   const pool = shuffle(sentences.filter((s) => s.lv === lv));
-  const want = [['vocab', null, PER]].concat(GROUPS.map((g, i) => ['grammar', g, Math.max(2, Math.round(PER / GROUPS.length))]));
+  const want = [['vocab', null, PER]].concat(GROUPS.map((g, i) => ['grammar', g, Math.max(2, Math.ceil((PER * 1.2) / GROUPS.length))]));
   for (const [ty, g, n] of want) {
     let made = 0;
     for (const s of pool) {
       if (made >= n) break;
-      if (usedSent.has(s.id + ty + (g ? g.tp + g.set[0] : ''))) continue;
-      const q = ty === 'vocab' ? makeVocab(s) : makeGrammar(s, g);
+      if (usedSent.has(s.id + ty + (g ? g.tp + (g.set ? g.set[0] : '') : ''))) continue;
+      const q = ty === 'vocab' ? makeVocab(s) : g.extra ? X[g.extra](s) : makeGrammar(s, g);
       if (!q) continue;
-      Object.assign(q, { at: DATE, v: 1 }); q.id = fp(q);
+      const auto = q.auto; delete q.auto; Object.assign(q, { at: DATE, v: auto ? 2 : 1 }); q.id = fp(q);
       if (have.has(q.id) || problems(q).length) continue;
-      have.add(q.id); usedSent.add(s.id + ty + (g ? g.tp + g.set[0] : '')); out.push(q); made++;
+      have.add(q.id); usedSent.add(s.id + ty + (g ? g.tp + (g.set ? g.set[0] : '') : '')); out.push(q); made++;
     }
     stat[`${lv}/${g ? g.tp : 'vocab'}`] = made;
   }
