@@ -5,6 +5,24 @@
   "a4af56840a33089f": "have a suite/window 등 다른 보기도 가능",
   "bd8a23a202953ba5": "were shaped/tracked 도 가능",
   "e43f5b8b728dccc5": "dead twin/hero/coach 도 가능",
-  "9e1aff47ac54f642": "taxi near/for the station 도 가능"
+  "9e1aff47ac54f642": "taxi near/for the station 도 가능",
+  "06907073788386bd": "learning, testing, anything 등 3개 이상의 보기가 문맥상 가능함",
+  "3cc3847a0d357761": "government, internet, industry 등 3개 이상의 보기가 문맥상 자연스러움",
+  "782cabc1bc63d301": "coming, hosting, starting 등 여러 보기가 문맥상 가능함",
+  "f73911df44aceee8": "assistance, opportunity, investment 등 여러 보기가 문맥상 자연스러움",
+  "e7cb368e5f43e330": "working, planning, something 등 3개 보기가 문맥상 자연스러움",
+  "006a02b16901af68": "news는 단수 취급이므로 What does the news say가 맞으며 문법이 어색함",
+  "4ad226e083d6cbf6": "문장이 너무 짧아 문맥이 부족하고 초등 수준에 어색함",
+  "bfc7c2ce5b81c593": "problems, images, offers 등 3개 보기가 문맥상 모두 가능함",
+  "d690c44007979df4": "mother, answer, browser 등 3개 보기가 문맥상 모두 가능함",
+  "8b2bf35978c3cfda": "room, place, shop 등 3개 보기가 문맥상 자연스러움",
+  "9297ddcc66a2b95c": "change, project, movie 등 3개 보기가 문맥상 모두 자연스러움",
+  "97a7e4fabe9f91e5": "could, should, might, must 등 여러 조동사가 문맥상 모두 자연스러움",
+  "8ce6838829cf2036": "can, could, would, might 등 여러 조동사가 문맥상 모두 가능함",
+  "5d6cd60d007d5c3b": "may, might, should 등 여러 조동사가 문맥상 모두 가능함",
+  "d3335634477d9b7b": "can, could, may, must 등 여러 조동사가 문맥상 모두 가능함",
+  "f866c198abb4f7ce": "can, will, would 등 여러 조동사가 문맥상 모두 가능함",
+  "d80408f2c2486da8": "news는 단수 취급이므로 What does the news say가 맞으며 문법이 어색함",
+  "bf80bb320d0e84d8": "초등 수준에 부적절하거나 민감한 소재임"
  }
 }
