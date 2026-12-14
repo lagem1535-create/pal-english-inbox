@@ -93,5 +93,15 @@
   "at": "2026-12-15",
   "ok": 282,
   "drop": 18
+ },
+ "reading-20261215-0842-elementary.json": {
+  "at": "2026-12-15",
+  "added": 21,
+  "skipped": 0
+ },
+ "reading-20261215-0842-middle.json": {
+  "at": "2026-12-15",
+  "added": 21,
+  "skipped": 0
  }
 }
