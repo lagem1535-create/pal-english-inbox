@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "For decades, public health campaigns have operated under the assumption that simply providing people with accurate medical facts will automatically lead to healthier choices. Policy makers printed calorie counts on menus, distributed pamphlets on balanced nutrition, and aired warnings about sedentary lifestyles, expecting rational consumers to adjust their habits accordingly. Yet behavioral economists have repeatedly demonstrated that human decision-making rarely follows such a neat, linear path. When individuals face immediate temptations—such as choosing a sugary snack over fresh fruit or skipping an evening workout after an exhausting day at work—the brain heavily discounts future health rewards in favor of instant comfort, a tendency known as present bias. Even people who genuinely care about their long-term well-being often struggle to translate abstract knowledge into daily discipline when tired or stressed. ( ① ) Recognizing this persistent gap between intention and action, researchers have turned to 'choice architecture,' the subtle design of physical and digital environments to nudge people toward better habits without restricting their freedom. ( ② ) In a workplace cafeteria, for instance, placing fresh salads and bottled water at eye level while moving sodas and pastries to a lower, less visible shelf can significantly increase nutritious selections without banning any items. ( ③ ) Crucially, these environmental nudges succeed not by lecturing consumers about long-term risks, but by making the healthier option the path of least resistance during moments of low willpower. ( ④ ) Consequently, effective health policy today relies as much on understanding everyday cognitive shortcuts as it does on sharing rigorous scientific evidence.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Why Scientific Facts Alone Fail to Change Health Habits",
+          "The Dangers of Eating Processed Sugar in the Workplace",
+          "How Cognitive Shortcuts Prevent People from Exercising",
+          "Strict Regulations as the Best Tool for Public Health"
+        ],
+        "a": 0,
+        "why": "첫 문장에서 의학적 사실 전달만으로는 건강한 선택이 이루어지지 않는다는 점을 지적하고, 현재 편향(present bias)과 선택 설계(choice architecture)를 통해 행동을 유도해야 함을 설명하고 있으므로 '과학적 사실만으로는 건강 습관을 바꾸기 어려운 이유'가 가장 적절한 제목입니다."
+      },
+      {
+        "s": "Where is the most appropriate place for the following sentence? \"However, simply removing unhealthy options often triggers resistance rather than lasting change.\"",
+        "c": [
+          "( ① )",
+          "( ② )",
+          "( ③ )",
+          "( ④ )"
+        ],
+        "a": 0,
+        "why": "제시문은 '건강에 해로운 선택지를 단순히 제거하는 것은 저항을 부른다'는 내용으로, ( ① ) 앞의 '지식을 일상적 실천으로 옮기기 어렵다'는 문제 제기와 ( ① ) 뒤의 '자유를 제한하지 않고(without restricting their freedom) 더 나은 습관으로 유도하는 선택 설계' 사이의 논리적 연결 고리로 가장 적절합니다."
+      },
+      {
+        "s": "Which of the following is NOT true according to the passage?",
+        "c": [
+          "People tend to value immediate comfort over future health benefits.",
+          "Choice architecture aims to guide behavior without taking away freedom.",
+          "Placing salads at eye level can raise healthy food choices in cafeterias.",
+          "Environmental nudges work best when they lecture people about risks."
+        ],
+        "a": 3,
+        "why": "'these environmental nudges succeed not by lecturing consumers about long-term risks'라고 명시되어 있으므로, 장기적 위험을 훈계할 때 가장 효과적이라는 4번은 본문과 일치하지 않습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "Throughout her sophomore year, Claire viewed the high school debate club not as a place for intellectual growth, but as a rigid scoreboard where every round was a final test of her personal worth. Whenever she lost a match, she would replay each argument in her head for days, convinced that a single stumble proved she lacked the quickness and intellect to compete at a high level. That anxious mindset began to shift during the regional finals, when she was paired with a freshman partner named Daniel, who had joined the team only two months earlier. Before their third round against the top-seeded school, Claire noticed Daniel calmly sketching small diagrams on the margin of his legal pad instead of frantically memorizing economic statistics. Curious, she asked how he stayed so composed against veteran opponents who had won multiple trophies. Daniel smiled and explained that he treated every debate like a collaborative puzzle: even if the opposing team dismantled his case, they were doing him a favor by showing him exactly where his reasoning needed repair. During the round, Claire tried to adopt his perspective. When the other side aggressively challenged her main evidence, she felt the familiar surge of panic rising in her chest. Yet instead of freezing or speaking defensively, she listened closely to the logical flaw they had exposed and adjusted her rebuttal on the spot. Although they narrowly lost the round by a single point, Claire walked out of the auditorium feeling strangely energized rather than defeated. For the first time, a loss felt less like a harsh verdict and more like _______.",
+    "qs": [
+      {
+        "s": "What does the passage suggest about Claire's change in attitude?",
+        "c": [
+          "She decided to quit the debate club to focus on academics.",
+          "She learned to view losses as opportunities to improve her reasoning.",
+          "She realized that memorizing statistics is useless in regional finals.",
+          "She became confident only because she won the final round."
+        ],
+        "a": 1,
+        "why": "Daniel의 조언을 받아들여 상대의 반박에서 논리의 허점을 발견하고 즉석에서 수정했으며, 패배 후에도 좌절 대신 에너지를 얻었다는 점에서 패배를 논리를 개선할 기회로 보게 되었음을 알 수 있습니다."
+      },
+      {
+        "s": "Which word is closest in meaning to 'dismantled' as used in the passage?",
+        "c": [
+          "Supported",
+          "Ignored",
+          "Took apart",
+          "Copied"
+        ],
+        "a": 2,
+        "why": "문맥상 상대 팀이 자신의 주장을 '무너뜨리거나 논파하더라도(dismantled his case)' 논리의 수리할 부분을 보여준다는 의미이므로 'Took apart(해체하다, 조목조목 반박하다)'가 가장 가깝습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank at the end of the passage?",
+        "c": [
+          "an unfair judgment from the judges",
+          "a useful map for her next step",
+          "a reason to avoid veteran opponents",
+          "a proof of her weak preparation"
+        ],
+        "a": 1,
+        "why": "마지막 문장에서 패배가 '가혹한 판결(a harsh verdict)'이 아니라 앞으로 나아갈 방향을 보여주는 긍정적 계기처럼 느껴졌다고 해야 하므로 '다음 단계를 위한 유용한 지도(a useful map for her next step)'가 가장 적절합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Hana: I'm honestly exhausted. My parents and I had another long argument last night about my college major. They keep insisting that I study accounting because it offers a stable career, while I really want to pursue industrial design.\nJoon: That sounds really tough. It's deeply frustrating when the people who care about you most seem to dismiss what genuinely excites you. Did they explain why they're so worried about design?\nHana: Mostly they think creative fields are unpredictable and financially risky. My dad kept bringing up my older cousin, who struggled for years to find steady work after graduating from art school. Whenever I try to explain how much I love building prototypes, I feel like they aren't even listening to my plan.\nJoon: I completely get why you feel unheard, especially when you've worked so hard on your portfolio. Still, maybe their pushback comes from fear rather than a lack of respect for your talent. When parents see economic uncertainty, they naturally try to protect us by pointing toward the safest path they know.\nHana: I suppose that's true. They've always worked hard to give me security. Even so, knowing they mean well doesn't make it any easier to give up a dream I've nurtured throughout high school.\nJoon: You don't necessarily have to give it up. What if you showed them how industrial design connects directly to essential industries—like medical devices, electric vehicles, or sustainable packaging—and laid out concrete employment data? Sometimes parents just need to see that your passion has a practical foundation.\nHana: That's actually a really smart approach. Instead of arguing about abstract feelings, I can organize a clear portfolio and a realistic career roadmap to share with them this weekend.",
+    "qs": [
+      {
+        "s": "What is the main purpose of Joon's advice to Hana?",
+        "c": [
+          "To persuade Hana to choose accounting for financial stability",
+          "To suggest bridging her parents' concerns with concrete career evidence",
+          "To encourage Hana to ignore her parents' opinions completely",
+          "To help Hana find a part-time job while still in high school"
+        ],
+        "a": 1,
+        "why": "Joon은 부모님의 반대가 경제적 불확실성에 대한 걱정에서 비롯된 것임을 짚어주며, 산업 디자인이 실제 산업과 어떻게 연결되는지 구체적인 취업 데이터와 함께 보여주라고 조언하고 있습니다."
+      },
+      {
+        "s": "Why does Hana's father mention her older cousin?",
+        "c": [
+          "To show that art school graduates always earn high salaries",
+          "To express concern about job instability in creative fields",
+          "To suggest that Hana ask her cousin for design lessons",
+          "To prove that accounting is harder than industrial design"
+        ],
+        "a": 1,
+        "why": "'Mostly they think creative fields are unpredictable and financially risky. My dad kept bringing up my older cousin, who struggled for years to find steady work after graduating from art school.'에서 창의적 분야의 직업적 불안정성에 대한 우려를 나타내기 위해 사촌을 언급했음을 알 수 있습니다."
+      },
+      {
+        "s": "How does Hana's attitude change by the end of the conversation?",
+        "c": [
+          "She becomes more defensive and refuses to talk to her dad.",
+          "She decides to abandon industrial design for her parents' sake.",
+          "She shifts from feeling frustrated to planning a practical presentation.",
+          "She realizes she does not have enough work for a portfolio."
+        ],
+        "a": 2,
+        "why": "처음에는 지치고 답답해했으나, 마지막에 'Instead of arguing about abstract feelings, I can organize a clear portfolio and a realistic career roadmap to share with them this weekend.'라며 실질적인 발표를 준비하는 방향으로 태도가 바뀌었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "In modern urban societies, chronic loneliness is frequently misunderstood as a purely private misfortune—the unfortunate result of personal shyness, social awkwardness, or an inability to communicate effectively with strangers. Yet a growing body of sociological research reveals that the physical and temporal architecture of our daily routines plays a decisive role in shaping whether friendships flourish or quietly fade over time. Unlike school years, which naturally bundle peers into shared classrooms, noisy cafeterias, and predictable weekly schedules, adulthood scatters individuals across demanding jobs, exhausting commutes, and home-based digital entertainment that rewards staying indoors every evening. Psychologists emphasize that close friendships rarely form from a single dramatic conversation; rather, they emerge gradually from repeated, unplanned interactions in what sociologists call 'third places'—informal gathering spots such as neighborhood cafes, public libraries, community gardens, or local hobby clubs. When those casual, recurring encounters disappear from a city's layout due to rising commercial rents or car-centered urban planning, even naturally outgoing people struggle to maintain meaningful social ties. Furthermore, the rise of curated social media feeds has created a powerful illusion of connection: scrolling through acquaintances' updates tricks the brain into feeling socially active while offering none of the mutual vulnerability and shared physical presence that real companionship requires. Therefore, addressing the modern friendship deficit requires far more than telling lonely individuals to be more confident or simply encouraging them to attend occasional networking events; it demands _______. Only when communities intentionally design accessible public spaces and shared weekly rhythms can casual acquaintances gradually grow into lasting friends.",
+    "qs": [
+      {
+        "s": "What is the main argument of the passage?",
+        "c": [
+          "Shy people are naturally less capable of forming adult friendships.",
+          "Social media platforms are the most effective third places for adults.",
+          "Modern loneliness is largely shaped by social structures and daily environments.",
+          "Adult friendships depend mainly on dramatic, deep conversations."
+        ],
+        "a": 2,
+        "why": "글 전체에서 외로움을 개인의 성격 탓으로만 돌리지 않고, 직장·통근·제3의 공간 부족 등 일상 구조와 환경이 우정 형성에 결정적 역할을 한다고 주장하고 있습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank?",
+        "c": [
+          "building environments that encourage regular, face-to-face contact",
+          "limiting the number of hours adults spend at neighborhood cafes",
+          "replacing community clubs with more efficient digital feeds",
+          "teaching students how to avoid unplanned social encounters"
+        ],
+        "a": 0,
+        "why": "빈칸 바로 다음 문장 'Only when communities intentionally design accessible public spaces and shared weekly rhythms can casual acquaintances gradually grow into lasting friends.'의 내용을 통해 정기적인 대면 접촉을 장려하는 환경 조성이 필요함을 알 수 있습니다."
+      },
+      {
+        "s": "According to the passage, why does social media fail to replace real companionship?",
+        "c": [
+          "It takes too much time away from long commutes.",
+          "It provides an illusion of connection without mutual vulnerability.",
+          "It prevents users from seeing updates from their acquaintances.",
+          "It only works well for people who are already outgoing."
+        ],
+        "a": 1,
+        "why": "'scrolling through acquaintances' updates tricks the brain into feeling socially active while offering none of the mutual vulnerability and shared physical presence that real companionship requires.' 문장에 근거가 명확히 나와 있습니다."
+      }
+    ]
+  }
+]
