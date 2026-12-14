@@ -23,6 +23,24 @@
   "d3335634477d9b7b": "can, could, may, must 등 여러 조동사가 문맥상 모두 가능함",
   "f866c198abb4f7ce": "can, will, would 등 여러 조동사가 문맥상 모두 가능함",
   "d80408f2c2486da8": "news는 단수 취급이므로 What does the news say가 맞으며 문법이 어색함",
-  "bf80bb320d0e84d8": "초등 수준에 부적절하거나 민감한 소재임"
+  "bf80bb320d0e84d8": "초등 수준에 부적절하거나 민감한 소재임",
+  "923f894e22ed07a3": "문맥이 부족해 patch와 wheel 모두 가능하거나 뜻이 모호함",
+  "b4b9aef8a449e7c0": "\"able of\"는 비문임(capable of 또는 able to가 맞음)",
+  "26db57fb13734ddf": "자살 관련 민감한 내용",
+  "0a5fd9063c571dcd": "\"make the best supporting role\" 표현이 문법적·의미적으로 부자연스러움",
+  "3cbe773fc6ddd6fb": "문장이 너무 짧아 문맥이 없고 failed, tried, placed 등 여러 보기가 모두 자연스럽게 들어감",
+  "7f8595169be62629": "총기·자살 등 폭력적이고 민감한 내용",
+  "b85be18d42b1dd22": "can, could 등 다른 조동사도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "ec36636c9294e0f7": "Could, Can도 정중한 요청으로 자연스럽게 맞아 정답이 3개 이상임",
+  "3f8dbd345ce7e2a9": "\"able of\"는 비문임(capable of 또는 able to가 맞음)",
+  "c7a2332f68080e4a": "could, would, must 등 다른 조동사도 문법적으로 자연스럽게 들어감",
+  "2de6a0b1ce6b1bc0": "\"make the best supporting role\" 표현이 부자연스럽고 might도 가능함",
+  "3d178f22dfa4d852": "\"able of\"는 비문임(capable of 또는 able to가 맞음)",
+  "e0b355e216a11c73": "\"make the best supporting role\" 표현이 부자연스러움",
+  "bba59f65e88d2d75": "\"more oil as\"는 비문임(more ... than이 맞음)",
+  "1de18c411971fae0": "betting, recording, watching 등 4개 보기가 모두 자연스럽게 들어감",
+  "dd4b5184e533055a": "bridges, brothers, laptops 등 모든 보기가 문맥상 자연스럽게 들어감",
+  "c007281ea4673801": "자살 시도 등 민감하고 불쾌한 내용",
+  "76522af51a6651c6": "자살 관련 민감한 내용"
  }
 }
