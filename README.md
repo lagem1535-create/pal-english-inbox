@@ -8,8 +8,8 @@ PAL 영어 문제은행(PALEnglish)에 들어갈 문제를 **만들고 · 검수
 |---|---|---|
 | 01:00 | Gemini | 짧은 독해 (학교급마다 50문제) → `prompts/reading.md` |
 | 03:17 | GitHub Actions `generate` | 단어·문법 자동 생성 (검수 전) |
-| 05:00 | Gemini | 03:17분 검수 → `prompts/review.md` |
 | 09:00 | Gemini | 긴 독해 (학교급마다 20문제) |
+| 12:00 | Gemini | 03:17분 단어·문법 검수 (점심) → `prompts/review.md` |
 | 13:00 | Gemini | 짧은 독해 20 + 긴 독해 10 |
 | 15:17 | GitHub Actions `generate` | 단어·문법 2차 생성 |
 | 17:00 | Gemini | 리스닝 (학교급마다 60문제) → `prompts/listening.md` |
