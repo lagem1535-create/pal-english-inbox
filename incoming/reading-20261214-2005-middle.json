@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Many students stay up late studying or looking at their phones, thinking they can catch up on sleep over the weekend. However, sleep scientists say that irregular sleep habits can harm both your body and your mood. During deep sleep, your brain organizes what you learned during the day and clears away waste. At the same time, your body repairs muscles and builds a stronger immune system. If you get less than eight hours of sleep on school nights, you may feel tired and find it harder to focus in class. Even worse, sleeping until noon on Sunday can confuse your internal body clock, making Monday morning feel much harder. Going to bed and waking up at a similar time every day is one of the simplest ways to protect your health.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Why Weekend Naps Are Always Helpful",
+          "The Importance of Regular Sleep for Students",
+          "How Phones Improve Your Memory at Night",
+          "Simple Exercises for Monday Mornings"
+        ],
+        "a": 1,
+        "why": "불규칙한 수면 습관이 몸과 기분에 해롭고 매일 비슷한 시간에 자고 일어나는 것이 건강을 지키는 방법이라는 내용으로, '학생들을 위한 규칙적인 수면의 중요성'이 가장 알맞은 제목입니다."
+      },
+      {
+        "s": "According to the passage, what does the brain do during deep sleep?",
+        "c": [
+          "It repairs tired muscles.",
+          "It builds the immune system.",
+          "It organizes daily learning and removes waste.",
+          "It resets the phone alarm for Monday."
+        ],
+        "a": 2,
+        "why": "'During deep sleep, your brain organizes what you learned during the day and clears away waste.' 문장에 뇌가 낮에 배운 것을 정리하고 노폐물을 제거한다고 명시되어 있습니다."
+      },
+      {
+        "s": "Why can sleeping until noon on Sunday be a problem?",
+        "c": [
+          "It makes you hungry before dinner.",
+          "It confuses your body clock and makes Monday harder.",
+          "It stops your brain from organizing memories.",
+          "It causes you to forget your homework."
+        ],
+        "a": 1,
+        "why": "'sleeping until noon on Sunday can confuse your internal body clock, making Monday morning feel much harder.'에서 생체 시계를 혼란시켜 월요일 아침을 더 힘들게 한다고 설명합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Last month, our middle school started a new buddy program for seventh-grade students who had just transferred from other towns. When Jiho walked into our classroom on a rainy Monday, he kept his eyes on his shoes and barely spoke. Our teacher asked me to show him around the school during the break. At first, our walk down the hallway felt quiet and awkward. Then I noticed a small soccer keychain hanging from his backpack. I asked him which team he liked, and his face suddenly lit up. We spent the rest of the break talking about our favorite players and weekend matches. By the end of the week, Jiho was eating lunch with my friends and laughing loudly. That simple question about a keychain helped turn a nervous newcomer into a close classmate.",
+    "qs": [
+      {
+        "s": "What is the main point of the story?",
+        "c": [
+          "A small shared interest helped a new student feel welcome.",
+          "Soccer is the most popular sport among seventh graders.",
+          "Transferring to a new school is always easy for students.",
+          "Teachers should choose lunch partners for every class."
+        ],
+        "a": 0,
+        "why": "마지막 문장 'That simple question about a keychain helped turn a nervous newcomer into a close classmate.'에서 작은 공통 관심사(축구)가 전학생이 적응하는 데 도움을 주었음을 알 수 있습니다."
+      },
+      {
+        "s": "Which is true about Jiho when he first arrived?",
+        "c": [
+          "He talked loudly with everyone in class.",
+          "He was quiet and looked down at his shoes.",
+          "He asked the narrator to play soccer right away.",
+          "He had already met the narrator's friends."
+        ],
+        "a": 1,
+        "why": "'When Jiho walked into our classroom on a rainy Monday, he kept his eyes on his shoes and barely spoke.' 문장에서 지호가 처음 왔을 때 신발만 내려다보며 거의 말을 하지 않았다고 나와 있습니다."
+      },
+      {
+        "s": "What changed the awkward atmosphere between the narrator and Jiho?",
+        "c": [
+          "The rain stopped outside the window.",
+          "The teacher joined their walk in the hallway.",
+          "The narrator asked about Jiho's soccer keychain.",
+          "They both forgot their homework on Monday."
+        ],
+        "a": 2,
+        "why": "'Then I noticed a small soccer keychain hanging from his backpack. I asked him which team he liked, and his face suddenly lit up.'에서 축구 열쇠고리에 대해 물어본 것이 분위기를 바꾸었음을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minjun: Mom, have you seen my science notebook? I put it on the dining table last night, and now it's gone.\nMom: Let me think. I cleared the table this morning before your dad left for work. Did it have a green cover?\nMinjun: Yes, that's the one! I need it for my presentation today.\nMom: Oh, I stacked all the notebooks on the bookshelf next to the sofa so they wouldn't get wet from breakfast.\nMinjun: Whew, I found it! Wait—my sister's English book is mixed in here too. Should I put it on her desk?\nMom: That would be really thoughtful, Minjun. She's still looking for it upstairs. Also, don't forget to grab your umbrella because the weather report said it might rain this afternoon.\nMinjun: Got it! I'll put her book on her desk and head out right away.",
+    "qs": [
+      {
+        "s": "Why was Minjun looking for his green notebook?",
+        "c": [
+          "He needed to return it to his sister.",
+          "He needed it for his science presentation.",
+          "He wanted to draw pictures in it.",
+          "He had to give it to his dad before work."
+        ],
+        "a": 1,
+        "why": "Minjun이 'Yes, that's the one! I need it for my presentation today.'라고 말했으므로 오늘 과학 발표를 위해 공책이 필요했습니다."
+      },
+      {
+        "s": "Where did Mom put Minjun's notebook?",
+        "c": [
+          "On the dining table",
+          "In Minjun's backpack",
+          "On the bookshelf next to the sofa",
+          "On his sister's desk upstairs"
+        ],
+        "a": 2,
+        "why": "엄마가 'I stacked all the notebooks on the bookshelf next to the sofa so they wouldn't get wet from breakfast.'라고 답했습니다."
+      },
+      {
+        "s": "What can be inferred about Minjun's sister?",
+        "c": [
+          "She already left for school without her bag.",
+          "She is at home looking for her English book.",
+          "She borrowed Minjun's umbrella this morning.",
+          "She hid Minjun's science notebook on purpose."
+        ],
+        "a": 1,
+        "why": "엄마가 'She's still looking for it upstairs.'라고 한 것으로 보아 여동생이 집 위층에서 영어 책을 찾고 있음을 추론할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "In a world filled with instant messages and social media, many teenagers think having hundreds of online followers means having many real friends. However, a true friendship is not measured by the number of likes on a photo. Real friends are the people who stay by your side even when you are not having your best day. They celebrate your success without feeling jealous, and they tell you the honest truth when you are about to make a mistake. Of course, building this kind of trust takes time and effort. You cannot expect someone to understand you if you never share your real feelings. Instead of chasing quick attention from strangers online, we should invest our time in _______ with the people who genuinely care about us.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Social media helps teenagers make hundreds of close friends.",
+          "True friendship is built on trust and genuine care, not online popularity.",
+          "Teenagers should stop using smartphones completely.",
+          "Honest friends never disagree with each other."
+        ],
+        "a": 1,
+        "why": "'a true friendship is not measured by the number of likes on a photo'와 'building this kind of trust takes time and effort'를 통해 진정한 우정은 온라인 인기가 아니라 신뢰와 진심 어린 배려로 쌓인다는 것이 글의 요지입니다."
+      },
+      {
+        "s": "According to the writer, what do real friends do?",
+        "c": [
+          "They leave likes on every photo you post.",
+          "They hide the truth so you won't feel bad.",
+          "They celebrate your success and give honest advice.",
+          "They only stay with you on your happiest days."
+        ],
+        "a": 2,
+        "why": "'They celebrate your success without feeling jealous, and they tell you the honest truth when you are about to make a mistake.' 문장에 근거가 있습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank?",
+        "c": [
+          "posting more pictures",
+          "deepening real conversations",
+          "counting online followers",
+          "ignoring our own feelings"
+        ],
+        "a": 1,
+        "why": "온라인의 빠른 관심 대신 진심으로 우리를 아끼는 사람들과 시간을 들여 신뢰를 쌓아야 한다는 문맥이므로 'deepening real conversations(진정한 대화를 깊게 하는 것)'가 가장 적절합니다."
+      }
+    ]
+  }
+]
