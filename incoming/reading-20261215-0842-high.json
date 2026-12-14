@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Long-term scientific progress often depends less on single breakthroughs than on cumulative infrastructure that makes future inquiry faster and more reliable. Shared calibration standards, open reference datasets, and well-documented experimental protocols allow independent teams to test whether a result holds across different instruments and populations. Without such common ground, seemingly impressive findings can stall in replication disputes or remain locked inside isolated laboratories. [A] Yet building and maintaining shared infrastructure is frequently under-rewarded compared with publishing flashy initial claims. [B] Funding cycles often favor short-term novelty over the unglamorous labor of curating documentation, checking edge cases, or maintaining archival tools. [C] When researchers treat reproducibility as an afterthought, the cost is borne later by newcomers who waste months reconstructing missing steps. [D] Sustaining reliable science therefore requires institutional incentives that value careful verification and shared foundations alongside bold hypotheses.",
+    "qs": [
+      {
+        "s": "Which title best captures the central argument of the passage?",
+        "c": [
+          "Why Shared Scientific Infrastructure and Verification Need Lasting Support",
+          "Why Solo Laboratories Should Never Share Data or Protocols",
+          "How to Eliminate All Experiments in Modern Science",
+          "A Chronological History of Laboratory Glassware"
+        ],
+        "a": 0,
+        "why": "공용 기준·데이터·재현성 인프라가 장기적 과학 발전에 필수적이며, 이를 뒷받침하는 제도적 유인이 필요하다는 글의 주제를 잘 나타냅니다."
+      },
+      {
+        "s": "Look at [A], [B], [C], and [D]. Where would the sentence 'A single laboratory may struggle to spot subtle biases that become obvious in broader comparisons.' best fit?",
+        "c": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "독립적 검증과 공통 기반의 중요성을 말한 뒤, [A]에서 단일 실험실의 한계를 짚고 'Yet building and maintaining shared infrastructure...'의 역접 흐름으로 이어지기에 [A]가 자연스럽습니다."
+      },
+      {
+        "s": "Which statement is NOT supported by the passage?",
+        "c": [
+          "Unpublished or poorly documented steps can cost later researchers time when reconstructing work.",
+          "Shared reference datasets and protocols help test findings across different settings.",
+          "Funding cycles always prioritize long-term maintenance over initial novelty.",
+          "Institutional incentives matter for sustaining reliable scientific work."
+        ],
+        "a": 2,
+        "why": "지문은 'Funding cycles often favor short-term novelty over the unglamorous labor...'라고 하므로, 항상 장기 유지 보수를 우선시한다는 선택지는 사실과 다릅니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Urban transit planners increasingly evaluate street design not merely by vehicle throughput at peak minutes but by how reliably people move across an entire network. Widening roads at a single bottleneck sometimes shifts congestion a few blocks downstream or encourages more car trips that offset initial gains. By contrast, dedicated bus lanes, protected bikeways, and well-timed pedestrian crossings improve predictability for travelers who do not drive alone. [A] Such measures also make walking and cycling safer for older residents and students navigating busy intersections. [B] Nevertheless, reallocating street space often sparks debate because merchants and drivers may worry about immediate changes to parking or turning movements. [C] Pilot projects with clear before-and-after measurements can help communities test adjustments and address practical concerns with evidence rather than conjecture. [D] Effective mobility policy weighs competing everyday needs while keeping safety and reliability at the center.",
+    "qs": [
+      {
+        "s": "In which position marked [A] through [D] would 'Clear data on travel times and safety can turn abstract disputes into concrete problem-solving.' fit most logically?",
+        "c": [
+          "[C]",
+          "[A]",
+          "[B]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "[C] 바로 앞 문장에서 파일럿 프로젝트와 전후 측정의 역할을 언급했고, 바로 뒤 문장에서도 'evidence rather than conjecture'로 이어지므로 [C]가 가장 적절합니다."
+      },
+      {
+        "s": "Why might widening a road at a single bottleneck fail to solve congestion long-term?",
+        "c": [
+          "It can shift congestion downstream or attract extra car trips that cancel gains",
+          "It automatically removes all traffic lights in the city",
+          "It prevents buses from using roads",
+          "It makes sidewalks wider than highways"
+        ],
+        "a": 0,
+        "why": "지문의 'Widening roads at a single bottleneck sometimes shifts congestion a few blocks downstream or encourages more car trips that offset initial gains.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What does 'conjecture' most closely mean in the passage?",
+        "c": [
+          "Guesswork or supposition without firm evidence",
+          "Certified engineering blueprint",
+          "Permanent legal statute",
+          "Public transit ticket"
+        ],
+        "a": 0,
+        "why": "'with evidence rather than conjecture'의 대조 구조상 추측이나 가정을 뜻하는 'Guesswork or supposition without firm evidence'가 정답입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "When Sora accepted a summer internship at a small coastal weather station, she anticipated spending her days staring at radar screens inside a quiet office. Instead, her mentor handed her a clipboard, a handheld anemometer, and waterproof boots before walking out onto a windswept breakwater. Gusts whipped sea spray across the concrete blocks while Sora recorded wind speeds and wave intervals at ten-minute intervals. At first, her numbers seemed chaotic, scattered with sudden spikes and lulls. Over three weeks, however, comparing her field logs against barometric pressure trends revealed how local thermal breezes interacted with approaching fronts. By the end of the summer, Sora understood why raw field measurements gain meaning only when interpreted alongside broader atmospheric patterns.",
+    "qs": [
+      {
+        "s": "How did Sora's view of field measurements develop over the summer?",
+        "c": [
+          "She saw that raw readings make fuller sense when read alongside broader atmospheric patterns",
+          "She concluded that barometric pressure never changes near the coast",
+          "She decided never to step outside during breezy weather",
+          "She found that ten-minute intervals are impossible to record"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'raw field measurements gain meaning only when interpreted alongside broader atmospheric patterns.'에서 소라의 깨달음을 확인할 수 있습니다."
+      },
+      {
+        "s": "What equipment did Sora carry onto the breakwater?",
+        "c": [
+          "A clipboard, a handheld anemometer, and waterproof boots",
+          "A telescope, a violin, and a compass",
+          "A sewing machine, a hammer, and a ladder",
+          "A kitchen scale, a frying pan, and a ruler"
+        ],
+        "a": 0,
+        "why": "지문의 'handed her a clipboard, a handheld anemometer, and waterproof boots'에서 명시되어 있습니다."
+      },
+      {
+        "s": "Which detail is NOT mentioned in the passage?",
+        "c": [
+          "Recording wind speeds and wave intervals every ten minutes",
+          "Comparing field logs with barometric pressure trends",
+          "Sora's initial expectation of working quietly indoors",
+          "The exact salary Sora received for the internship"
+        ],
+        "a": 3,
+        "why": "인턴십 급여 금액은 지문에 언급되어 있지 않으며, 나머지 세 항목은 모두 지문에 나옵니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Prof. Park: You have a compelling prototype for the energy-harvesting floor tile, Minseo, yet I wonder about durability under daily foot traffic.\nMinseo: That's the exact bottleneck we've been testing this month, Professor. Early piezoelectric layers cracked after repeated heavy impacts.\nProf. Park: A fragile sensor inside a high-traffic floor won't survive real buildings, no matter how high its peak voltage looks in a lab.\nMinseo: Agreed. We added a flexible elastomer cushion beneath the active layer, which lowered peak output slightly but tripled its cycle life in our fatigue test.\nProf. Park: Trading a small peak gain for much longer endurance is pragmatic engineering—provided you also measure output across realistic walking paces.\nMinseo: We're running slow and brisk pace trials next week so we have complete durability data.",
+    "qs": [
+      {
+        "s": "What trade-off did Minseo's team make by adding an elastomer cushion?",
+        "c": [
+          "They accepted a slightly lower peak output in exchange for much longer cycle life",
+          "They eliminated all sensors so the tile would never move",
+          "They doubled the weight of the tile while halving durability",
+          "They stopped running any fatigue tests"
+        ],
+        "a": 0,
+        "why": "민서의 대사 'which lowered peak output slightly but tripled its cycle life in our fatigue test.'에서 트레이드오프를 확인할 수 있습니다."
+      },
+      {
+        "s": "Why did early piezoelectric layers fail in testing?",
+        "c": [
+          "They cracked after repeated heavy impacts",
+          "They melted under cold water",
+          "They produced too much electricity to store",
+          "They could not be attached to concrete"
+        ],
+        "a": 0,
+        "why": "민서의 대사 'Early piezoelectric layers cracked after repeated heavy impacts.'에서 직접 확인됩니다."
+      },
+      {
+        "s": "What does 'pragmatic' most nearly mean in Prof. Park's response?",
+        "c": [
+          "Practical and focused on real-world results",
+          "Purely decorative and impractical",
+          "Secretive and unverified",
+          "Temporary and careless"
+        ],
+        "a": 0,
+        "why": "실제 건물 환경에서의 내구성과 활용성을 중시하는 공학적 태도를 가리키므로 'Practical and focused on real-world results'가 적절합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Debates over economic policy often frame choices as a rigid clash between growth and environmental protection, yet that binary can obscure where efficiency and ecological care align. Improving insulation in older buildings, upgrading industrial heat recovery, and reducing material waste during manufacturing can lower operating costs while cutting emissions. [A] At the same time, pretending there are zero trade-offs invites policy failure when transitioning away from legacy systems involves real adjustment costs for workers and regions. [B] Transparently acknowledging transition friction allows policymakers to pair cleaner standards with retraining, grid upgrades, and targeted support rather than ignoring affected communities. [C] Progress becomes more durable when environmental goals are integrated into practical industrial planning rather than treated as an optional add-on. [D] Honest accounting of both co-benefits and transition costs builds broader public trust over time.",
+    "qs": [
+      {
+        "s": "Which title best summarizes the passage?",
+        "c": [
+          "Beyond Growth-Versus-Environment Clichés: Co-Benefits and Practical Transitions",
+          "Why Industrial Efficiency Always Increases Energy Waste",
+          "How to Avoid All Worker Retraining During Economic Shifts",
+          "A Guide to Heating Homes Without Insulation"
+        ],
+        "a": 0,
+        "why": "성장 대 환경의 이분법을 넘어 동반 이익(co-benefits)과 전환 비용·지원 정책을 함께 다루는 글의 요지를 잘 담고 있습니다."
+      },
+      {
+        "s": "Look at [A], [B], [C], and [D]. Where would 'Some energy-saving upgrades even pay for themselves through lower utility bills.' best fit?",
+        "c": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "단열·열 회수·폐기물 감축이 운영 비용을 낮춘다는 앞 문장을 구체적으로 뒷받침하고, [A] 뒤의 'At the same time' 반전으로 넘어가기에 [A]가 알맞습니다."
+      },
+      {
+        "s": "Why does the author emphasize acknowledging transition costs?",
+        "c": [
+          "So policies can pair standards with support like retraining and grid upgrades for affected groups",
+          "To prove that workers should never receive training",
+          "Because legacy systems never require adjustment",
+          "To stop communities from discussing public policy"
+        ],
+        "a": 0,
+        "why": "지문의 'Transparently acknowledging transition friction allows policymakers to pair cleaner standards with retraining, grid upgrades, and targeted support...'에서 이유를 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Historical archives are rarely neutral mirrors of the past; instead, they reflect which records were preserved, cataloged, and judged worth keeping by earlier institutions. Official letters, tax ledgers, and court transcripts often survive in abundance, whereas everyday conversations, informal agreements, or minority perspectives may leave far fewer traces. [A] Historians who read archives critically ask not only what a document states directly, but also who authored it, for what audience, and what silences exist between the lines. [B] Cross-checking written records against material artifacts, oral histories, and local maps helps reconstruct a fuller picture of ordinary life. [C] Rather than dismissing archival evidence as biased beyond use, careful scholarship treats source limitations as clues to power and perspective. [D] Understanding how records were shaped is essential to interpreting history responsibly.",
+    "qs": [
+      {
+        "s": "Which statement does NOT align with the passage?",
+        "c": [
+          "Historical archives automatically preserve every everyday conversation in equal detail.",
+          "Official records often survive more abundantly than some everyday or minority traces.",
+          "Comparing written sources with artifacts and maps can enrich historical reconstruction.",
+          "Examining who wrote a document and for whom helps critical archive reading."
+        ],
+        "a": 0,
+        "why": "지문은 'everyday conversations, informal agreements, or minority perspectives may leave far fewer traces'라고 밝히고 있으므로 첫 번째 선택지는 글의 내용과 다릅니다."
+      },
+      {
+        "s": "In which position marked [A] through [D] would 'Because preservation itself is selective, gaps in the record are meaningful rather than accidental.' fit best?",
+        "c": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]"
+        ],
+        "a": 0,
+        "why": "기록의 선별적 보존과 남는 흔적의 차이를 설명한 뒤, 기록의 공백이 우연이 아님을 짚어 비판적 독해([A] 이후 문장)로 연결하는 [A] 위치가 적합합니다."
+      },
+      {
+        "s": "What does 'silences' most nearly mean in the context of reading archives?",
+        "c": [
+          "Omitted voices, unrecorded details, or topics left out of surviving sources",
+          "Soundproof rooms inside a library",
+          "Typographical errors in printed books",
+          "Quiet footsteps in a hallway"
+        ],
+        "a": 0,
+        "why": "문서에서 누가 누구를 위해 썼는지와 함께 무엇이 빠져 있는지를 살피는 맥락이므로 'Omitted voices, unrecorded details, or topics left out of surviving sources'가 정답입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "When Yuna inherited her uncle's collection of pocket watches and mechanical timers, most of the springs were wound tight or gummed up with decades-old oil. Instead of forcing stuck gears with pliers, she spent a month learning how escapements release energy in tiny, measured pulses. Using a magnifying loupe and clean solvent, she freed one brass balance wheel at a time and logged every adjustment in a small notebook. On the evening the first pocket watch ticked steadily on her workbench, Yuna felt a quiet thrill that no pre-assembled gadget had ever given her. Patience with delicate mechanics taught her how small, well-timed parts sustain an entire system.",
+    "qs": [
+      {
+        "s": "Why did Yuna avoid forcing stuck gears with pliers?",
+        "c": [
+          "She took time to understand the mechanism and work carefully with delicate parts",
+          "Pliers are made only of soft rubber",
+          "Her uncle asked her to throw every watch away",
+          "Mechanical timers have no gears inside"
+        ],
+        "a": 0,
+        "why": "지문에서 유나가 억지로 힘을 가하기보다 탈진기 작동 원리를 익히고 돋보기와 용제로 정밀하게 작업했다고 설명합니다."
+      },
+      {
+        "s": "What did Yuna record in her small notebook?",
+        "c": [
+          "Every adjustment she made",
+          "The daily weather forecast for winter",
+          "Scores from a school soccer match",
+          "Recipes for fruit jam"
+        ],
+        "a": 0,
+        "why": "지문의 'logged every adjustment in a small notebook.'에서 확인됩니다."
+      },
+      {
+        "s": "What lesson did Yuna take from working on the watches?",
+        "c": [
+          "Small, well-timed parts can sustain an entire system",
+          "Rushing repairs always produces better results",
+          "Oil never dries out over decades",
+          "Pocket watches cannot keep steady time"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'taught her how small, well-timed parts sustain an entire system.'에서 직접 확인할 수 있습니다."
+      }
+    ]
+  }
+]
