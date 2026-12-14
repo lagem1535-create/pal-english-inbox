@@ -58,5 +58,10 @@
   "at": "2026-12-14",
   "ok": 282,
   "drop": 18
+ },
+ "reading-20261214-2005-elementary.json": {
+  "at": "2026-12-14",
+  "added": 12,
+  "skipped": 0
  }
 }
