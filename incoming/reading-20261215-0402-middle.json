@@ -1,0 +1,952 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Science Lab Safety Reminder: Before starting any chemistry experiment, always tie back long hair and put on safety goggles. Never taste or smell chemicals directly from a beaker; instead, gently wave your hand above the opening to catch a faint scent. If any liquid spills on the table, notify your teacher immediately rather than wiping it with a bare hand.",
+    "qs": [
+      {
+        "s": "What should students do if liquid spills on the lab table?",
+        "c": [
+          "Cover it with a notebook",
+          "Smell it to see what it is",
+          "Wipe it quickly with their hand",
+          "Inform the teacher right away"
+        ],
+        "a": 3,
+        "why": "'If any liquid spills on the table, notify your teacher immediately'라고 했으므로 즉시 선생님께 알려야 합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Many students think reading faster means reading better, but slowing down often helps you understand more. When you pause to picture a scene or ask yourself why a character made a choice, the story stays in your memory longer. Reading is not a race to finish pages; it is a quiet conversation between you and the author.",
+    "qs": [
+      {
+        "s": "What is the author's main point about reading?",
+        "c": [
+          "Finishing books quickly is the best goal",
+          "Slowing down improves understanding and memory",
+          "Readers should avoid asking questions while reading",
+          "Only fiction books require imagination"
+        ],
+        "a": 1,
+        "why": "'slowing down often helps you understand more'와 'the story stays in your memory longer'에서 천천히 읽는 것이 이해와 기억에 도움이 된다고 말하고 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Last month, Jiwon noticed she was spending almost all her allowance on iced drinks after school. To change this habit, she wrote down every purchase in a small memo app for two weeks. Seeing the total amount surprised her. Now she brings a water bottle from home and saves half of her weekly allowance for a new bicycle.",
+    "qs": [
+      {
+        "s": "What made Jiwon realize she was spending too much?",
+        "c": [
+          "Her friend told her to buy a bicycle",
+          "The price of iced drinks doubled",
+          "Her parents checked her bank account",
+          "She recorded every purchase for two weeks"
+        ],
+        "a": 3,
+        "why": "'she wrote down every purchase in a small memo app for two weeks. Seeing the total amount surprised her.'라고 했으므로 2주간 지출을 기록하고 총액을 본 것이 계기였습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minseo: Are you joining the weekend river cleanup? Hana: I want to, but I heard we have to bring our own tools. Minseo: Actually, the city office provides gloves, trash bags, and tongs. You only need to wear sturdy sneakers and bring drinking water. Hana: Oh, that is convenient! Let us sign up together after lunch.",
+    "qs": [
+      {
+        "s": "What do volunteers need to bring themselves?",
+        "c": [
+          "A signed permission form",
+          "Trash bags",
+          "Gloves and tongs",
+          "Sturdy sneakers and drinking water"
+        ],
+        "a": 3,
+        "why": "'You only need to wear sturdy sneakers and bring drinking water.'라고 민서가 말했으므로 튼튼한 운동화와 마실 물만 챙기면 됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "In 1941, Swiss engineer George de Mestral went for a walk in the woods with his dog. Afterward, he noticed tiny burrs sticking tightly to his pants and his dog's fur. Looking at them under a microscope, he saw hundreds of tiny hooks catching onto loops in the fabric. This simple observation inspired him to invent Velcro.",
+    "qs": [
+      {
+        "s": "How did George de Mestral get the idea for Velcro?",
+        "c": [
+          "From observing burrs stuck to clothes and fur",
+          "From designing new dog collars",
+          "From fixing a broken microscope",
+          "From studying bird feathers"
+        ],
+        "a": 0,
+        "why": "'he noticed tiny burrs sticking tightly to his pants and his dog's fur... This simple observation inspired him to invent Velcro.'라고 했으므로 도꼬마리 열매(burrs)를 관찰한 것이 계기였습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Unlike most birds, penguins cannot fly through the air, yet they are extraordinary swimmers. Their wings have evolved into stiff, flat flippers that push powerfully through ocean water. A thick layer of fat under their skin keeps them warm in freezing seas, while their black-and-white feathers help hide them from predators above and below.",
+    "qs": [
+      {
+        "s": "What helps penguins swim powerfully in the ocean?",
+        "c": [
+          "Their long tail feathers",
+          "Their light, hollow bones",
+          "Their stiff, flat flippers",
+          "Their thick layer of fat"
+        ],
+        "a": 2,
+        "why": "'Their wings have evolved into stiff, flat flippers that push powerfully through ocean water.'라고 했으므로 단단하고 납작한 지느러미 모양의 날개 덕분입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Space junk—broken satellites, old rocket parts, and tiny paint flakes—is becoming a serious problem above Earth. Even a metal screw traveling at thousands of kilometers per hour can damage a working spacecraft. Scientists are now testing giant nets and magnetic arms to capture large pieces of debris before space becomes too crowded for safe exploration.",
+    "qs": [
+      {
+        "s": "Why is even a tiny piece of space junk dangerous?",
+        "c": [
+          "It blocks sunlight from reaching Earth",
+          "It attracts other satellites",
+          "It moves at extremely high speeds",
+          "It burns up in the ocean"
+        ],
+        "a": 2,
+        "why": "'Even a metal screw traveling at thousands of kilometers per hour can damage a working spacecraft.'라고 했으므로 매우 빠른 속도로 이동하기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Waiter: Good evening. Are you ready to order? Customer: Yes, I would like the mushroom pasta, please. Does it contain any peanuts? Waiter: No, it is peanut-free, though it is cooked with cream and garlic. Customer: That is totally fine. I am only allergic to nuts. Could I also get a glass of sparkling water?",
+    "qs": [
+      {
+        "s": "Why did the customer ask about peanuts?",
+        "c": [
+          "She wants extra peanuts on top",
+          "She is ordering for a friend",
+          "She has a nut allergy",
+          "She dislikes the taste of mushrooms"
+        ],
+        "a": 2,
+        "why": "'I am only allergic to nuts.'라고 말했으므로 견과류 알레르기가 있기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During the school relay race, Taeho dropped the baton right before the final corner. For a second, he froze, thinking his team had lost. Then he heard his teammates cheering from the sidelines. Taeho quickly picked up the baton and sprinted as hard as he could. His team finished third, and everyone hugged him for never giving up.",
+    "qs": [
+      {
+        "s": "What did Taeho do after dropping the baton?",
+        "c": [
+          "He walked off the track",
+          "He asked the referee to restart",
+          "He handed an extra baton to a teammate",
+          "He picked it up and ran as fast as he could"
+        ],
+        "a": 3,
+        "why": "'Taeho quickly picked up the baton and sprinted as hard as he could.'라고 했으므로 바통을 줍고 끝까지 전력 질주했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "School Orchestra Auditions: We are looking for new violin, cello, and flute players for the fall concert. Auditions will take place in the music room on September 18 from 3:30 to 5:00 p.m. Please prepare one two-minute piece of your choice. Sheet music stands will be provided, but you must bring your own instrument.",
+    "qs": [
+      {
+        "s": "What should students prepare for the audition?",
+        "c": [
+          "One two-minute piece of their choice",
+          "Two different orchestral songs",
+          "Their own sheet music stand",
+          "A written essay about music"
+        ],
+        "a": 0,
+        "why": "'Please prepare one two-minute piece of your choice.'라고 했으므로 자유곡 2분 분량 한 곡을 준비해야 합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Buying clothes every month for low prices might seem like a bargain, but 'fast fashion' harms the planet. Factories use huge amounts of water and energy to make cheap shirts that people wear only a few times. Repairing torn clothes, swapping jackets with friends, or shopping at secondhand stores are simple ways to reduce waste.",
+    "qs": [
+      {
+        "s": "Which is NOT suggested as a way to reduce clothing waste?",
+        "c": [
+          "Buying cheaper shirts every month",
+          "Repairing torn clothes",
+          "Swapping jackets with friends",
+          "Shopping at secondhand stores"
+        ],
+        "a": 0,
+        "why": "'Repairing torn clothes, swapping jackets with friends, or shopping at secondhand stores'가 제안되었고, 매달 싼 옷을 사는 것은 환경에 해로운 행동으로 언급되었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Yujin: Did you see the new smart trash can in the cafeteria? Daniel: No, what does it do? Yujin: It has a small sensor that opens the lid when you wave your hand, so you never have to touch it. Daniel: Cool! Does it sort plastic and paper automatically too? Yujin: Not yet—we still have to choose the right bin ourselves.",
+    "qs": [
+      {
+        "s": "What can the new smart trash can do?",
+        "c": [
+          "Open its lid when you wave your hand",
+          "Sort plastic and paper automatically",
+          "Wash dirty food trays",
+          "Send alerts when it is full"
+        ],
+        "a": 0,
+        "why": "'It has a small sensor that opens the lid when you wave your hand'라고 유진이가 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Before paper became common in Europe, people wrote important books on parchment made from animal skin. Because preparing parchment took months and cost a great deal, books were rare and expensive. In some libraries, valuable books were even chained to wooden desks so readers could study them without taking them home.",
+    "qs": [
+      {
+        "s": "Why were books chained to desks in some old libraries?",
+        "c": [
+          "Because the parchment was too heavy",
+          "To keep pages from blowing away",
+          "To help readers find the right desk",
+          "Because they were rare and expensive"
+        ],
+        "a": 3,
+        "why": "'books were rare and expensive. In some libraries, valuable books were even chained to wooden desks'라고 했으므로 귀하고 비쌌기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "For a school project, Boram interviewed a museum conservator named Ms. Song. Boram expected her to spend all day painting old pictures, but Ms. Song explained that her real job is preventing damage. She carefully checks room humidity, cleans dust with soft brushes, and examines tiny cracks under special lights to protect historical art.",
+    "qs": [
+      {
+        "s": "What surprised Boram about Ms. Song's job?",
+        "c": [
+          "She guides tour groups around the museum",
+          "She paints new pictures every day",
+          "She buys old paintings from other countries",
+          "She works mainly on preventing damage rather than painting"
+        ],
+        "a": 3,
+        "why": "'Boram expected her to spend all day painting old pictures, but Ms. Song explained that her real job is preventing damage.'라고 했으므로 손상을 예방하는 일이 주 업무라는 점이 달랐습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Train Station Notice: Due to track maintenance, the 9:15 a.m. express train to Daejeon will depart from Platform 4 instead of Platform 2 this Sunday. Passengers holding reserved seats do not need to exchange their tickets. Please arrive at least ten minutes early, as the stairs to Platform 4 are under repair and the elevator may be crowded.",
+    "qs": [
+      {
+        "s": "Why should passengers arrive ten minutes early this Sunday?",
+        "c": [
+          "To exchange their reserved tickets",
+          "Because stairs are under repair and the elevator may be busy",
+          "Because the train will leave earlier",
+          "To check in heavy luggage"
+        ],
+        "a": 1,
+        "why": "'as the stairs to Platform 4 are under repair and the elevator may be crowded.'라고 했으므로 계단 수리와 엘리베이터 혼잡 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Sitting at a desk for hours while studying can make your neck and shoulders stiff. Every forty-five minutes, try standing up for a two-minute stretch. Roll your shoulders backward, look away from your screen toward a distant window, and take three slow breaths. These short breaks actually refresh your brain and help you concentrate better afterward.",
+    "qs": [
+      {
+        "s": "According to the passage, what is a benefit of taking short stretch breaks?",
+        "c": [
+          "It makes your desk feel more comfortable",
+          "It refreshes your brain and improves focus",
+          "It replaces the need for outdoor exercise",
+          "You can finish homework in half the time"
+        ],
+        "a": 1,
+        "why": "'These short breaks actually refresh your brain and help you concentrate better afterward.'라고 했으므로 뇌를 상쾌하게 하고 집중력을 높여줍니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Seojun: Ms. Park, I left my gym uniform in the locker room yesterday, and now I cannot find it. Ms. Park: Did you check the Lost and Found box near the front office? Seojun: Yes, I looked there this morning, but it was not inside. Ms. Park: Let us check with the janitor after lunch; he locks the gym every evening.",
+    "qs": [
+      {
+        "s": "Where has Seojun already looked for his gym uniform?",
+        "c": [
+          "At the janitor's office",
+          "In the Lost and Found box",
+          "On the playground",
+          "In Ms. Park's classroom"
+        ],
+        "a": 1,
+        "why": "'Did you check the Lost and Found box near the front office? Seojun: Yes, I looked there this morning'라고 했으므로 분실물 보관함은 이미 확인했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "When Jihoon's grandmother moved into a smaller apartment, she had to give away many old things. Jihoon helped her sort through dusty boxes in the attic. Inside a wooden chest, they found his father's childhood baseball glove and a faded team photo. His grandmother laughed and said Jihoon's father used to sleep with that glove under his pillow.",
+    "qs": [
+      {
+        "s": "What did Jihoon and his grandmother find in the wooden chest?",
+        "c": [
+          "His father's old baseball glove and a photo",
+          "His grandmother's wedding dress",
+          "Jihoon's baby shoes",
+          "A box of antique coins"
+        ],
+        "a": 0,
+        "why": "'they found his father's childhood baseball glove and a faded team photo.'라고 했으므로 아버지의 어린 시절 야구 글러브와 사진을 발견했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Text messages are fast and convenient, yet they often cause misunderstandings between friends. Without seeing someone's face or hearing their tone of voice, a short reply like 'Okay' or 'Fine' can easily sound angry. When a serious topic comes up, calling your friend or talking in person is much safer than sending rapid texts.",
+    "qs": [
+      {
+        "s": "Why can short text replies cause misunderstandings?",
+        "c": [
+          "Text messages cost too much money",
+          "Friends reply too slowly",
+          "Phones often delete important words",
+          "You cannot see facial expressions or hear tone of voice"
+        ],
+        "a": 3,
+        "why": "'Without seeing someone's face or hearing their tone of voice, a short reply like \"Okay\" or \"Fine\" can easily sound angry.'라고 했으므로 표정이나 말투를 알 수 없기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Urban Sketching Club! Do you enjoy drawing buildings, cafés, or busy street scenes? Join our middle school sketching group every other Saturday at 10:00 a.m. We meet at a different neighborhood park each session. Beginners are warmly welcome—bring only a small sketchbook and a black pen. No grades, no pressure, just creative fun!",
+    "qs": [
+      {
+        "s": "Who can join the Urban Sketching Club?",
+        "c": [
+          "High school students only",
+          "Only advanced art students",
+          "Beginners as well as experienced drawers",
+          "Anyone who owns oil paints"
+        ],
+        "a": 2,
+        "why": "'Beginners are warmly welcome'라고 했으므로 초보자도 참여할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "A sudden thick fog covered the harbor town early Saturday morning. Boats stayed tied safely to the wooden docks because captains could barely see ten meters ahead. By ten o'clock, warm sunlight broke through the mist, slowly clearing the bay. Soon, fishing boats began heading out one by one across the calm blue water.",
+    "qs": [
+      {
+        "s": "Why did the boats stay at the docks early Saturday morning?",
+        "c": [
+          "The captains could not see well in the thick fog",
+          "The harbor was closed for repairs",
+          "The sea waves were too high",
+          "It was raining heavily"
+        ],
+        "a": 0,
+        "why": "'Boats stayed tied safely to the wooden docks because captains could barely see ten meters ahead.'라고 했으므로 짙은 안개 때문에 시야가 확보되지 않았기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Nari: What are you making with those old bottle caps? Owen: Our art teacher asked us to create a mosaic using recycled items. Nari: That dolphin shape looks amazing! How do you attach the caps? Owen: I glue them onto a piece of thick cardboard first, and later we will paint the background ocean blue.",
+    "qs": [
+      {
+        "s": "What material is Owen using as the base for his mosaic?",
+        "c": [
+          "A wooden board",
+          "Thick cardboard",
+          "Glass tiles",
+          "White canvas"
+        ],
+        "a": 1,
+        "why": "'I glue them onto a piece of thick cardboard first'라고 했으므로 두꺼운 판지(cardboard)를 바탕 재료로 쓰고 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "City Bike-Share Update: Starting May 1, riders can rent electric bicycles at all 25 subway stations. The first thirty minutes remain free for students with a registered transit card. After that, a small fee applies every fifteen minutes. Please remember to park bikes inside the painted yellow zones so sidewalks stay clear for pedestrians.",
+    "qs": [
+      {
+        "s": "How long can students ride for free with a registered transit card?",
+        "c": [
+          "45 minutes",
+          "25 minutes",
+          "15 minutes",
+          "30 minutes"
+        ],
+        "a": 3,
+        "why": "'The first thirty minutes remain free for students with a registered transit card.'라고 했으므로 처음 30분 동안 무료입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Wetlands are often mistaken for useless muddy swamps, yet they work like Earth's natural sponges. During heavy rainstorms, wetlands soak up extra water and help prevent nearby towns from flooding. They also filter dirt and harmful chemicals out of rivers while providing safe homes for frogs, migratory birds, and countless water plants.",
+    "qs": [
+      {
+        "s": "Why does the author compare wetlands to sponges?",
+        "c": [
+          "They are full of tiny holes made by frogs",
+          "They are soft to walk on",
+          "They absorb extra rainwater and prevent floods",
+          "They dry up quickly in summer"
+        ],
+        "a": 2,
+        "why": "'wetlands soak up extra water and help prevent nearby towns from flooding.'라고 했으므로 빗물을 흡수해 홍수를 막아주기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Sumin: Why did the egg sink in plain tap water but float in the second glass? Teacher: Look at what I stirred into the second glass before we started. Sumin: Oh, you added several spoons of salt! Teacher: Right. Salt makes the water denser, so it pushes upward on the egg with greater force.",
+    "qs": [
+      {
+        "s": "What caused the egg to float in the second glass?",
+        "c": [
+          "The second glass was smaller",
+          "The water was warmer",
+          "The egg was boiled",
+          "Salt made the water denser"
+        ],
+        "a": 3,
+        "why": "'Salt makes the water denser, so it pushes upward on the egg with greater force.'라고 선생님이 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Dear Students, The school library will be closed next Monday and Tuesday for annual book inventory. During these two days, you can still return borrowed books using the silver drop box outside the main door. Any books due on Monday or Tuesday will automatically have their due dates extended to Wednesday without late fees.",
+    "qs": [
+      {
+        "s": "What happens if a book is due on Monday?",
+        "c": [
+          "The library opens early for returns",
+          "The due date is extended to Wednesday",
+          "Students must give it to their teacher",
+          "Students must pay a small late fee"
+        ],
+        "a": 1,
+        "why": "'Any books due on Monday or Tuesday will automatically have their due dates extended to Wednesday without late fees.'라고 했으므로 반납 기한이 수요일로 자동 연장됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Have you ever walked into a store for one notebook and walked out with snacks, pens, and stickers you never planned to buy? Stores place colorful, inexpensive items near the checkout line on purpose. While waiting to pay, shoppers feel bored and grab them on impulse. Making a short shopping list beforehand is an easy way to avoid unnecessary spending.",
+    "qs": [
+      {
+        "s": "Why do stores put small, cheap items near the checkout line?",
+        "c": [
+          "To keep the shelves in the back empty",
+          "To give away free samples",
+          "To help customers find notebooks faster",
+          "To encourage waiting shoppers to buy on impulse"
+        ],
+        "a": 3,
+        "why": "'While waiting to pay, shoppers feel bored and grab them on impulse.'라고 했으므로 계산을 기다리는 손님들의 충동구매를 유도하기 위해서입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Every Wednesday afternoon, a group of middle school students visits the senior center to teach smartphone skills. At first, Minho worried he might not explain things clearly. However, Mr. Kang was eager to learn how to send photos to his granddaughter. By the end of the hour, Mr. Kang sent his first picture and beamed with pride.",
+    "qs": [
+      {
+        "s": "What did Mr. Kang learn to do with his smartphone?",
+        "c": [
+          "Play a puzzle game",
+          "Order groceries online",
+          "Send photos to his granddaughter",
+          "Adjust the screen brightness"
+        ],
+        "a": 2,
+        "why": "'Mr. Kang was eager to learn how to send photos to his granddaughter. By the end of the hour, Mr. Kang sent his first picture'라고 했으므로 손녀에게 사진 보내는 법을 배웠습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Before windshield wipers were invented, drivers had to stop their cars during rain or snow to wipe the glass by hand. In 1903, Mary Anderson noticed a streetcar driver struggling to see through sleet. She sketched a swinging rubber blade controlled by a handle inside the vehicle. Although car makers ignored her idea at first, it later became standard on every car.",
+    "qs": [
+      {
+        "s": "What was true about Mary Anderson's windshield wiper at first?",
+        "c": [
+          "It only worked in sunny weather",
+          "Every car company bought it immediately",
+          "It had to be operated from outside the car",
+          "Car makers ignored her idea initially"
+        ],
+        "a": 3,
+        "why": "'Although car makers ignored her idea at first, it later became standard on every car.'라고 했으므로 처음에는 자동차 제조사들이 그녀의 아이디어를 무시했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Crows are surprisingly clever problem-solvers. In one famous observation, a thirsty crow found a tall pitcher with a little water at the bottom. Its beak could not reach the water. Instead of giving up, the crow picked up small pebbles one by one and dropped them into the pitcher. As the pebbles sank, the water level rose until the crow could drink.",
+    "qs": [
+      {
+        "s": "How did the crow reach the water in the pitcher?",
+        "c": [
+          "It dropped pebbles in to raise the water level",
+          "It tipped the pitcher over",
+          "It used a stick as a straw",
+          "It waited for rain to fill the pitcher"
+        ],
+        "a": 0,
+        "why": "'the crow picked up small pebbles one by one and dropped them into the pitcher. As the pebbles sank, the water level rose'라고 했으므로 조약돌을 넣어 수위를 높였습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Joon: Why does the moon look huge when it rises near the horizon, but smaller high in the sky? Sora: Does it actually get closer to Earth? Joon: No, our science teacher said it is a trick of the human brain. When the moon is near trees and buildings, our eyes compare its size to those objects, making it look giant.",
+    "qs": [
+      {
+        "s": "Why does the rising moon look bigger near the horizon?",
+        "c": [
+          "The moon expands when it gets cold",
+          "Our brain compares it to nearby trees and buildings",
+          "It moves much closer to Earth at sunset",
+          "Earth's air acts like a magnifying glass"
+        ],
+        "a": 1,
+        "why": "'When the moon is near trees and buildings, our eyes compare its size to those objects, making it look giant.'라고 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Fermented foods like kimchi, yogurt, and miso have been eaten around the world for centuries. Before refrigerators existed, people used salt and natural bacteria to keep vegetables and milk from spoiling. Today, scientists know that these friendly bacteria also support healthy digestion. What began as a smart way to store food turned out to be great for our bodies too.",
+    "qs": [
+      {
+        "s": "Why did people originally make fermented foods?",
+        "c": [
+          "To keep food from spoiling without refrigerators",
+          "To make food taste sweeter",
+          "To reduce the amount of salt in meals",
+          "To cook vegetables faster"
+        ],
+        "a": 0,
+        "why": "'Before refrigerators existed, people used salt and natural bacteria to keep vegetables and milk from spoiling.'라고 했으므로 음식이 상하지 않게 보관하기 위해서였습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Badminton Tournament Registration: Sign-ups for the autumn doubles tournament close this Friday at 5:00 p.m. Both partners must be students at our school, though they do not need to be in the same grade. Matches will be held in the main gym next Saturday morning. Shuttlecocks are provided, so just bring your own racket and indoor court shoes.",
+    "qs": [
+      {
+        "s": "Which rule applies to tournament partners?",
+        "c": [
+          "They must be in the same grade",
+          "They both have to attend the same school",
+          "They must bring their own shuttlecocks",
+          "They can register on Saturday morning"
+        ],
+        "a": 1,
+        "why": "'Both partners must be students at our school, though they do not need to be in the same grade.'라고 했으므로 두 파트너 모두 우리 학교 학생이어야 합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During the school talent show, Yuna's microphone suddenly stopped working halfway through her acoustic guitar song. The auditorium went silent for a moment, and Yuna felt her heart race. Instead of stopping, she stepped forward to the edge of the stage and sang even louder. The audience began clapping along to the rhythm, turning the problem into an unforgettable moment.",
+    "qs": [
+      {
+        "s": "How did Yuna handle the broken microphone?",
+        "c": [
+          "She waited backstage for repairs",
+          "She stepped forward and sang louder",
+          "She played the rest without singing",
+          "She asked for a new guitar"
+        ],
+        "a": 1,
+        "why": "'she stepped forward to the edge of the stage and sang even louder.'라고 했으므로 무대 앞으로 나아가 더 크게 노래했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Eric: Why are we planting native wildflowers along the school fence instead of grass? Teacher: Grass needs frequent mowing and lots of water during dry summers. Native wildflowers have deep roots that survive dry weather easily. Eric: Plus, they attract butterflies! Teacher: Exactly—they support local insects while saving water.",
+    "qs": [
+      {
+        "s": "Why are native wildflowers better than grass here?",
+        "c": [
+          "They grow faster than trees",
+          "They cost less than flower seeds",
+          "They stay green even under snow",
+          "They need less water and attract butterflies"
+        ],
+        "a": 3,
+        "why": "'survive dry weather easily'와 'they support local insects while saving water'에서 물을 절약하고 곤충(나비)을 돕기 때문임을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Digital maps have made traveling to unfamiliar places remarkably easy, yet relying on them completely has a hidden downside. When we only follow turn-by-turn voice directions, our brains pay little attention to landmarks around us. Trying to navigate a familiar neighborhood without your phone occasionally keeps your natural sense of direction sharp.",
+    "qs": [
+      {
+        "s": "What downside of digital maps does the writer mention?",
+        "c": [
+          "They are difficult for older people to hear",
+          "People pay less attention to landmarks and weaken their sense of direction",
+          "They often give wrong street names",
+          "They drain phone batteries quickly"
+        ],
+        "a": 1,
+        "why": "'our brains pay little attention to landmarks around us'와 'keeps your natural sense of direction sharp'에서 길 찾기 감각이 무뎌질 수 있음을 지적하고 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "While digging a vegetable garden in his backyard, a farmer in England hit something hard with his shovel. Curious, he brushed away the dirt and uncovered a small clay pot filled with silver coins. Experts at the local museum later confirmed the coins were nearly one thousand years old. The farmer donated the treasure so everyone in town could see it.",
+    "qs": [
+      {
+        "s": "What did the farmer do with the ancient coins?",
+        "c": [
+          "He sold them to a collector",
+          "He gave them to his neighbors",
+          "He donated them to the local museum",
+          "He hid them back in the garden"
+        ],
+        "a": 2,
+        "why": "'The farmer donated the treasure so everyone in town could see it.'라고 했으므로 지역 박물관에 기증했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Mina: My older brother just started working as a Foley artist for animated films. Liam: A Foley artist? What does that mean? Mina: He creates everyday sound effects in a studio—like crunching cornstarch for footsteps in snow or shaking metal sheets for thunder. Liam: No way! I always thought those sounds were recorded outside.",
+    "qs": [
+      {
+        "s": "What does Mina's brother do at work?",
+        "c": [
+          "He draws animated characters",
+          "He writes music for movies",
+          "He creates sound effects in a studio",
+          "He records voices for actors"
+        ],
+        "a": 2,
+        "why": "'He creates everyday sound effects in a studio'라고 미나가 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Welcome to Green Valley National Park! To protect wildlife, please stay on marked wooden trails and keep all food packed inside sealed bags. Feeding wild deer or squirrels is strictly prohibited, as human food can make them sick. Restrooms and water refill stations are located at the visitor center and near the East Waterfall.",
+    "qs": [
+      {
+        "s": "Why should visitors not feed wild animals in the park?",
+        "c": [
+          "It attracts dangerous insects",
+          "Human food can make the animals sick",
+          "The animals might follow visitors home",
+          "There are too few animals in the park"
+        ],
+        "a": 1,
+        "why": "'Feeding wild deer or squirrels is strictly prohibited, as human food can make them sick.'라고 했으므로 사람 음식이 동물을 아프게 할 수 있기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Doyun used to feel exhausted every morning, even after sleeping eight hours. His doctor asked about his evening routine and noticed Doyun drank sweet iced tea after dinner and watched bright videos in bed. Following the doctor's advice, Doyun switched to warm water and read a paper book for twenty minutes before sleep. Within a week, he woke up feeling refreshed.",
+    "qs": [
+      {
+        "s": "What change helped Doyun wake up feeling refreshed?",
+        "c": [
+          "Drinking iced tea in the morning",
+          "Drinking warm water and reading a paper book before bed",
+          "Sleeping ten hours a night",
+          "Exercising right before sleeping"
+        ],
+        "a": 1,
+        "why": "'Doyun switched to warm water and read a paper book for twenty minutes before sleep. Within a week, he woke up feeling refreshed.'라고 했으므로 습관을 바꾼 덕분입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Attention, 8th Grade Students: Our annual Science Fair project proposals are due next Thursday, October 22. You may work alone or in pairs, but groups of three are not allowed this year. Please submit a one-page outline listing your research question, materials, and safety plan to Ms. Choi's mailbox in the teachers' lounge.",
+    "qs": [
+      {
+        "s": "What is the maximum number of students allowed in one Science Fair group?",
+        "c": [
+          "Four students",
+          "One student",
+          "Three students",
+          "Two students"
+        ],
+        "a": 3,
+        "why": "'You may work alone or in pairs, but groups of three are not allowed this year.'라고 했으므로 최대 2명(pairs)까지 가능합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Dad: Hey, Yerin, I am thinking of cooking pasta tonight, but we are out of tomato sauce. Yerin: No problem, Dad. Should I run to the grocery store on my way home from piano class? Dad: That would be great. Please grab one jar of basil tomato sauce and a loaf of garlic bread. Yerin: Got it! See you at six.",
+    "qs": [
+      {
+        "s": "When will Yerin go to the grocery store?",
+        "c": [
+          "After six o'clock",
+          "On her way home from piano class",
+          "Tomorrow morning",
+          "Right now before dinner"
+        ],
+        "a": 1,
+        "why": "'Should I run to the grocery store on my way home from piano class?'라고 했으므로 피아노 학원에서 집에 오는 길에 들를 것입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "When Alex transferred to Oak Middle School in November, he did not know anyone and ate lunch quietly by himself. On the third day, a boy named Minjae sat across from him and asked about the soccer keychain on Alex's bag. They soon discovered they cheered for the same team. That single question turned into a friendship that lasted all year.",
+    "qs": [
+      {
+        "s": "How did Alex and Minjae start talking?",
+        "c": [
+          "They rode the same school bus",
+          "They were paired for a science lab",
+          "Minjae asked about Alex's soccer keychain",
+          "Alex asked Minjae for lunch money"
+        ],
+        "a": 2,
+        "why": "'a boy named Minjae sat across from him and asked about the soccer keychain on Alex's bag.'라고 했으므로 축구 열쇠고리에 대해 물어보며 대화가 시작되었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Growing herbs on a sunny windowsill is a rewarding hobby even for students living in small apartments. Basil, mint, and rosemary take up very little space and grow quickly in small pots. Caring for plants teaches patience and responsibility as you check the soil each morning. Best of all, you can snip fresh leaves to improve your family's dinner.",
+    "qs": [
+      {
+        "s": "Why is growing herbs a good hobby for apartment dwellers?",
+        "c": [
+          "They never need to be watered",
+          "They take up little space and grow quickly in small pots",
+          "Herbs do not need any sunlight",
+          "They can replace indoor furniture"
+        ],
+        "a": 1,
+        "why": "'Basil, mint, and rosemary take up very little space and grow quickly in small pots.'라고 했으므로 공간을 적게 차지하고 작은 화분에서도 잘 자라기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Heat Wave Advisory: Temperatures are expected to reach 35°C this week. Outdoor P.E. classes will move into the air-conditioned gym from Tuesday through Thursday. Students are encouraged to bring refillable water bottles and wear light-colored clothing. If anyone feels dizzy or unusually tired, please inform a teacher immediately and rest in the nurse's office.",
+    "qs": [
+      {
+        "s": "Where will P.E. classes take place from Tuesday through Thursday?",
+        "c": [
+          "At the indoor swimming pool",
+          "On the shaded playground",
+          "In the air-conditioned gym",
+          "In regular classrooms"
+        ],
+        "a": 2,
+        "why": "'Outdoor P.E. classes will move into the air-conditioned gym from Tuesday through Thursday.'라고 했으므로 냉방이 되는 체육관에서 진행됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "For weeks, Haeun practiced a traditional Korean fan dance with her classmates for the cultural festival. Right before going onstage, she noticed one of her paper fans had a small tear near the edge. Her partner quickly lent her a spare fan from her bag, and Haeun stepped out smiling. Their graceful performance earned the loudest applause of the evening.",
+    "qs": [
+      {
+        "s": "How did Haeun solve the problem with her torn fan?",
+        "c": [
+          "She borrowed one from a teacher",
+          "She danced without any fan",
+          "She taped the paper together",
+          "Her partner lent her a spare fan"
+        ],
+        "a": 3,
+        "why": "'Her partner quickly lent her a spare fan from her bag'라고 했으므로 파트너가 여분의 부채를 빌려주었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Tourist: Excuse me, does this bus go to the Central Art Gallery? Local: No, this is Bus 12, which heads toward the university. You need Bus 7. Tourist: Oh, thank you! Where can I catch Bus 7? Local: Cross the street at that traffic light and wait in front of the red brick library. It comes every ten minutes.",
+    "qs": [
+      {
+        "s": "Where should the tourist wait for Bus 7?",
+        "c": [
+          "In front of the university",
+          "Next to the Central Art Gallery",
+          "In front of the red brick library across the street",
+          "At the current bus stop"
+        ],
+        "a": 2,
+        "why": "'Cross the street at that traffic light and wait in front of the red brick library.'라고 했으므로 길 건너 붉은 벽돌 도서관 앞에서 기다려야 합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Have you ever wondered why autumn leaves turn brilliant shades of yellow, orange, and red? During spring and summer, green chlorophyll fills leaves to help trees turn sunlight into food. As days grow shorter and cooler in fall, trees stop making chlorophyll. As the green fades away, the hidden yellow and orange colors finally appear.",
+    "qs": [
+      {
+        "s": "Why do yellow and orange colors appear in autumn leaves?",
+        "c": [
+          "Trees absorb orange minerals from the soil",
+          "Cold wind paints the leaves",
+          "Sunlight becomes stronger in autumn",
+          "Trees stop making green chlorophyll, revealing hidden colors"
+        ],
+        "a": 3,
+        "why": "'trees stop making chlorophyll. As the green fades away, the hidden yellow and orange colors finally appear.'라고 했으므로 초록색 엽록소 생성이 멈추면서 숨겨진 색이 드러납니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "In physics class, groups competed to build a paper bridge using only two sheets of A4 paper and a bit of tape. Most teams laid the paper flat, and their bridges collapsed under just three coins. Minho's team folded their paper back and forth like an accordion. Their folded bridge held twenty-five coins without bending, proving how shape affects strength.",
+    "qs": [
+      {
+        "s": "Why did Minho's paper bridge hold so many coins?",
+        "c": [
+          "They used extra tape to glue it to the desk",
+          "They used thicker cardboard",
+          "They stacked three sheets of paper",
+          "They folded the paper like an accordion"
+        ],
+        "a": 3,
+        "why": "'Minho's team folded their paper back and forth like an accordion. Their folded bridge held twenty-five coins'라고 했으므로 아코디언처럼 접은 모양 덕분입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Jisoo: Have you finished the mystery novel we picked for book club? Kevin: Yes, I finished it last night! I was shocked by the ending. Jisoo: No spoilers, please! I still have three chapters left. Kevin: My lips are sealed. Just make sure you pay close attention to the letter mentioned in Chapter Four.",
+    "qs": [
+      {
+        "s": "Why does Kevin tell Jisoo to pay attention to Chapter Four?",
+        "c": [
+          "It is the shortest chapter in the book",
+          "The book club will skip the last three chapters",
+          "A letter mentioned there is important to the ending",
+          "He lost his bookmark in that chapter"
+        ],
+        "a": 2,
+        "why": "'I was shocked by the ending... Just make sure you pay close attention to the letter mentioned in Chapter Four.'라고 했으므로 4장에 나오는 편지가 결말과 관련된 중요한 단서이기 때문입니다."
+      }
+    ]
+  }
+]
