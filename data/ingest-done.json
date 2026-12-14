@@ -73,5 +73,20 @@
   "at": "2026-12-14",
   "added": 12,
   "skipped": 0
+ },
+ "reading-20261215-0402-elementary.json": {
+  "at": "2026-12-15",
+  "added": 50,
+  "skipped": 0
+ },
+ "reading-20261215-0402-high.json": {
+  "at": "2026-12-15",
+  "added": 50,
+  "skipped": 0
+ },
+ "reading-20261215-0402-middle.json": {
+  "at": "2026-12-15",
+  "added": 49,
+  "skipped": 1
  }
 }
