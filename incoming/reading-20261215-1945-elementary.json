@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Sitting at a desk for a long time can make your neck and back feel stiff. Taking a short break every forty minutes is very good for your body. Stand up from your chair and reach both arms high toward the ceiling. Then, slowly roll your shoulders in big circles five times. Walking around your room for two minutes also helps fresh blood move through your legs. After stretching, you will feel awake and ready to study again.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How to buy a comfortable desk and chair",
+          "Why taking short stretching breaks is good for you",
+          "How to finish homework in forty minutes",
+          "Why you should sleep after studying"
+        ],
+        "a": 1,
+        "why": "첫 두 문장에서 오래 앉아 있으면 목과 등이 뻣뻣해지므로 40분마다 짧은 휴식을 취하고 스트레칭하는 것이 몸에 좋다고 설명하고 있습니다."
+      },
+      {
+        "s": "How many times should you roll your shoulders according to the passage?",
+        "c": [
+          "Two times",
+          "Five times",
+          "Ten times",
+          "Forty times"
+        ],
+        "a": 1,
+        "why": "'Then, slowly roll your shoulders in big circles five times.' 문장에 어깨를 다섯 번 천천히 돌리라고 나와 있습니다."
+      },
+      {
+        "s": "What happens after you stretch and walk around for a short time?",
+        "c": [
+          "Your legs feel too tired to stand.",
+          "Your neck becomes stiff again.",
+          "You feel awake and ready to study.",
+          "You forget what you were reading."
+        ],
+        "a": 2,
+        "why": "마지막 문장 'After stretching, you will feel awake and ready to study again.'에서 스트레칭 후 정신이 맑아지고 다시 공부할 준비가 된다고 설명합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Wednesday afternoon, Sora goes to the school garden club. This spring, her team planted tiny cherry tomato seeds in small brown pots. Sora watered her plant gently and placed it near the sunny window. At first, nothing grew, and Sora felt a little worried. Two weeks later, two bright green leaves popped out of the soil. Sora smiled and drew a picture of the little sprout in her science notebook.",
+    "qs": [
+      {
+        "s": "What is the story mainly about?",
+        "c": [
+          "Sora growing a cherry tomato plant in her school club",
+          "Sora cooking tomato soup for her Wednesday lunch",
+          "How to draw green leaves in a science class",
+          "Why sunny windows are bad for small seeds"
+        ],
+        "a": 0,
+        "why": "소라가 학교 텃밭 동아리에서 방울토마토 씨앗을 심고 정성껏 키워 새싹을 보게 된 이야기입니다."
+      },
+      {
+        "s": "Why did Sora feel worried at first?",
+        "c": [
+          "She lost her science notebook.",
+          "She dropped the brown pot on the floor.",
+          "Nothing grew from the seed at the beginning.",
+          "The club met only once a month."
+        ],
+        "a": 2,
+        "why": "'At first, nothing grew, and Sora felt a little worried.' 문장에서 처음에 아무것도 자라지 않아 걱정했다고 나와 있습니다."
+      },
+      {
+        "s": "What did Sora do when she saw the green leaves?",
+        "c": [
+          "She gave the pot to her teacher.",
+          "She drew the sprout in her notebook.",
+          "She moved the plant to a dark room.",
+          "She planted new carrot seeds."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'Sora smiled and drew a picture of the little sprout in her science notebook.'에서 과학 공책에 새싹 그림을 그렸음을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Grandpa: Leo, look at this wooden birdhouse. One of its walls is loose, and the roof needs new paint.\nLeo: Can I help you fix it, Grandpa? I want to see little birds visit our yard.\nGrandpa: Of course! First, hold this piece of wood steady while I put in the nail.\nLeo: Okay, I'm holding it tight! What color should we paint the roof?\nGrandpa: How about bright yellow? Birds can easily see it among the green trees.\nLeo: Yellow sounds great! Let's hang it on the big oak tree after the paint dries.",
+    "qs": [
+      {
+        "s": "What are Grandpa and Leo doing?",
+        "c": [
+          "Building a new doghouse",
+          "Fixing and painting a birdhouse",
+          "Planting an oak tree in the yard",
+          "Feeding little birds in the park"
+        ],
+        "a": 1,
+        "why": "할아버지의 첫 말 'look at this wooden birdhouse. One of its walls is loose, and the roof needs new paint.'와 Leo의 대답을 통해 새집을 고치고 칠하고 있음을 알 수 있습니다."
+      },
+      {
+        "s": "Why do they choose yellow paint for the roof?",
+        "c": [
+          "Yellow paint dries faster than other colors.",
+          "Yellow is Leo's favorite color for his room.",
+          "Birds can spot it easily among green trees.",
+          "They only have yellow paint left at home."
+        ],
+        "a": 2,
+        "why": "할아버지가 'Birds can easily see it among the green trees.'라고 이유를 설명했습니다."
+      },
+      {
+        "s": "When will they hang the birdhouse on the oak tree?",
+        "c": [
+          "Before they put in the nail",
+          "Right after they wash the wood",
+          "After the yellow paint dries",
+          "Next spring when the leaves fall"
+        ],
+        "a": 2,
+        "why": "마지막에 Leo가 'Let's hang it on the big oak tree after the paint dries.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Even best friends sometimes argue about small things, like which game to play or who goes first. When you have a fight with a friend, staying angry for days only makes both of you feel lonely. Instead, take a deep breath and wait until you feel calm. Next, talk to your friend and say, 'I am sorry for yelling.' Also, listen to how your friend feels without interrupting. Saying sorry first does not mean you are weak; it shows that you care about your _______.",
+    "qs": [
+      {
+        "s": "What is the main lesson of the passage?",
+        "c": [
+          "Best friends never disagree about games.",
+          "Calmly saying sorry and listening helps fix a fight with a friend.",
+          "You should find new friends whenever you argue.",
+          "Playing games alone is better than arguing."
+        ],
+        "a": 1,
+        "why": "친구와 다투었을 때 화를 가라앉히고 먼저 사과하며 상대의 이야기를 듣는 것이 우정을 회복하는 방법임을 말하고 있습니다."
+      },
+      {
+        "s": "According to the writer, what happens if you stay angry for days?",
+        "c": [
+          "You win the argument easily.",
+          "Both you and your friend feel lonely.",
+          "Your friend forgets the game rules.",
+          "You become much stronger."
+        ],
+        "a": 1,
+        "why": "'staying angry for days only makes both of you feel lonely.' 문장에서 며칠 동안 화를 내고 있으면 둘 다 외로워진다고 나와 있습니다."
+      },
+      {
+        "s": "Which word best fits in the blank?",
+        "c": [
+          "friendship",
+          "homework",
+          "hobby",
+          "victory"
+        ],
+        "a": 0,
+        "why": "먼저 사과하는 것은 약함이 아니라 상대와의 '우정(friendship)'을 소중히 여긴다는 뜻이므로 friendship이 가장 알맞습니다."
+      }
+    ]
+  }
+]
