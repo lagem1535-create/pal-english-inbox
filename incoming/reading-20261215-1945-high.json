@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "In an era of constant digital notifications and demanding academic schedules, many people assume that mental fatigue can only be cured by complete physical rest or a full night of sleep. Yet cognitive psychologists studying attention restoration theory have uncovered a more nuanced mechanism behind why our minds grow scattered and unproductive after hours of intense concentration. Human attention is not a single uniform resource; rather, researchers distinguish between 'directed attention'—the effortful, voluntary focus required to solve complex problems, filter out classroom distractions, and resist impulses—and 'involuntary attention,' which is effortlessly captured by gentle, intriguing stimuli in our surroundings. When we spend an entire afternoon staring at spreadsheets, dense articles, or textbooks, the neural circuits supporting directed attention gradually become depleted, leading to irritability, careless errors, and persistent mental fog. ( ① ) Crucially, simply switching from work to another high-stimulation screen, such as scrolling through fast-paced videos or checking social feeds, fails to restore this depleted system because the brain must still process rapid, competing signals. ( ② ) In contrast, spending even twenty minutes walking through a tree-lined park or watching clouds drift across an open sky engages what scientists call 'soft fascination.' ( ③ ) Because natural environments offer gentle movement and rich sensory patterns without demanding urgent decisions or analytical effort, directed-attention mechanisms are allowed to rest and quietly replenish themselves. ( ④ ) Consequently, incorporating brief encounters with natural spaces into a busy workday is not an idle luxury, but an evidence-based strategy for sustaining sharp cognitive performance.",
+    "qs": [
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "Why fast-paced videos improve memory retention after studying",
+          "How natural environments help restore depleted directed attention",
+          "The negative effects of sleeping too much during a busy week",
+          "Methods for eliminating all distractions in modern workplaces"
+        ],
+        "a": 1,
+        "why": "지시적 주의력(directed attention)이 고갈되었을 때 자연 환경에서의 '부드러운 매혹(soft fascination)'이 어떻게 인지적 집중력을 회복시키는지 설명하는 글입니다."
+      },
+      {
+        "s": "Where is the most appropriate place for the following sentence? \"What the tired brain truly needs is an environment that holds interest without requiring active effort.\"",
+        "c": [
+          "( ① )",
+          "( ② )",
+          "( ③ )",
+          "( ④ )"
+        ],
+        "a": 1,
+        "why": "제시문은 '지친 뇌가 진정으로 필요로 하는 것은 적극적 노력 없이도 흥미를 끄는 환경'이라는 내용으로, ( ② ) 앞의 '자극적인 화면 전환은 회복에 실패한다'는 설명과 ( ② ) 뒤의 '반대로(In contrast) 공원 산책이나 구름 보기가 부드러운 매혹을 유발한다'는 내용 사이인 ( ② )에 들어가는 것이 가장 자연스럽습니다."
+      },
+      {
+        "s": "Which of the following is NOT true according to the passage?",
+        "c": [
+          "Directed attention requires voluntary effort to filter out distractions.",
+          "Mental fatigue from intense focus can cause careless mistakes.",
+          "Watching fast-paced videos quickly restores directed attention.",
+          "Natural settings allow directed-attention circuits to recover."
+        ],
+        "a": 2,
+        "why": "'scrolling through fast-paced videos, fails to restore this depleted system'이라고 명시되어 있으므로, 빠른 속도의 영상 시청이 지시적 주의력을 빠르게 회복시킨다는 3번은 본문과 일치하지 않습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "When Minseo was elected editor-in-chief of her high school's monthly newspaper, she was determined to boost its declining readership by making every issue look dramatic and urgent. During her first two months, she rejected quiet feature stories about school cooks or the chess club, choosing instead to run bold, alarming headlines about minor cafeteria price changes and rumored grading policies. At first, online clicks surged, and Minseo felt proud of the sudden buzz around her desk. By the third month, however, students began muttering that the paper felt exaggerated and unreliable, and several teachers politely declined to be interviewed for upcoming articles. Feeling discouraged, Minseo stayed late in the empty newsroom, rereading an old archive binder from five years earlier. She was struck by a modest, deeply researched piece about how students from distant neighborhoods commuted two hours every morning—written without sensational adjectives, yet filled with specific voices and genuine empathy. The next morning, Minseo called an emergency editorial meeting and apologized to her student reporters for chasing short-term attention at the expense of credibility and trust. Together, they redesigned the next issue around patient listening: interviewing night-shift custodians, profiling shy transfer students, and verifying every claim with careful data. When the paper was distributed two weeks later, it did not spark noisy arguments in the hallway; instead, students actually sat down at lunch tables and read it from cover to cover. Minseo finally understood that lasting influence in journalism comes not from _______, but from earning the quiet confidence of one's readers.",
+    "qs": [
+      {
+        "s": "What did Minseo realize after reading the old archive binder?",
+        "c": [
+          "School newspapers should avoid interviewing teachers and staff.",
+          "Sensational headlines are the best way to keep readers engaged.",
+          "Honest, empathetic reporting builds deeper trust than exaggerated stories.",
+          "Online clicks are more important than printed issues in high school."
+        ],
+        "a": 2,
+        "why": "자극적인 제목으로 일시적 클릭은 늘었지만 신뢰를 잃은 뒤, 과장 없이 진정성 있게 쓰인 옛 기사를 보고 신뢰와 공감에 기반한 보도의 가치를 깨달았습니다."
+      },
+      {
+        "s": "Which word is closest in meaning to 'sensational' as used in the passage?",
+        "c": [
+          "Shocking and exaggerated",
+          "Carefully verified",
+          "Quiet and ordinary",
+          "Academically advanced"
+        ],
+        "a": 0,
+        "why": "문맥상 과장되고 자극적인 형용사 없이(without sensational adjectives) 담백하게 쓰였다는 의미이므로 'Shocking and exaggerated(충격적이고 과장된)'가 가장 가깝습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank at the end of the passage?",
+        "c": [
+          "verifying claims with careful data",
+          "manufacturing loud excitement",
+          "listening patiently to custodians",
+          "printing stories about commuters"
+        ],
+        "a": 1,
+        "why": "지속적인 영향력은 독자의 조용한 신뢰를 얻는 데서 오지, '요란한 흥미를 인위적으로 만들어내는 것(manufacturing loud excitement)'에서 오는 것이 아니라는 대조 구조입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Minho: Mom, I know you were expecting me to apply to university right after graduation, but I've been thinking seriously about taking a gap year to join that rural community forestry internship we read about last month.\nMom: A gap year? Minho, you've worked so hard for the entrance exams over the past three years. I'm worried that stepping away from studying for a whole year might make you lose momentum and fall behind your peers.\nMinho: I understand why it sounds risky, especially when almost everyone around me is rushing straight into college. The truth is, though, I still have no clear idea what I want to major in. If I pick a department just to fill out an application, I'm afraid I'll spend four years feeling completely lost and unmotivated.\nMom: That's a fair concern, and I certainly don't want you to feel trapped in a major you dislike. Still, why a forestry internship in the countryside? Wouldn't a short career workshop in the city be much safer and more convenient?\nMinho: City workshops mostly give you glossy brochures and brief lectures. This program lets me work alongside environmental engineers, collect soil data, and help manage local trails. Living independently in a small town for a few months will also teach me practical responsibility in a way textbooks never could.\nMom: You've clearly thought this through more carefully than I realized. If you can show me a concrete plan—how you'll manage your living budget, stay safe, and prepare your college applications next autumn—I'm willing to support your decision.",
+    "qs": [
+      {
+        "s": "Why does Minho want to take a gap year before entering university?",
+        "c": [
+          "He wants to retake the college entrance exam for a higher score.",
+          "He hopes to gain hands-on experience to clarify his academic direction.",
+          "He prefers working in a city office rather than attending college.",
+          "He wants to avoid living independently away from home."
+        ],
+        "a": 1,
+        "why": "Minho는 전공에 대한 확신이 없는 상태에서 무작정 진학하기보다 현장 인턴십을 통해 직접 경험하고 책임감을 배우고 싶어 합니다."
+      },
+      {
+        "s": "What is Mom's initial concern about Minho's plan?",
+        "c": [
+          "That the forestry internship will be too expensive",
+          "That he might lose study momentum and fall behind peers",
+          "That environmental engineering has no future jobs",
+          "That he will dislike working with city workshop leaders"
+        ],
+        "a": 1,
+        "why": "엄마의 첫 반응 'I'm worried that stepping away from studying for a whole year might make you lose momentum and fall behind your peers.'에서 학업 흐름을 잃고 또래보다 뒤처질까 봐 걱정하고 있음을 알 수 있습니다."
+      },
+      {
+        "s": "Under what condition does Mom agree to support Minho's gap year?",
+        "c": [
+          "If he chooses a shorter workshop in the city instead",
+          "If he promises to major in environmental engineering",
+          "If he presents a concrete plan for budgeting, safety, and applications",
+          "If he finishes his college applications before leaving"
+        ],
+        "a": 2,
+        "why": "마지막 말 'If you can show me a concrete plan—how you'll manage your living budget, stay safe, and prepare your college applications next autumn—I'm willing to support your decision.'에 조건이 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Many people equate a peaceful friendship with the complete absence of disagreement, assuming that truly compatible friends naturally share the same opinions, react identically to events, and never bruise each other's feelings. Yet relationship researchers caution that habitual conflict avoidance—smiling politely and swallowing minor irritations just to 'keep the peace'—can quietly erode even the warmest bond over time. When one friend repeatedly suppresses honest frustration out of fear of appearing overly sensitive, demanding, or unkind, those unspoken resentments rarely vanish into thin air; instead, they accumulate beneath the surface, gradually turning spontaneous warmth and easy laughter into guarded emotional distance. Ironically, people often withhold gentle feedback precisely because they care deeply about preserving the relationship, yet their silence denies the other person any fair chance to understand what went wrong, clarify a misunderstanding, or adjust their behavior. Psychologists who study long-lasting friendships observe a striking pattern: resilient pairs do not avoid friction altogether, nor do they try to win arguments by attacking each other's character or keeping score of past mistakes. Rather, they practice 'constructive candor,' expressing discomfort early, focusing on specific actions rather than personal flaws, and trusting that the bond is sturdy enough to survive an awkward conversation. When both friends know they can voice an honest concern without triggering defensiveness, silent resentment, or sudden abandonment, disagreements cease to be threats and instead become valuable moments of mutual understanding and repair, even during stressful periods in life. Ultimately, enduring closeness is built not on effortless agreement, but on _______.",
+    "qs": [
+      {
+        "s": "What is the main argument of the passage?",
+        "c": [
+          "Compatible friends rarely experience any differences in opinion.",
+          "Avoiding all conflict can silently damage friendships more than honest dialogue.",
+          "Close friends should criticize each other's character to stay honest.",
+          "Warmth in a friendship disappears once an awkward conversation occurs."
+        ],
+        "a": 1,
+        "why": "갈등을 피하기 위해 침묵하는 습관이 오히려 불만을 쌓아 우정을 약화시키며, 건설적인 솔직함(constructive candor)을 통한 대화가 우정을 지킨다는 주장입니다."
+      },
+      {
+        "s": "According to the passage, why is 'habitual conflict avoidance' harmful?",
+        "c": [
+          "It causes friends to argue loudly in public places.",
+          "It makes unspoken resentment build up and creates emotional distance.",
+          "It forces both friends to change their personal hobbies.",
+          "It prevents people from caring about their relationships."
+        ],
+        "a": 1,
+        "why": "'those unspoken resentments rarely vanish into thin air; instead, they accumulate beneath the surface, gradually turning spontaneous warmth and easy laughter into guarded emotional distance.' 문장에 근거가 있습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank at the end of the passage?",
+        "c": [
+          "the courage to speak honestly while caring for the bond",
+          "the habit of hiding minor irritations to keep the peace",
+          "the skill of winning every argument without compromise",
+          "the rule of never questioning a close friend's behavior"
+        ],
+        "a": 0,
+        "why": "쉬운 동의(effortless agreement)가 아니라 관계를 소중히 여기면서도 솔직하게 말할 수 있는 용기 위에 지속적인 친밀감이 쌓인다는 결론이므로 1번이 가장 적절합니다."
+      }
+    ]
+  }
+]
