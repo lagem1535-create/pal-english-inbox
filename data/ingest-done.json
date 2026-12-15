@@ -143,5 +143,15 @@
   "at": "2026-12-15",
   "ok": 287,
   "drop": 13
+ },
+ "reading-20261216-0418-elementary.json": {
+  "at": "2026-12-16",
+  "added": 50,
+  "skipped": 0
+ },
+ "reading-20261216-0418-high.json": {
+  "at": "2026-12-16",
+  "added": 50,
+  "skipped": 0
  }
 }
