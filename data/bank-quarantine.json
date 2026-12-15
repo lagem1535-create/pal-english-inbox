@@ -41,6 +41,19 @@
   "1de18c411971fae0": "betting, recording, watching 등 4개 보기가 모두 자연스럽게 들어감",
   "dd4b5184e533055a": "bridges, brothers, laptops 등 모든 보기가 문맥상 자연스럽게 들어감",
   "c007281ea4673801": "자살 시도 등 민감하고 불쾌한 내용",
-  "76522af51a6651c6": "자살 관련 민감한 내용"
+  "76522af51a6651c6": "자살 관련 민감한 내용",
+  "e2b2bdacf56dd591": "문장이 너무 짧아 문맥이 없고 connection, foundation, function 등 여러 보기가 가능함",
+  "eb936f5dbfe0a891": "things, cars, messages 등 3개 보기가 문맥상 모두 가능함",
+  "a964290571e069ea": "can, will, would 등 여러 조동사가 문맥상 모두 가능함",
+  "3b0b6f73ff4a9695": "should, could, will 등 여러 조동사가 문맥상 모두 가능함",
+  "b27face6421e34da": "could, might, would 등 여러 조동사가 문맥상 모두 가능함",
+  "523560cb0e0d3fa9": "go on lunch는 비문이며 go for lunch가 자연스러움",
+  "6673edf388e1036e": "killed, raised, believed 등 3개 보기가 문맥상 모두 가능함",
+  "06c7d97660136c91": "looks, designs, letters 등 3개 보기가 문맥상 모두 가능함",
+  "4b701c4c68cb9a8a": "asked criminal은 관사·복수형이 빠져 비문임",
+  "c8432b0714b9ef8a": "must, will, can, may 등 모든 조동사가 문맥상 가능함",
+  "1f64a007df70ca69": "could, might, will 등 여러 조동사가 문맥상 모두 가능함",
+  "d8b4abd9468ca6a0": "will, might, could, can 등 모든 조동사가 문맥상 가능함",
+  "b5b974559a2019e0": "should, must, can 등 여러 조동사가 문맥상 모두 가능함"
  }
 }
