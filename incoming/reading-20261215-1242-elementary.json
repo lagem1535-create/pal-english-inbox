@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Join the Saturday Jump Rope Club! We meet at the school playground every Saturday from 10:00 a.m. to 11:00 a.m. You do not need to bring your own rope because Coach Kang will lend one to every student. Wear comfortable sneakers and bring a small towel and water. Let us have fun and stay healthy together!",
+    "qs": [
+      {
+        "s": "Why do students NOT need to bring their own jump rope?",
+        "c": [
+          "They will run instead of jumping.",
+          "Coach Kang will lend one to everyone.",
+          "The club meets inside the library.",
+          "They can buy one at the playground."
+        ],
+        "a": 1,
+        "why": "지문의 'You do not need to bring your own rope because Coach Kang will lend one to every student.'에서 강 코치가 모두에게 줄넘기를 빌려준다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Nari: Junho, what song are you playing on the piano?\nJunho: It is 'Twinkle, Twinkle, Little Star,' but I am playing it slowly.\nNari: It sounds very sweet! Are you practicing for the school talent show?\nJunho: Yes, the show is next Friday, and I want to play without any mistakes.",
+    "qs": [
+      {
+        "s": "Why is Junho practicing the piano?",
+        "c": [
+          "For his piano teacher's birthday",
+          "For the school talent show next Friday",
+          "For a music test tomorrow morning",
+          "For his little sister's bedtime"
+        ],
+        "a": 1,
+        "why": "Nari의 질문에 Junho가 'Yes, the show is next Friday, and I want to play without any mistakes.'라고 답했으므로 다음 주 금요일 학교 장기자랑을 위해 연습 중입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Turning off lights when you leave a room is a simple way to help our Earth. Making electricity often uses coal or oil, which can make the air dirty. When you turn off an empty room's light or unplug your fan, you save energy and keep the air cleaner. Even small habits at home can make a big difference.",
+    "qs": [
+      {
+        "s": "How can you save energy at home according to the passage?",
+        "c": [
+          "By opening all the windows",
+          "By turning off lights in empty rooms",
+          "By using a bigger fan",
+          "By leaving the TV on at night"
+        ],
+        "a": 1,
+        "why": "지문의 'When you turn off an empty room's light or unplug your fan, you save energy'에서 빈 방의 불을 끄면 에너지를 절약할 수 있다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Library Computer Rules: Students may use the library computers for thirty minutes to look up book titles or finish school homework. Please do not eat snacks or drink juice near the keyboards. When your time is up, close your browser and push your chair under the desk so the next student can sit comfortably.",
+    "qs": [
+      {
+        "s": "How long can students use the library computers?",
+        "c": [
+          "Ten minutes",
+          "Twenty minutes",
+          "Thirty minutes",
+          "One hour"
+        ],
+        "a": 2,
+        "why": "지문의 'Students may use the library computers for thirty minutes'에서 30분 동안 사용할 수 있다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Long ago, before people had electric refrigerators, winter ice was very valuable. Workers cut thick blocks of ice from frozen rivers and carried them to deep stone icehouses underground. They covered the ice blocks with straw and sawdust to keep them cold. Even in hot summer weather, the ice stayed frozen for months!",
+    "qs": [
+      {
+        "s": "Where did workers keep the ice blocks long ago?",
+        "c": [
+          "In wooden boxes on the roof",
+          "In deep stone icehouses underground",
+          "Inside warm kitchen cupboards",
+          "Under river bridges"
+        ],
+        "a": 1,
+        "why": "지문의 'carried them to deep stone icehouses underground.'에서 땅속 깊은 돌 얼음 창고에 보관했다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "My aunt is a baker at a small neighborhood shop. She wakes up at four in the morning while the streets are still dark and quiet. First, she mixes flour, warm water, and yeast to make soft bread dough. By seven o'clock, the sweet smell of warm rolls fills the street, and neighbors stop by with big smiles.",
+    "qs": [
+      {
+        "s": "What time does the writer's aunt wake up?",
+        "c": [
+          "At four in the morning",
+          "At six in the morning",
+          "At seven in the morning",
+          "At eight in the morning"
+        ],
+        "a": 0,
+        "why": "지문의 'She wakes up at four in the morning'에서 새벽 4시에 일어난다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Dear Uncle Tom, hello from Busan! Yesterday my family rode the cable car over the blue sea and saw colorful fishing boats below. For lunch, we ate hot fish cakes at a busy street market. Today we are going to walk on the soft sand at Haeundae Beach. I took many photos to show you next week. From, Minji.",
+    "qs": [
+      {
+        "s": "What did Minji's family ride yesterday?",
+        "c": [
+          "A fishing boat",
+          "A cable car",
+          "A city bus",
+          "A bicycle"
+        ],
+        "a": 1,
+        "why": "지문의 'Yesterday my family rode the cable car over the blue sea'에서 어제 케이블카를 탔다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Drinking plain water is much better for your body than drinking sweet soda. Soda has a lot of sugar, which can hurt your teeth and make you feel tired later. Carry a reusable water bottle to school and take a few sips during every break. Water keeps your skin fresh and helps your brain think clearly in class.",
+    "qs": [
+      {
+        "s": "Why is plain water better than sweet soda?",
+        "c": [
+          "Water has more sugar than soda.",
+          "Soda can hurt your teeth and make you tired.",
+          "Water tastes sweeter than soda.",
+          "Soda cannot be carried in a bottle."
+        ],
+        "a": 1,
+        "why": "지문의 'Soda has a lot of sugar, which can hurt your teeth and make you feel tired later.'에서 탄산음료는 치아를 상하게 하고 피곤하게 만들 수 있다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "School Cleaning Day Notice: This Wednesday afternoon, all classes will spend thirty minutes tidying up our school garden. Please wear old clothes or bring an apron so your uniform stays clean. Class 3-2 will pull weeds near the fence, and Class 3-1 will sweep the stone path. Gloves will be handed out in front of the main door.",
+    "qs": [
+      {
+        "s": "What will Class 3-2 do on School Cleaning Day?",
+        "c": [
+          "Sweep the stone path",
+          "Paint the main door",
+          "Pull weeds near the fence",
+          "Water the classroom plants"
+        ],
+        "a": 2,
+        "why": "지문의 'Class 3-2 will pull weeds near the fence'에서 3학년 2반은 울타리 근처의 잡초를 뽑을 것이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Grandpa: Sumi, could you help me water the tomato plants on the balcony?\nSumi: Sure, Grandpa! Should I use the big green watering can?\nGrandpa: Yes, please fill it halfway so it is not too heavy for you. Give each pot just a little water.\nSumi: Okay! Look, two little green tomatoes are already growing!",
+    "qs": [
+      {
+        "s": "Why does Grandpa tell Sumi to fill the watering can halfway?",
+        "c": [
+          "Because there is not much water left",
+          "So it will not be too heavy for her",
+          "Because tomato plants do not like water",
+          "To save time before dinner"
+        ],
+        "a": 1,
+        "why": "할아버지가 'please fill it halfway so it is not too heavy for you.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "On Monday morning, a new student named Lucas joined our class. He moved here from another city and looked a little shy during break time. At lunch, I walked over and asked if he wanted to sit with my friends. Lucas smiled brightly and shared his favorite apple slices with us. By afternoon, we were already laughing together.",
+    "qs": [
+      {
+        "s": "How did the writer help the new student Lucas?",
+        "c": [
+          "By lending him a math book",
+          "By inviting him to sit together at lunch",
+          "By walking him home after school",
+          "By giving him a new backpack"
+        ],
+        "a": 1,
+        "why": "지문의 'At lunch, I walked over and asked if he wanted to sit with my friends.'에서 점심시간에 함께 앉자고 초대했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every weekend, Harin builds small wooden birdhouses with her father in their garage. Her father cuts the wood safely, and Harin sands the rough edges until they are smooth. Then she paints the roofs bright blue and yellow. Last Sunday, they hung a finished birdhouse on an oak tree, and a tiny sparrow visited it the very next morning.",
+    "qs": [
+      {
+        "s": "What color did Harin paint the birdhouse roofs?",
+        "c": [
+          "Red and white",
+          "Green and brown",
+          "Blue and yellow",
+          "Orange and black"
+        ],
+        "a": 2,
+        "why": "지문의 'Then she paints the roofs bright blue and yellow.'에서 밝은 파란색과 노란색으로 칠했다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Winter Safety Reminder: Tomorrow morning will be freezing cold, with temperatures dropping below zero. Please wear a warm coat, a knit hat, and gloves before walking to school. Watch out for shiny ice patches on the sidewalk, and keep your hands out of your pockets so you can catch yourself if you slip. Stay warm and safe!",
+    "qs": [
+      {
+        "s": "Why should students keep their hands out of their pockets?",
+        "c": [
+          "To hold their umbrellas tightly",
+          "To catch themselves if they slip on ice",
+          "To show off their new gloves",
+          "To carry their heavy backpacks"
+        ],
+        "a": 1,
+        "why": "지문의 'keep your hands out of your pockets so you can catch yourself if you slip.'에서 미끄러질 때 몸을 지탱할 수 있도록 주머니에서 손을 빼라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Yebin: Wow, Leo, your paper-plate mask looks like a friendly lion!\nLeo: Thanks! I glued yellow yarn around the edge for its furry mane.\nYebin: How did you make the eyes so neat?\nLeo: My older brother helped me cut two round holes carefully with small scissors. Next, I am going to paint a black nose.",
+    "qs": [
+      {
+        "s": "What did Leo use for the lion's furry mane?",
+        "c": [
+          "Orange paper",
+          "Yellow yarn",
+          "Brown leaves",
+          "Black paint"
+        ],
+        "a": 1,
+        "why": "Leo가 'I glued yellow yarn around the edge for its furry mane.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "City Bus Route 12 is a great way to see downtown! The bus starts at Central Station every fifteen minutes from 6:00 a.m. to 10:00 p.m. It stops right in front of the Science Museum, the Big Market, and Riverside Park. Children under thirteen ride for half price when they tap a student transportation card.",
+    "qs": [
+      {
+        "s": "How often does City Bus Route 12 leave Central Station?",
+        "c": [
+          "Every ten minutes",
+          "Every fifteen minutes",
+          "Every thirty minutes",
+          "Every hour"
+        ],
+        "a": 1,
+        "why": "지문의 'The bus starts at Central Station every fifteen minutes'에서 15분마다 출발한다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Have you ever seen tiny water drops on grass early in the morning, even when it did not rain? Those drops are called dew. During the night, the cool air makes water vapor in the sky turn into tiny liquid drops on cold leaves and spiderwebs. When the warm sun rises, the dew slowly dries back into the air.",
+    "qs": [
+      {
+        "s": "What makes dew dry back into the air?",
+        "c": [
+          "Cold leaves",
+          "Spiderwebs",
+          "The warm sun",
+          "Heavy rain"
+        ],
+        "a": 2,
+        "why": "마지막 문장의 'When the warm sun rises, the dew slowly dries back into the air.'에서 따뜻한 햇볕이 이슬을 마르게 한다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Mina: Look, Dad! When I rub this plastic ruler on my wool sweater, it picks up tiny pieces of paper!\nDad: That is static electricity at work, Mina. Rubbing gives the ruler a tiny electric charge.\nMina: Does it work with a metal spoon too?\nDad: Let us test it together and see what happens!",
+    "qs": [
+      {
+        "s": "What happens when Mina rubs the plastic ruler on her sweater?",
+        "c": [
+          "The ruler changes color.",
+          "The ruler picks up tiny pieces of paper.",
+          "The sweater gets wet.",
+          "The metal spoon bends."
+        ],
+        "a": 1,
+        "why": "Mina가 'When I rub this plastic ruler on my wool sweater, it picks up tiny pieces of paper!'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Reading aloud with a family member is a wonderful way to enjoy a story. When you read out loud, you can use funny voices for different characters and pause at exciting parts. It also helps you learn how to say new words clearly. Try picking a short picture book tonight and reading one chapter to your younger brother or parents.",
+    "qs": [
+      {
+        "s": "Which is mentioned as a benefit of reading aloud?",
+        "c": [
+          "You can finish books much faster.",
+          "You learn how to say new words clearly.",
+          "You do not need to look at pictures.",
+          "You can memorize every page."
+        ],
+        "a": 1,
+        "why": "지문의 'It also helps you learn how to say new words clearly.'에서 새로운 단어를 또렷하게 말하는 법을 배울 수 있다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Welcome to the Elementary Flea Market! This Saturday from 1:00 p.m. to 4:00 p.m., students will sell gently used storybooks, puzzles, and board games in the school gym. Everything costs between one and five dollars. Please bring small bills or coins, because student sellers cannot take credit cards. Half of the money earned will buy new library books.",
+    "qs": [
+      {
+        "s": "Why should visitors bring small bills or coins?",
+        "c": [
+          "Everything costs more than ten dollars.",
+          "Student sellers cannot take credit cards.",
+          "The gym is too dark to use cards.",
+          "Half of the items are free."
+        ],
+        "a": 1,
+        "why": "지문의 'Please bring small bills or coins, because student sellers cannot take credit cards.'에서 학생 판매자들이 신용카드를 받을 수 없기 때문이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Friday after school, fifth-grader Jihoon visits the neighborhood senior center with his mother. Jihoon sits beside the grandmothers and reads large-print newspapers to them. Sometimes he helps them fold paper cranes or plays a quick game of checkers. Before he leaves, everyone claps and thanks him. Jihoon always walks home with a warm, happy heart.",
+    "qs": [
+      {
+        "s": "What does Jihoon read to the grandmothers at the senior center?",
+        "c": [
+          "Comic books",
+          "Large-print newspapers",
+          "English dictionaries",
+          "Science textbooks"
+        ],
+        "a": 1,
+        "why": "지문의 'Jihoon sits beside the grandmothers and reads large-print newspapers to them.'에서 큰 글씨 신문을 읽어 드린다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Before sticky notes were invented, people had a hard time keeping bookmarks inside thick books. Ordinary paper scraps always slipped out when you closed the pages. In 1968, scientist Spencer Silver tried to make a super-strong glue. Instead, he made a weak glue that stuck lightly and peeled off cleanly without a mark. Years later, his coworker Art Fry sang in a choir and got annoyed when bookmarks kept falling out of his songbook. Suddenly, he remembered Spencer's weak glue! He put it on yellow paper, and the sticky note was born.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How to sing better in a choir",
+          "How sticky notes were invented by accident",
+          "Why super-strong glue is useful for books",
+          "How to make yellow paper in a lab"
+        ],
+        "a": 1,
+        "why": "약한 접착제라는 실수에서 출발해 포스트잇(sticky note)이 발명된 과정을 설명하는 글입니다."
+      },
+      {
+        "s": "What was special about the glue Spencer Silver made?",
+        "c": [
+          "It dried in one second and could not move.",
+          "It smelled like sweet yellow lemons.",
+          "It stuck lightly and peeled off cleanly.",
+          "It only worked on metal desks."
+        ],
+        "a": 2,
+        "why": "지문의 'a very weak glue that stuck lightly and peeled off cleanly without leaving a mark.'와 일치합니다."
+      },
+      {
+        "s": "Why did Art Fry put the weak glue on yellow paper?",
+        "c": [
+          "To fix his broken chair",
+          "To keep his bookmarks from falling out",
+          "To decorate his music classroom",
+          "To glue two songbooks together"
+        ],
+        "a": 1,
+        "why": "지문의 'got annoyed when his paper bookmarks kept falling out of his songbook. Suddenly, he remembered Spencer's weak glue!'에서 책갈피가 빠지지 않게 하려고 사용했음을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Deep in the snowy Antarctic, a baby emperor penguin stood close to its father's warm feet. Outside, icy winds blew across the white ice, and the temperature was far below zero. For two whole months, the father penguin had kept the egg safe inside a warm fold of skin without eating a single bite of food. Now the chick was finally hatched, soft and gray! Soon, the mother penguin returned from the ocean with a belly full of fresh fish. She greeted her family with a loud call and fed the hungry baby. Then it was the father's turn to walk to the sea and enjoy a well-earned meal.",
+    "qs": [
+      {
+        "s": "What is the main topic of the story?",
+        "c": [
+          "How emperor penguins build nests from rocks",
+          "How penguin parents care for their baby in the cold",
+          "Why penguins cannot swim in icy oceans",
+          "What kinds of fish live in warm seas"
+        ],
+        "a": 1,
+        "why": "추운 남극에서 아빠 펭귄과 엄마 펭귄이 번갈아 가며 알과 새끼를 돌보는 이야기입니다."
+      },
+      {
+        "s": "How long did the father penguin keep the egg safe without eating?",
+        "c": [
+          "For two days",
+          "For two weeks",
+          "For two months",
+          "For two years"
+        ],
+        "a": 2,
+        "why": "지문의 'For two whole months, the father penguin had kept the egg safe inside a warm fold of skin without eating a single bite of food.'에서 두 달 동안 먹지 않고 알을 지켰다고 했습니다."
+      },
+      {
+        "s": "What did the father penguin do after the mother returned?",
+        "c": [
+          "He stayed on the ice for another winter.",
+          "He walked to the sea to eat a meal.",
+          "He taught the baby chick how to fly.",
+          "He went to look for another egg."
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'Then it was the father's turn to walk to the sea and enjoy a well-earned meal.'에서 먹이를 먹으러 바다로 갔다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "When you look at the moon in the night sky, its shape seems to change every week. Sometimes it looks like a bright round ball, and other times it looks like a thin silver banana. However, the moon itself never really changes shape! The moon does not shine with its own light; instead, it reflects sunlight like a giant mirror. As the moon travels around Earth, we see different parts of its sunlit side. When the side facing us is fully lit, we see a full moon. Watching the moon each night is a fun way to see how Earth and the moon dance together in space.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "The moon shrinks and grows bigger every week.",
+          "The moon's shape seems to change because of how sunlight hits it.",
+          "The moon shines brighter than the sun at night.",
+          "People can only see the moon during a full moon."
+        ],
+        "a": 1,
+        "why": "달 자체의 모양이 변하는 것이 아니라 달이 지구를 돌면서 햇빛을 반사하는 부분이 달라져 모양이 변해 보인다는 글입니다."
+      },
+      {
+        "s": "Where does the moon's bright light come from?",
+        "c": [
+          "From stars behind it",
+          "From inside the moon",
+          "From reflected sunlight",
+          "From city lights on Earth"
+        ],
+        "a": 2,
+        "why": "지문의 'it reflects sunlight like a giant mirror.'에서 햇빛을 반사한다고 했습니다."
+      },
+      {
+        "s": "Which word best fits the blank: The moon looks like a ______ when its facing side is fully lit.",
+        "c": [
+          "silver banana",
+          "full moon",
+          "dark shadow",
+          "tiny star"
+        ],
+        "a": 1,
+        "why": "지문의 'When the side facing us is fully lit, we see a full moon.'에서 보름달(full moon)을 본다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Mom: Today let us make vegetable gimbap for our picnic!\nDoyun: Yay! Can I help roll the gimbap, Mom?\nMom: Of course. First, wash your hands with soap. I already cooked the warm rice and mixed it with a little sesame oil.\nDoyun: What vegetables are we putting inside?\nMom: Sweet yellow radish, crunchy carrots, and green spinach. Lay the dark seaweed sheet on the bamboo mat, spread the rice thinly, and place the colorful strips in the middle.\nDoyun: Look, Mom! My roll is nice and tight! Let us pack it in our lunchbox for the park.",
+    "qs": [
+      {
+        "s": "Why are Mom and Doyun making vegetable gimbap?",
+        "c": [
+          "For a school cooking contest",
+          "For their picnic at the park",
+          "For a neighbor's birthday party",
+          "For dinner with Grandma"
+        ],
+        "a": 1,
+        "why": "엄마가 'Today let us make vegetable gimbap for our picnic!'라고 했고 Doyun이 'pack it in our lunchbox for the park.'라고 말했습니다."
+      },
+      {
+        "s": "What did Mom mix into the warm rice?",
+        "c": [
+          "Soy sauce",
+          "Sesame oil",
+          "Sugar and salt",
+          "Lemon juice"
+        ],
+        "a": 1,
+        "why": "엄마가 'I already cooked the warm rice and mixed it with a little sesame oil.'라고 말했습니다."
+      },
+      {
+        "s": "What should Doyun do first before rolling the gimbap?",
+        "c": [
+          "Wash his hands with soap",
+          "Cut the carrots into strips",
+          "Pack the lunchbox",
+          "Cook the green spinach"
+        ],
+        "a": 0,
+        "why": "엄마가 'First, wash your hands with soap.'라고 말했습니다."
+      }
+    ]
+  }
+]
