@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Winter Acoustic Night! The Youth Culture House is hosting a live acoustic concert this Saturday evening from 6:00 p.m. to 8:00 p.m. Local middle school bands will perform folk songs and movie soundtracks using only guitars, violins, and pianos. Admission is free, but seats are limited to eighty guests. Reserve your ticket online starting Tuesday at noon.",
+    "qs": [
+      {
+        "s": "Which instruments will be used at the Winter Acoustic Night?",
+        "c": [
+          "Electric guitars and drums",
+          "Guitars, violins, and pianos",
+          "Flutes, trumpets, and cellos",
+          "Traditional Korean drums only"
+        ],
+        "a": 1,
+        "why": "지문의 'perform folk songs and movie soundtracks using only guitars, violins, and pianos.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Many households rinse aluminum cans and glass jars before placing them in recycling bins, yet people often forget about plastic food containers. Leftover oil or sauce inside a single dirty container can stain an entire batch of clean paper or plastic during collection. Spending ten seconds rinsing containers with leftover dishwater makes recycling far more effective.",
+    "qs": [
+      {
+        "s": "Why is it important to rinse plastic food containers before recycling?",
+        "c": [
+          "To make them lighter for trucks to carry",
+          "To prevent leftover oil or sauce from staining clean recyclables",
+          "To remove the plastic labels completely",
+          "To help them melt faster in factories"
+        ],
+        "a": 1,
+        "why": "지문의 'Leftover oil or sauce inside a single dirty container can stain an entire batch of clean paper or plastic'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Yuna: Minjae, why is my laptop fan spinning so loudly even though I only have two tabs open?\nMinjae: Let me check. Oh, you are sitting on your bed with the laptop resting on a thick blanket!\nYuna: Does that matter?\nMinjae: Yes! Soft blankets block the air vents underneath, trapping heat inside. Put it on a hard desk so cool air can flow.",
+    "qs": [
+      {
+        "s": "Why was Yuna's laptop fan spinning loudly?",
+        "c": [
+          "She had too many browser tabs open.",
+          "The battery needed to be replaced.",
+          "A thick blanket was blocking the air vents underneath.",
+          "The room temperature was too cold."
+        ],
+        "a": 2,
+        "why": "Minjae가 'Soft blankets block the air vents underneath, trapping heat inside.'라고 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Did you know that centuries ago, black pepper was once so rare in Europe that it was called 'black gold'? Because pepper grew only in warm tropical regions like India, merchants had to carry it across dangerous oceans and deserts. Wealthy families kept pepper locked in silver boxes, and some cities even accepted peppercorns instead of coins to pay rent or taxes.",
+    "qs": [
+      {
+        "s": "Why was black pepper called 'black gold' in Europe centuries ago?",
+        "c": [
+          "It was mixed with gold dust for cooking.",
+          "It was rare and valuable after traveling long, dangerous routes.",
+          "It grew only inside royal gardens in Europe.",
+          "It was used to make silver boxes shine."
+        ],
+        "a": 1,
+        "why": "지문의 'black pepper was once so rare in Europe... merchants had to carry it across dangerous oceans and deserts.'에서 멀고 위험한 경로를 거쳐 들어와 매우 귀했기 때문임을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During our school career day, we met Ms. Han, a sign-language interpreter who works at television news studios and hospitals. She explained that interpreting is not just translating word for word; facial expressions and shoulder movements also show tone and urgency. Watching her hands move smoothly while keeping calm under live cameras showed us how powerful clear communication can be.",
+    "qs": [
+      {
+        "s": "What else matters in sign-language interpreting besides hand signs, according to Ms. Han?",
+        "c": [
+          "Speaking very loudly to the camera",
+          "Facial expressions and shoulder movements",
+          "Wearing bright-colored studio jackets",
+          "Reading scripts word for word"
+        ],
+        "a": 1,
+        "why": "지문의 'facial expressions and shoulder movements also show tone and urgency.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Jeonju Night Market Visitor Guide: Every Friday and Saturday from 6:00 p.m. to 11:00 p.m., the central market street turns into a lively food zone. Try grilled cheese skewers, warm mung bean pancakes, and sweet fruit cups. Most stalls accept mobile payments, though a few traditional snack booths take cash only. Trash sorting stations are located at both ends of the street.",
+    "qs": [
+      {
+        "s": "When is the Jeonju Night Market open?",
+        "c": [
+          "Every weekday afternoon",
+          "Friday and Saturday evenings",
+          "Saturday and Sunday mornings",
+          "Every evening until midnight"
+        ],
+        "a": 1,
+        "why": "지문의 'Every Friday and Saturday from 6:00 p.m. to 11:00 p.m.'에서 금요일과 토요일 저녁에 열린다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Listening to music through earphones on a noisy subway often tempts students to turn the volume all the way up. However, loud sounds close to your eardrums can slowly damage delicate hearing cells that never grow back. Health experts recommend following the '60/60 Rule': keep volume below sixty percent of the maximum and take a break after sixty minutes.",
+    "qs": [
+      {
+        "s": "What does the '60/60 Rule' advise earphone users to do?",
+        "c": [
+          "Listen for sixty seconds every sixty minutes",
+          "Keep volume below 60% and take a break after 60 minutes",
+          "Replace earphones every sixty days",
+          "Use earphones only when sixty decibels or louder"
+        ],
+        "a": 1,
+        "why": "지문의 'keep volume below sixty percent of the maximum and take a break after sixty minutes.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Attention, Second-Year Students: Next Tuesday is our annual Career Exploration Day. Instead of regular afternoon classes, you will attend two 45-minute talks by guest speakers in different rooms. Check the hallway poster to choose your preferred sessions—options include game design, nursing, architecture, and baking. Please submit your top three choices to your homeroom teacher by Friday.",
+    "qs": [
+      {
+        "s": "What must students submit to their homeroom teacher by Friday?",
+        "c": [
+          "A short essay about their dream job",
+          "Their top three session choices",
+          "A list of questions for guest speakers",
+          "A signed permission slip"
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'Please submit your top three choices to your homeroom teacher by Friday.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "My older brother recently moved into a college dormitory in another city, and our apartment felt unusually quiet at first. Yesterday, a small package arrived with no note inside—only a warm wool scarf in my favorite forest-green color. When I texted him a photo of it, he replied, 'Winter winds are strong near your school gate. Stay warm!'",
+    "qs": [
+      {
+        "s": "Why did the writer's brother send the green wool scarf?",
+        "c": [
+          "To celebrate the writer's birthday",
+          "Because it was too small for him",
+          "To keep the writer warm in winter winds near school",
+          "Because he forgot it at home"
+        ],
+        "a": 2,
+        "why": "형의 답장 'Winter winds are strong near your school gate. Stay warm!'에서 동생이 학교 근처의 겨울바람 속에서 따뜻하게 지내길 바랐기 때문임을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Jiwon: Hey Leo, did you understand the last geometry problem on the worksheet?\nLeo: Barely! I had to draw the triangle three times before I noticed the hidden right angle.\nJiwon: Could you show me how you spotted it after lunch? I keep getting the wrong number.\nLeo: Sure, meet me at the bench near the water fountain at 12:40.",
+    "qs": [
+      {
+        "s": "How did Leo finally solve the last geometry problem?",
+        "c": [
+          "He asked the math teacher for the answer.",
+          "He drew the triangle three times and noticed a hidden right angle.",
+          "He used a calculator to check the numbers.",
+          "He copied the solution from a textbook."
+        ],
+        "a": 1,
+        "why": "Leo가 'I had to draw the triangle three times before I noticed the hidden right angle.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Three months ago, Hyunsoo bought a beginner's calligraphy brush pen and a stack of practice paper. At first, his thick and thin strokes looked shaky, and ink smudged across his wrist. By practicing just ten minutes each evening while listening to calm instrumental music, his letters grew steady and balanced. Yesterday, he wrote New Year's cards for all his teachers.",
+    "qs": [
+      {
+        "s": "How did Hyunsoo improve his calligraphy skills?",
+        "c": [
+          "By taking an expensive weekend course",
+          "By practicing ten minutes each evening",
+          "By using a computer font as a guide",
+          "By switching from brush pens to pencils"
+        ],
+        "a": 1,
+        "why": "지문의 'By practicing just ten minutes each evening while listening to calm instrumental music, his letters grew steady and balanced.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Why does wind make cold winter air feel even colder than the thermometer shows? Our bodies naturally warm a thin layer of air right next to our skin. On a calm day, that warm blanket stays around us. When strong wind blows, it sweeps away that warm layer every second, making our skin lose heat much faster—a cooling effect called wind chill.",
+    "qs": [
+      {
+        "s": "What causes the cooling effect known as 'wind chill'?",
+        "c": [
+          "Wind lowers the temperature inside thermometers.",
+          "Wind sweeps away the thin warm air layer next to our skin.",
+          "Cold rain freezes on winter jackets.",
+          "Wind blocks winter sunlight from reaching the ground."
+        ],
+        "a": 1,
+        "why": "지문의 'When strong wind blows, it sweeps away that warm layer every second, making our skin lose heat much faster—a cooling effect called wind chill.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Community Mural Project: Help us brighten the gray concrete wall along Oak Street! This Saturday from 9:30 a.m. to 2:00 p.m., local artists will guide student volunteers in painting scenes of wildflowers and neighborhood shops. All paint, brushes, and water buckets are provided, and free sandwiches will be served at noon. Wear clothes you do not mind getting paint on.",
+    "qs": [
+      {
+        "s": "What should student volunteers wear to the mural project?",
+        "c": [
+          "School uniforms",
+          "White shirts only",
+          "Clothes they do not mind getting paint on",
+          "Raincoats and boots"
+        ],
+        "a": 2,
+        "why": "마지막 문장의 'Wear clothes you do not mind getting paint on.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "In many older neighborhoods, narrow alleys were once dark and empty at night, making residents feel uneasy when walking home. Recently, several Korean cities installed warm solar-powered lights along fences and painted cheerful mailboxes on house gates. Simple lighting and clean upkeep turned forgotten alleys into welcoming, safe paths where neighbors now stop to greet one another.",
+    "qs": [
+      {
+        "s": "How did cities make narrow alleys feel safer at night?",
+        "c": [
+          "By widening the alleys for cars",
+          "By installing solar-powered lights and painting mailboxes",
+          "By closing the alleys after sunset",
+          "By building tall apartment gates"
+        ],
+        "a": 1,
+        "why": "지문의 'installed warm solar-powered lights along fences and painted cheerful mailboxes on house gates.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Beavers are often called nature's engineers because of how skillfully they reshape streams. Using sharp front teeth, beavers cut down small trees and weave branches with mud and stones to build sturdy dams. These dams slow rushing water and create calm ponds, which become safe homes for frogs, dragonflies, and water lilies while preventing nearby soil from washing away.",
+    "qs": [
+      {
+        "s": "How do beaver dams help nearby plants and animals?",
+        "c": [
+          "They speed up river water for fish.",
+          "They create calm ponds and stop soil from washing away.",
+          "They block sunlight from reaching frogs.",
+          "They dry out muddy streams completely."
+        ],
+        "a": 1,
+        "why": "지문의 'create calm ponds, which become safe homes for frogs, dragonflies, and water lilies while preventing nearby soil from washing away.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Sujin: Why did the raw egg sink in plain tap water, yet float when we stirred in four spoons of salt?\nTeacher: Adding salt increases the water's density, making the saltwater heavier than the same volume of fresh water.\nSujin: Oh, so the denser saltwater pushes up harder on the egg!\nTeacher: Exactly! That is also why swimmers float so easily in the salty Dead Sea.",
+    "qs": [
+      {
+        "s": "Why did the raw egg float in the saltwater?",
+        "c": [
+          "Salt made the eggshell lighter.",
+          "Salt increased the water's density so it pushed up harder.",
+          "The tap water was warmer than the saltwater.",
+          "Stirring created air bubbles inside the egg."
+        ],
+        "a": 1,
+        "why": "선생님이 'Adding salt increases the water's density'라고 했고 Sujin이 'so the denser saltwater pushes up harder on the egg!'라고 정리했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "When choosing a book at the library, do not judge it solely by its colorful cover or thick size. Try reading the first two pages right there by the shelf. If the sentences feel smooth and make you curious about what happens next, it is probably a good match for your reading level. Choosing books you genuinely enjoy makes reading a daily pleasure rather than a chore.",
+    "qs": [
+      {
+        "s": "What does the writer advise doing when choosing a book at the library?",
+        "c": [
+          "Picking the thickest book on the shelf",
+          "Reading the first two pages to see if it sparks curiosity",
+          "Choosing only books with colorful covers",
+          "Asking a friend to read the ending first"
+        ],
+        "a": 1,
+        "why": "지문의 'Try reading the first two pages right there by the shelf. If the sentences feel smooth and make you curious...'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Smart Shopping Tip: Understanding Unit Prices. Imagine two bags of almonds: Bag A costs four dollars for 200 grams, while Bag B costs six dollars for 400 grams. Even though Bag B has a higher sticker price, its unit price is only 1.5 dollars per 100 grams, compared to two dollars for Bag A. Checking the small unit-price label on store shelves helps you spot the better value.",
+    "qs": [
+      {
+        "s": "Why is Bag B a better value than Bag A?",
+        "c": [
+          "It has a lower sticker price.",
+          "It costs less per 100 grams.",
+          "It stays fresh longer in plastic.",
+          "It is easier to carry home."
+        ],
+        "a": 1,
+        "why": "지문의 'its unit price is only 1.5 dollars per 100 grams, compared to two dollars for Bag A.'에서 100그램당 단가가 더 저렴하기 때문이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Every second Saturday, Doyun volunteers at the neighborhood bicycle repair booth run by retired mechanics. At first, he only handed wrenches and pumped flat tires. After watching carefully for two months, he learned how to tighten loose brake cables and oil squeaky chains. Seeing elementary students ride away safely on fixed bikes makes Doyun proud to spend his Saturdays helping out.",
+    "qs": [
+      {
+        "s": "What did Doyun learn to do after two months at the repair booth?",
+        "c": [
+          "Build new bicycle frames",
+          "Tighten brake cables and oil chains",
+          "Paint old bicycle helmets",
+          "Teach elementary students to ride"
+        ],
+        "a": 1,
+        "why": "지문의 'After watching carefully for two months, he learned how to tighten loose brake cables and oil squeaky chains.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Did you know that windshield wipers were invented after a snowy streetcar ride in 1903? On a trip to New York City, Mary Anderson noticed the driver had to keep opening his front window to wipe sleet off the glass by hand, letting freezing air inside. Back home, she designed a swinging rubber blade controlled by a handle inside the car—making winter driving safer for everyone.",
+    "qs": [
+      {
+        "s": "What problem gave Mary Anderson the idea for windshield wipers?",
+        "c": [
+          "Streetcar windows broke easily in winter.",
+          "A driver had to open the window to wipe sleet by hand.",
+          "Rubber handles melted in hot summer weather.",
+          "Passengers could not see street signs in the dark."
+        ],
+        "a": 1,
+        "why": "지문의 'Mary Anderson noticed the driver had to keep opening his front window to wipe sleet off the glass by hand, letting freezing air inside.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "In the deep, dark waters of the ocean, sunlight cannot reach past a few hundred meters. Yet down in that pitch-black world, many sea creatures glow like living lanterns. This ability to produce light inside a living body is called bioluminescence. Jellyfish, deep-sea squid, and certain anglerfish create this cool blue-green glow through a natural chemical reaction inside special cells. Unlike a regular lightbulb, which wastes most of its energy as heat, bioluminescence produces almost no heat at all. Sea animals use their living lights in remarkably clever ways. Some tiny shrimp shoot out a cloud of glowing liquid to confuse hungry predators and escape safely. Meanwhile, the female anglerfish dangles a glowing lure right in front of her mouth to attract curious fish in the dark. Studying these glowing ocean animals has even helped medical scientists track cells under microscopes. The dark ocean floor is far more colorful and lively than it first appears.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "Why sunlight cannot reach the deep ocean",
+          "How deep-sea animals create and use their own light",
+          "How to build cooler lightbulbs for homes",
+          "What deep-sea fish eat during the winter"
+        ],
+        "a": 1,
+        "why": "심해 생물이 스스로 빛을 내는 생물발광(bioluminescence)의 원리와 다양한 활용 방식을 설명하는 글입니다."
+      },
+      {
+        "s": "How is bioluminescence different from a regular lightbulb?",
+        "c": [
+          "It shines much brighter in warm water.",
+          "It produces almost no heat at all.",
+          "It only works during the daytime.",
+          "It requires electricity from ocean currents."
+        ],
+        "a": 1,
+        "why": "지문의 'Unlike a regular lightbulb, which wastes most of its energy as heat, bioluminescence produces almost no heat at all.'와 일치합니다."
+      },
+      {
+        "s": "Why do some tiny shrimp shoot out a cloud of glowing liquid?",
+        "c": [
+          "To attract mates in the dark",
+          "To warm up cold ocean water",
+          "To confuse predators and escape",
+          "To help anglerfish find food"
+        ],
+        "a": 2,
+        "why": "지문의 'Some tiny shrimp shoot out a cloud of glowing liquid to confuse hungry predators and escape safely.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Every August, when the Perseid meteor shower peaks, my cousin Junseok and I spread a thick blanket on our grandmother's quiet rooftop in the countryside. Away from bright city streetlights, hundreds of stars slowly appear as our eyes adjust to the dark. At first, we feel impatient waiting for a 'shooting star,' staring hard at a single spot in the sky. Then Junseok reminds me of the trick we learned: relax and look at a wide area of the sky instead of one tiny point. Within ten minutes, a bright silver streak flashes across the dark sky and vanishes in half a second! We learn in science class that these streaks are not falling stars at all, but tiny grains of comet dust burning up high in Earth's atmosphere. Still, every time another bright trail zips overhead, we both point and cheer quietly so we do not wake our sleeping grandmother downstairs.",
+    "qs": [
+      {
+        "s": "What is the main topic of the story?",
+        "c": [
+          "Building a telescope on a countryside roof",
+          "Watching the August meteor shower with a cousin",
+          "Why city streetlights help people see stars",
+          "Studying for a science exam in summer"
+        ],
+        "a": 1,
+        "why": "8월 페르세우스 유성우가 절정일 때 시골 할머니 댁 옥상에서 사촌 준석이와 별똥별을 관측하는 이야기입니다."
+      },
+      {
+        "s": "What trick helps the writer spot shooting stars more easily?",
+        "c": [
+          "Using a bright flashlight",
+          "Staring hard at one tiny point",
+          "Relaxing and looking at a wide area of the sky",
+          "Waiting until sunrise"
+        ],
+        "a": 2,
+        "why": "지문의 'relax and look at a wide area of the sky instead of one tiny point.'와 일치합니다."
+      },
+      {
+        "s": "What are shooting stars actually made of, according to the passage?",
+        "c": [
+          "Falling pieces of the moon",
+          "Tiny grains of comet dust burning in the atmosphere",
+          "Distant stars exploding in space",
+          "Ice crystals floating above rooftops"
+        ],
+        "a": 1,
+        "why": "지문의 'these streaks are not falling stars at all, but tiny grains of comet dust burning up high in Earth's atmosphere.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Have you ever bitten into a warm piece of toasted bread and noticed how different it tastes from plain white bread? That rich, nutty flavor and golden-brown crunch are not magic—they come from a fascinating chemical process called the Maillard reaction. When food containing natural sugars and proteins is heated above 140 degrees Celsius, those tiny molecules rearrange and create hundreds of new flavor and aroma compounds. The same reaction explains why roasted coffee beans smell so inviting, why browned onions taste sweet in soup, and why baked potatoes develop crispy golden skins. However, temperature control matters greatly. If you heat food too long or burn it black, the delicious flavors turn bitter and unhealthy. Understanding how heat transforms simple ingredients helps home cooks turn everyday meals into something ______ without adding extra salt or heavy sauces.",
+    "qs": [
+      {
+        "s": "What is the main purpose of the passage?",
+        "c": [
+          "To explain how the Maillard reaction creates rich flavors in cooked food",
+          "To warn people not to eat toasted bread",
+          "To compare coffee beans with baked potatoes",
+          "To teach readers how to make heavy sauces"
+        ],
+        "a": 0,
+        "why": "마이야르 반응(Maillard reaction)이 음식의 고소한 풍미와 갈색 빛깔을 만들어 내는 원리와 온도 조절의 중요성을 설명하는 글입니다."
+      },
+      {
+        "s": "What happens if food is heated too long and burns black?",
+        "c": [
+          "It creates even sweeter aromas.",
+          "The flavors turn bitter and unhealthy.",
+          "It loses all of its proteins immediately.",
+          "It becomes softer like plain white bread."
+        ],
+        "a": 1,
+        "why": "지문의 'If you heat food too long or burn it black, the delicious flavors turn bitter and unhealthy.'와 일치합니다."
+      },
+      {
+        "s": "Which word best fits the blank in the last sentence?",
+        "c": [
+          "flavorful",
+          "tasteless",
+          "frozen",
+          "watery"
+        ],
+        "a": 0,
+        "why": "여분의 소금이나 진한 소스 없이도 일상의 음식을 '풍미 가득한(flavorful)' 요리로 바꿀 수 있다는 문맥이 가장 적절합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Coach Choi: Welcome to your first rock-climbing class, Mina! Before you step onto the wall, what do you think is the most important part of your body for climbing?\nMina: Definitely my arms! You have to pull yourself up, right?\nCoach Choi: Almost every beginner guesses that, and almost every beginner gets tired arms in five minutes! Actually, your legs are much stronger than your arms. Think of climbing like walking up a tall ladder.\nMina: Oh, so I should push upward with my legs instead of hanging on my arms?\nCoach Choi: Exactly! Keep your arms straight whenever you pause to look for the next hold, and place the tip of your climbing shoe carefully onto each foothold. When you trust your feet and move calmly, you will save energy and climb twice as high.",
+    "qs": [
+      {
+        "s": "What are Coach Choi and Mina talking about?",
+        "c": [
+          "How to choose the best climbing shoes",
+          "The proper way to use your legs and arms in rock climbing",
+          "Why beginners should climb as fast as possible",
+          "How to build stronger arm muscles at home"
+        ],
+        "a": 1,
+        "why": "암벽등반 첫 수업에서 초보자들이 흔히 하는 실수(팔 힘에만 의존함)와 다리·발을 올바르게 사용하는 방법을 이야기하고 있습니다."
+      },
+      {
+        "s": "Why do beginners often get tired arms in five minutes?",
+        "c": [
+          "Because climbing walls are too slippery",
+          "Because they try to pull themselves up mostly with their arms",
+          "Because they climb too slowly",
+          "Because they forget to wear climbing shoes"
+        ],
+        "a": 1,
+        "why": "Mina가 팔로 당겨 올라가야 하냐고 묻자 코치가 'Almost every beginner guesses that, and almost every beginner gets tired arms in five minutes!'라고 답했습니다."
+      },
+      {
+        "s": "What does Coach Choi advise Mina to do when she pauses to look for the next hold?",
+        "c": [
+          "Bend her elbows tightly",
+          "Jump down to rest",
+          "Keep her arms straight",
+          "Hold onto the rope with both hands"
+        ],
+        "a": 2,
+        "why": "마지막 대사의 'Keep your arms straight whenever you pause to look for the next hold'와 일치합니다."
+      }
+    ]
+  }
+]
