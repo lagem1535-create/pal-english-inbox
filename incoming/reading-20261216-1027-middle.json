@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "When Jiho joined the local history walk, he expected to memorize dates on stone monuments all afternoon. Instead, the guide asked the group to compare old harbor maps with the modern waterfront buildings right in front of them. Jiho noticed how a narrow canal that once carried cargo boats had been filled in to make a wide plaza. Listening to stories about old dockworkers and ferry crossings made the street layout feel alive rather than fixed. By the end of the walk, Jiho saw how everyday geography records a town's changing priorities over time.",
+    "qs": [
+      {
+        "s": "What is the main point of the story?",
+        "c": [
+          "Comparing old maps with the waterfront helped Jiho see how the town changed over time",
+          "Old harbor maps are too confusing for students to read",
+          "Jiho left the walk after ten minutes because it rained",
+          "Modern waterfront buildings never replace older spaces"
+        ],
+        "a": 0,
+        "why": "옛 항만 지도와 현재 해변가를 비교하며 공간 변화와 도시 우선순위의 흐름을 깨닫게 된 지호의 경험이 중심입니다."
+      },
+      {
+        "s": "What change did Jiho notice between the old map and the current waterfront?",
+        "c": [
+          "A narrow cargo canal had been filled in to become a wide plaza",
+          "A tall mountain had been moved into the sea",
+          "All streets had been turned into rivers",
+          "The harbor had disappeared completely"
+        ],
+        "a": 0,
+        "why": "지문의 'a narrow canal that once carried cargo boats had been filled in to make a wide plaza.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "How did Jiho feel about the street layout after hearing stories of old dockworkers?",
+        "c": [
+          "It felt alive rather than fixed",
+          "It seemed impossible to remember",
+          "It looked identical to a desert",
+          "It made him want to stop walking"
+        ],
+        "a": 0,
+        "why": "지문의 'made the street layout feel alive rather than fixed.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Many schools and community centers now offer career shadow days so students can observe different professions firsthand. Spending a morning alongside a pharmacist, civil engineer, or reporter shows which tasks happen routine by routine rather than only in dramatic moments. Students get to ask realistic questions about training paths, teamwork, and daily challenges. Of course, one morning only offers a snapshot, so pairing shadowing with reading and club projects gives a fuller picture. Still, seeing real workplaces helps students test assumptions before choosing specialized courses later on.",
+    "qs": [
+      {
+        "s": "Why are career shadow days helpful for students according to the passage?",
+        "c": [
+          "They let students observe everyday work routines and test assumptions firsthand",
+          "They replace all school classes for an entire year",
+          "They guarantee a permanent job on the first morning",
+          "They show only dramatic moments and skip routine tasks"
+        ],
+        "a": 0,
+        "why": "지문의 'observe different professions firsthand', 'routines rather than only in dramatic moments', 'test assumptions'에서 근거를 찾을 수 있습니다."
+      },
+      {
+        "s": "What limitation of a single morning shadow day does the passage note?",
+        "c": [
+          "It only provides a snapshot, so reading and club projects add a fuller picture",
+          "Students cannot ask any questions during the visit",
+          "Professions never change their daily tasks",
+          "Engineers never work in teams"
+        ],
+        "a": 0,
+        "why": "지문의 'one morning only offers a snapshot, so pairing shadowing with reading and club projects gives a fuller picture.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "Which profession is mentioned in the passage?",
+        "c": [
+          "Civil engineer",
+          "Astronomer",
+          "Chef",
+          "Pilot"
+        ],
+        "a": 0,
+        "why": "지문의 'alongside a pharmacist, civil engineer, or reporter'에서 civil engineer가 언급됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Seojun: Have you decided what to pack for our mountain cabin trip, Yejin?\nYejin: I'm putting in a rain shell, warm fleece layers, and sturdy hiking shoes because mountain weather shifts fast.\nSeojun: Good call. Even in mild seasons, evenings up on the ridge can get chilly.\nYejin: Are you bringing a small first-aid kit and extra water bottles in your daypack?\nSeojun: Yes, plus a paper trail map in case phone service drops near the pass.\nYejin: Smart thinking! Having a backup map keeps our route clear.",
+    "qs": [
+      {
+        "s": "Why is Yejin packing warm fleece layers and a rain shell?",
+        "c": [
+          "Because mountain weather can shift quickly",
+          "Because they are going to a tropical beach",
+          "Because heavy snow is guaranteed in summer",
+          "Because her backpack is empty"
+        ],
+        "a": 0,
+        "why": "예진의 첫 대사 'because mountain weather shifts fast.'에서 이유를 알 수 있습니다."
+      },
+      {
+        "s": "Why is Seojun packing a paper trail map?",
+        "c": [
+          "In case phone service drops near the pass",
+          "To wrap leftover sandwiches",
+          "To use as a sun hat",
+          "Because he cannot read signs"
+        ],
+        "a": 0,
+        "why": "서준의 대사 'plus a paper trail map in case phone service drops near the pass.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What does Yejin say about having a backup map?",
+        "c": [
+          "It keeps their route clear",
+          "It makes their packs too heavy to lift",
+          "It is unnecessary on any trail",
+          "It replaces all hiking shoes"
+        ],
+        "a": 0,
+        "why": "예진의 마지막 말 'Having a backup map keeps our route clear.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Getting enough sleep on school nights is a foundational part of staying healthy and alert during lessons. When students stay up late scrolling or cramming at the last minute, tired brains have a harder time holding onto new concepts the next day. Going to bed around a consistent time and setting devices aside a little earlier helps the body wind down naturally. Even a thirty-minute shift toward earlier rest can make morning mornings feel less rushed. Prioritizing rest is not laziness; it is fuel for steady learning.",
+    "qs": [
+      {
+        "s": "What is the author's main claim?",
+        "c": [
+          "Consistent, adequate sleep supports health and steady learning",
+          "Staying up late every night improves memory best",
+          "Prioritizing sleep means students are lazy",
+          "Devices should stay on right beside your pillow all night"
+        ],
+        "a": 0,
+        "why": "충분하고 규칙적인 수면이 건강과 학습에 필수적이며 게으름이 아니라 학습의 연료라는 주장이 중심입니다."
+      },
+      {
+        "s": "What happens when students stay up late according to the passage?",
+        "c": [
+          "Tired brains find it harder to retain new concepts the next day",
+          "Morning mornings automatically become longer",
+          "Homework disappears from notebooks",
+          "Muscles stop needing rest"
+        ],
+        "a": 0,
+        "why": "지문의 'tired brains have a harder time holding onto new concepts the next day.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What habit does the writer recommend for winding down naturally?",
+        "c": [
+          "Going to bed around a consistent time and setting devices aside earlier",
+          "Drinking extra coffee right before lying down",
+          "Starting study sessions at midnight",
+          "Skipping breakfast every morning"
+        ],
+        "a": 0,
+        "why": "지문의 'Going to bed around a consistent time and setting devices aside a little earlier helps the body wind down naturally.'에서 확인됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Before the school choir rehearsal, Eunbi noticed that several sheet music folders had torn corners and loose pages. Instead of leaving them in a messy pile, she brought hole reinforcements, clear tape, and a pencil to the music room twenty minutes early. Working alongside two classmates, Eunbi put every loose page back in order and labeled each folder clearly. When the choir director walked in, rehearsals started right on schedule without anyone searching for missing lyrics. Eunbi smiled knowing small preparation helped the whole group.",
+    "qs": [
+      {
+        "s": "What did Eunbi bring to the music room early?",
+        "c": [
+          "Hole reinforcements, clear tape, and a pencil",
+          "A drum set, a trumpet, and paintbrushes",
+          "Soccer balls, cones, and whistles",
+          "Cooking pots, spoons, and flour"
+        ],
+        "a": 0,
+        "why": "지문의 'she brought hole reinforcements, clear tape, and a pencil to the music room twenty minutes early.'에서 확인됩니다."
+      },
+      {
+        "s": "Why was rehearsal able to start right on schedule?",
+        "c": [
+          "Every loose page was ordered and folders were labeled so nobody had to search",
+          "The director canceled the songs for the day",
+          "The choir sang without any music sheets",
+          "The school bell rang thirty minutes late"
+        ],
+        "a": 0,
+        "why": "지문의 'put every loose page back in order and labeled each folder clearly'와 'without anyone searching for missing lyrics'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "How does Eunbi feel at the end of the story?",
+        "c": [
+          "Pleased that small preparation helped the group",
+          "Upset that she arrived early",
+          "Confused about the song lyrics",
+          "Tired from carrying a piano"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'Eunbi smiled knowing small preparation helped the whole group.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Microclimates can form within a single city when concrete surfaces, tall buildings, and open parks trap or release heat differently. Paved plazas and dark rooftops absorb solar heat during the day and stay warmer into the evening than nearby grassy parks. Tall buildings can also channel wind into narrow street corridors or block breezes in sheltered courtyards. Urban designers study these local differences to place shade trees, light-colored paving, and open airflow paths where they are needed most. Understanding microclimates helps make neighborhoods more comfortable across changing seasons.",
+    "qs": [
+      {
+        "s": "How do paved plazas and dark rooftops compare with nearby grassy parks in the passage?",
+        "c": [
+          "They absorb daytime solar heat and stay warmer into the evening",
+          "They grow green grass faster in winter",
+          "They turn sunlight into cold rain",
+          "They eliminate all wind in the city"
+        ],
+        "a": 0,
+        "why": "지문의 'Paved plazas and dark rooftops absorb solar heat during the day and stay warmer into the evening than nearby grassy parks.'에서 확인됩니다."
+      },
+      {
+        "s": "What do urban designers use microclimate knowledge to do?",
+        "c": [
+          "Place shade trees, light-colored paving, and open airflow paths where most needed",
+          "Ban all parks from downtown areas",
+          "Make every street tunnel underground",
+          "Stop seasons from changing"
+        ],
+        "a": 0,
+        "why": "지문의 'to place shade trees, light-colored paving, and open airflow paths where they are needed most.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "How urban microclimates form and guide comfortable city design",
+          "How to predict hurricanes over oceans",
+          "Why thermometers break in cold weather",
+          "How to plant wheat on farms"
+        ],
+        "a": 0,
+        "why": "도시 내 미기후 형성 원인과 이를 반영한 도시 설계의 활용을 다루는 글입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Hyunwoo: Have you finished testing your water-filter model for the science fair, Daon?\nDaon: Almost! Layering coarse gravel, fine sand, and activated charcoal made the muddy water much clearer.\nHyunwoo: Did you measure how fast the water passed through each layer?\nDaon: Yes, a thin sand layer drained faster, while a thicker one filtered out finer dirt particles.\nHyunwoo: That is a neat trade-off between flow speed and clarity.\nDaon: Agreed. I'm writing down both numbers on our poster board now.",
+    "qs": [
+      {
+        "s": "What layers did Daon use in the water-filter model?",
+        "c": [
+          "Coarse gravel, fine sand, and activated charcoal",
+          "Sugar, salt, and cooking oil",
+          "Cotton balls, aluminum foil, and ice",
+          "Rubber bands, paper clips, and glue"
+        ],
+        "a": 0,
+        "why": "다온의 첫 대사 'Layering coarse gravel, fine sand, and activated charcoal'에서 확인됩니다."
+      },
+      {
+        "s": "What difference did Daon observe between a thin and a thicker sand layer?",
+        "c": [
+          "A thin layer drained faster, while a thicker one filtered finer dirt particles",
+          "A thicker layer drained in one second with zero filtering",
+          "A thin layer turned muddy water into solid rock",
+          "Neither layer had any effect on water"
+        ],
+        "a": 0,
+        "why": "다온의 대사 'a thin sand layer drained faster, while a thicker one filtered out finer dirt particles.'에서 직접 확인됩니다."
+      },
+      {
+        "s": "What is Daon doing at the end of the conversation?",
+        "c": [
+          "Writing both measured numbers on the poster board",
+          "Pouring muddy water onto the floor",
+          "Packing up to leave school",
+          "Buying a new aquarium"
+        ],
+        "a": 0,
+        "why": "다온의 마지막 말 'I'm writing down both numbers on our poster board now.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
