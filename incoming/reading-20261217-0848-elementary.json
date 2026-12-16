@@ -3,40 +3,40 @@
     "lv": "elementary",
     "tp": "r-story",
     "d": 1,
-    "p": "Minji packs her blue backpack for a camp trip with her scout group. Inside, she puts a flashlight, a water bottle, and a warm jacket. When they arrive at the forest trail, a gray squirrel scampers up an oak tree holding an acorn. Minji points quietly so her friends do not scare it. Later, they pitch a green tent near a clear stream. As evening comes, Minji writes about the squirrel in her pocket notebook and listens to the soft rush of water.",
+    "p": "Minho takes his red notebook to the school garden at lunch. A small orange butterfly lands on a yellow flower near the path. Minho counts three spotted ladybugs climbing up a green leaf. He draws the butterfly and the leaf carefully on a fresh page. When the bell rings, Minho closes his notebook and walks back to class with a big smile.",
     "qs": [
       {
-        "s": "What is the gray squirrel holding in the story?",
+        "s": "Where does the orange butterfly land?",
         "c": [
-          "An acorn",
-          "A red apple",
-          "A yellow leaf",
-          "A small stone"
+          "On a yellow flower near the path",
+          "On top of a school bus",
+          "Inside a closed lunchbox",
+          "On a snowy mountain"
         ],
         "a": 0,
-        "why": "지문의 'a gray squirrel scampers up an oak tree holding an acorn.'에서 다람쥐가 도토리를 물고 있는 것을 확인할 수 있습니다."
+        "why": "지문의 'A small orange butterfly lands on a yellow flower near the path.'에서 나비가 앉은 곳을 확인할 수 있습니다."
       },
       {
-        "s": "Where do they set up their green tent?",
+        "s": "How many spotted ladybugs does Minho count?",
         "c": [
-          "Near a clear stream",
-          "Inside a train station",
-          "On a sandy beach",
-          "In a tall tower"
+          "Three",
+          "Six",
+          "Nine",
+          "One"
         ],
         "a": 0,
-        "why": "지문의 'Later, they pitch a green tent near a clear stream.'에서 텐트를 맑은 시냇가 근처에 친다고 했습니다."
+        "why": "지문의 'Minho counts three spotted ladybugs climbing up a green leaf.'에서 무당벌레 수를 알 수 있습니다."
       },
       {
-        "s": "What does Minji do in the evening?",
+        "s": "What is the story mainly about?",
         "c": [
-          "Writes about the squirrel in her notebook",
-          "Bakes a chocolate cake",
-          "Rides a roller coaster",
-          "Cleans the classroom"
+          "Minho observing insects in the garden and drawing them",
+          "Minho losing his shoes in the gym",
+          "Minho baking cookies for a party",
+          "Minho riding a train to the beach"
         ],
         "a": 0,
-        "why": "지문의 'As evening comes, Minji writes about the squirrel in her pocket notebook'에서 저녁에 수첩에 다람쥐 이야기를 적는다는 것을 알 수 있습니다."
+        "why": "점심시간에 학교 정원에서 나비와 무당벌레를 관찰하고 공책에 그리는 민호의 이야기가 중심입니다."
       }
     ]
   },
@@ -44,40 +44,40 @@
     "lv": "elementary",
     "tp": "r-info",
     "d": 1,
-    "p": "Space stations orbit high above Earth where air is very thin and gravity feels much lighter. Astronauts float inside the cabin and can push themselves gently from wall to wall. Because water does not pour downward into a cup, astronauts drink from special pouches with straws. To keep their bones and muscles strong, they exercise on machines every day. Outside the small round windows, astronauts see bright sunrises and sunsets every ninety minutes as the station circles the globe.",
+    "p": "Comets are icy space objects that travel around the sun in long paths. When a comet comes closer to the sun, heat turns some of its ice into gas and dust. That glowing cloud and tail can shine brightly in the night sky for weeks. Unlike a meteor that flashes for one second, a comet stays in the same general area night after night. Astronomers use telescopes to track how comets change as they move.",
     "qs": [
       {
-        "s": "How do astronauts drink liquids on the space station?",
+        "s": "What happens when a comet gets closer to the sun?",
         "c": [
-          "From special pouches with straws",
-          "From open glass bowls",
-          "With a metal spoon",
-          "By catching rain drops"
+          "Heat turns some of its ice into gas and dust",
+          "It turns into a solid iron cube",
+          "It stops moving around the sun",
+          "It falls straight into an ocean"
         ],
         "a": 0,
-        "why": "지문의 'astronauts drink from special pouches with straws.'에서 우주인들이 빨대가 달린 특수 파우치로 마신다고 설명합니다."
+        "why": "지문의 'When a comet comes closer to the sun, heat turns some of its ice into gas and dust.'에서 확인할 수 있습니다."
       },
       {
-        "s": "Why do astronauts exercise every day?",
+        "s": "How does a comet differ from a meteor in the passage?",
         "c": [
-          "To keep their bones and muscles strong",
-          "To make the station spin faster",
-          "To cool down the computers",
-          "To paint the walls"
+          "A comet can shine for weeks in the night sky, while a meteor flashes briefly",
+          "A comet is made of wet sand",
+          "A meteor orbits the sun for centuries",
+          "A comet is invisible in telescopes"
         ],
         "a": 0,
-        "why": "지문의 'To keep their bones and muscles strong, they exercise on machines every day.'에서 매일 운동하는 목적이 제시되어 있습니다."
+        "why": "지문에서 혜성은 몇 주간 밤하늘에서 빛날 수 있고 유성은 한순간 스치듯 반짝인다고 대비하여 설명합니다."
       },
       {
-        "s": "What is the passage mainly about?",
+        "s": "What is the passage mostly about?",
         "c": [
-          "Daily life and conditions on a space station",
-          "How to plant carrots in a garden",
-          "Rules for playing table tennis",
-          "Why winter coats are heavy"
+          "What comets are and how they behave near the sun",
+          "How to plant corn on a farm",
+          "Rules for playing badminton",
+          "Why winter boots keep feet warm"
         ],
         "a": 0,
-        "why": "우주정거장에서의 무중력 생활, 식사·운동 방식, 창밖 풍경 등 전반적인 생활 모습을 다루고 있습니다."
+        "why": "혜성의 구성과 태양 근처에서의 변화, 관측 특징을 설명하는 글입니다."
       }
     ]
   },
@@ -85,40 +85,40 @@
     "lv": "elementary",
     "tp": "r-dialog",
     "d": 1,
-    "p": "Tae: That bibimbap smells so good, Yuna! Did you make it yourself?\nYuna: Yes, I chopped carrots, spinach, and mushrooms with my mom.\nTae: Is it very spicy?\nYuna: Not at all! We kept the red pepper paste on the side so everyone can choose.\nTae: That is smart. I like just a tiny bit on my rice.\nYuna: Grab a spoon and dig in before it gets cold!",
+    "p": "Sora: Why are you putting apple slices into lemon water, Juno?\nJuno: A little lemon juice keeps the sliced apples from turning brown quickly.\nSora: Oh, that is a neat kitchen trick! What else is in our picnic box?\nJuno: Cheese sandwiches, cherry tomatoes, and cold water bottles.\nSora: Everything looks fresh and easy to pack in my bag.\nJuno: Great! Let's grab a blanket and head to the park.",
     "qs": [
       {
-        "s": "Who helped Yuna prepare the ingredients?",
+        "s": "Why does Juno put apple slices into lemon water?",
         "c": [
-          "Her mom",
-          "Her math teacher",
-          "A bus driver",
-          "Her pet dog"
+          "To keep the sliced apples from turning brown quickly",
+          "To make the apples taste like soup",
+          "To freeze the fruit into ice cubes",
+          "To wash dirt off a bicycle"
         ],
         "a": 0,
-        "why": "유나의 첫 대사 'I chopped carrots, spinach, and mushrooms with my mom.'에서 엄마와 함께 재료를 손질했다고 했습니다."
+        "why": "준호의 대사 'A little lemon juice keeps the sliced apples from turning brown quickly.'에서 이유를 알 수 있습니다."
       },
       {
-        "s": "Where is the red pepper paste kept?",
+        "s": "What is inside their picnic box besides apple slices?",
         "c": [
-          "On the side",
-          "Inside the freezer",
-          "Under the table",
-          "In a backpack"
+          "Cheese sandwiches, cherry tomatoes, and cold water bottles",
+          "Hot soup bowls and spoons",
+          "Paintbrushes and wooden blocks",
+          "Winter scarves and gloves"
         ],
         "a": 0,
-        "why": "유나의 대사 'We kept the red pepper paste on the side so everyone can choose.'에서 고추장을 따로 옆에 두었다고 했습니다."
+        "why": "준호의 말 'Cheese sandwiches, cherry tomatoes, and cold water bottles.'에서 확인할 수 있습니다."
       },
       {
-        "s": "Why does Yuna tell Tae to grab a spoon soon?",
+        "s": "What do they plan to do next?",
         "c": [
-          "Before the food gets cold",
-          "Because the bell is ringing",
-          "To sweep the kitchen floor",
-          "Because dinner is canceled"
+          "Grab a blanket and go to the park",
+          "Go to sleep in the classroom",
+          "Wash all the windows at home",
+          "Buy a new television"
         ],
         "a": 0,
-        "why": "유나의 마지막 대사 'Grab a spoon and dig in before it gets cold!'에서 음식이 식기 전에 먹으라고 권합니다."
+        "why": "준호의 마지막 대사 'Let's grab a blanket and head to the park.'에서 알 수 있습니다."
       }
     ]
   },
@@ -126,40 +126,40 @@
     "lv": "elementary",
     "tp": "r-essay",
     "d": 1,
-    "p": "Team sports teach students how to work together toward a shared goal. In a game like soccer or basketball, no single player wins alone. Everyone has a role, whether passing the ball, guarding space, or encouraging teammates after a miss. When someone makes a mistake, a kind word helps the whole group stay confident. Winning feels exciting, yet playing fairly and respecting the referee matters just as much. Through team sports, students practice cooperation that helps them in class and at home.",
+    "p": "Swimming is a great sport for children because it uses many muscles at once. Moving arms and legs through water builds strength while keeping joints gentle. Learning how to breathe smoothly in rhythm with strokes takes steady practice. Even floating and kicking along the pool wall helps beginners gain confidence in the water. Swimmers also follow safety rules like walking near the pool deck and listening to lifeguards. Enjoying the water safely helps students stay active all year.",
     "qs": [
       {
-        "s": "What is the main message of the passage?",
+        "s": "What is the main point of the passage?",
         "c": [
-          "Team sports build cooperation and good habits together",
-          "Only fast runners should join sports teams",
-          "Mistakes mean a player must quit immediately",
-          "Referees never make decisions in games"
+          "Swimming builds strength and confidence when practiced safely",
+          "Beginners should never kick near a pool wall",
+          "Running fast on a wet pool deck is required",
+          "Swimming only uses one finger"
         ],
         "a": 0,
-        "why": "팀 스포츠가 협력과 격려, 공정한 태도를 기르고 학교·가정생활에도 도움이 된다는 것이 핵심 내용입니다."
+        "why": "수영이 전신 근육과 자신감을 길러 주며 안전 수칙을 지키며 즐기는 것이 좋다는 핵심 내용을 담고 있습니다."
       },
       {
-        "s": "What helps teammates stay confident after a miss?",
+        "s": "How can beginners start gaining confidence in the water?",
         "c": [
-          "A kind word",
-          "Loud complaining",
-          "Leaving the field",
-          "Hiding the ball"
+          "By floating and kicking along the pool wall",
+          "By diving into deep water with eyes closed",
+          "By holding heavy rocks underwater",
+          "By skipping every lesson"
         ],
         "a": 0,
-        "why": "지문의 'When someone makes a mistake, a kind word helps the whole group stay confident.'에서 확인할 수 있습니다."
+        "why": "지문의 'Even floating and kicking along the pool wall helps beginners gain confidence in the water.'에서 확인됩니다."
       },
       {
-        "s": "According to the writer, what matters alongside winning?",
+        "s": "Which safety rule is mentioned in the passage?",
         "c": [
-          "Playing fairly and respecting the referee",
-          "Scoring every single point alone",
-          "Skipping practice every week",
-          "Ignoring team rules"
+          "Walking near the pool deck and listening to lifeguards",
+          "Jumping across the pool deck",
+          "Ignoring all pool signs",
+          "Swimming alone in storms"
         ],
         "a": 0,
-        "why": "지문의 'Winning feels exciting, yet playing fairly and respecting the referee matters just as much.'에서 근거를 찾을 수 있습니다."
+        "why": "지문의 'walking near the pool deck and listening to lifeguards.'에서 확인할 수 있습니다."
       }
     ]
   },
@@ -167,40 +167,40 @@
     "lv": "elementary",
     "tp": "r-story",
     "d": 1,
-    "p": "Jiho practices the recorder every afternoon after finishing his homework. At first, the high notes sounded squeaky and thin. Instead of giving up, Jiho listens closely to his breath and covers the holes smoothly. His music teacher shows him how gentle air makes a cleaner tone. On Friday, Jiho plays a slow folk tune in front of his family. His little sister claps loudly, and Jiho feels proud of his steady practice.",
+    "p": "Nara hums a cheerful tune while folding paper boats with her cousin. Each boat needs neat creases so it floats straight on the shallow basin. Her cousin folds one boat with a crooked edge, and it leans to one side. Nara shows him how matching corner to corner makes the fold even. Soon they line up four neat paper boats on the water and blow gently to race them across. They laugh whenever a boat spins in a small circle.",
     "qs": [
       {
-        "s": "When does Jiho practice the recorder?",
+        "s": "Why does Nara's cousin's first boat lean to one side?",
         "c": [
-          "Every afternoon after finishing homework",
-          "Early on Sunday mornings",
-          "While riding a bicycle",
-          "During lunch break at school"
+          "Because it has a crooked edge",
+          "Because it is made of heavy iron",
+          "Because it has a motor inside",
+          "Because the basin is empty"
         ],
         "a": 0,
-        "why": "지문의 'Jiho practices the recorder every afternoon after finishing his homework.'에서 연습 시기를 알 수 있습니다."
+        "why": "지문의 'Her cousin folds one boat with a crooked edge, and it leans to one side.'에서 원인을 알 수 있습니다."
       },
       {
-        "s": "What tip does Jiho's music teacher give him?",
+        "s": "What tip does Nara share for an even fold?",
         "c": [
-          "Gentle air makes a cleaner tone",
-          "Blowing hard makes better music",
-          "Covering no holes is easiest",
-          "Practicing once a month is enough"
+          "Matching corner to corner",
+          "Tearing the paper in half",
+          "Soaking the paper in glue first",
+          "Folding with eyes shut"
         ],
         "a": 0,
-        "why": "지문의 'His music teacher shows him how gentle air makes a cleaner tone.'에서 조언 내용이 확인됩니다."
+        "why": "지문의 'matching corner to corner makes the fold even.'에서 확인됩니다."
       },
       {
-        "s": "How does Jiho feel on Friday after playing?",
+        "s": "How do they make the boats move across the water?",
         "c": [
-          "Proud of his steady practice",
-          "Angry at his sister",
-          "Afraid of his recorder",
-          "Too tired to stand"
+          "By blowing gently",
+          "By pulling them with string",
+          "By shaking the table hard",
+          "By throwing pebbles at them"
         ],
         "a": 0,
-        "why": "지문의 'His little sister claps loudly, and Jiho feels proud of his steady practice.'에서 감정을 알 수 있습니다."
+        "why": "지문의 'blow gently to race them across.'에서 확인할 수 있습니다."
       }
     ]
   },
@@ -208,40 +208,40 @@
     "lv": "elementary",
     "tp": "r-info",
     "d": 1,
-    "p": "Rainwater that falls on roofs and streets can wash oil, dirt, and trash into nearby rivers if it is not filtered. Many parks now use rain gardens planted with hardy grasses and wildflowers. When rain flows into a rain garden, the soil slows the water down and soaks it up naturally. Plant roots help clean the water before it reaches groundwater or streams. Rain gardens also give butterflies and bees helpful flowers during warm months.",
+    "p": "Old clothes and fabric scraps can be reused instead of going straight into household trash. Soft cotton T-shirts can be cut into cleaning cloths for dusting desks or wiping spills. Clean coats and sweaters in good shape can go to clothing drives for neighbors in need. Some local workshops also turn worn denim into sturdy tote bags or book pouches. Reusing fabric cuts down on waste and saves new materials from being used.",
     "qs": [
       {
-        "s": "What does the soil in a rain garden do when rain arrives?",
+        "s": "What can soft cotton T-shirts be cut into according to the passage?",
         "c": [
-          "Slows the water down and soaks it up",
-          "Turns all water into ice",
-          "Pushes trash into rivers",
-          "Blocks all sunlight"
+          "Cleaning cloths for dusting desks or wiping spills",
+          "Glass windows for houses",
+          "Metal spoons for soup",
+          "Rubber tires for bikes"
         ],
         "a": 0,
-        "why": "지문의 'When rain flows into a rain garden, the soil slows the water down and soaks it up naturally.'에서 확인할 수 있습니다."
+        "why": "지문의 'Soft cotton T-shirts can be cut into cleaning cloths for dusting desks or wiping spills.'에서 확인됩니다."
       },
       {
-        "s": "Which insects visit rain gardens during warm months?",
+        "s": "What do some local workshops make out of worn denim?",
         "c": [
-          "Butterflies and bees",
-          "Penguins and seals",
-          "Mosquitoes in winter",
-          "Desert locusts"
+          "Sturdy tote bags or book pouches",
+          "Ice cream cones",
+          "Paper airplanes",
+          "Wooden chairs"
         ],
         "a": 0,
-        "why": "지문의 'Rain gardens also give butterflies and bees helpful flowers during warm months.'에서 명시되어 있습니다."
+        "why": "지문의 'turn worn denim into sturdy tote bags or book pouches.'에서 확인할 수 있습니다."
       },
       {
         "s": "What is the passage mostly about?",
         "c": [
-          "How rain gardens help water and local wildlife",
-          "How to build a tall skyscraper",
-          "Why umbrellas break in strong wind",
-          "How to cook rice in a pot"
+          "Helpful ways to reuse old clothes and fabric",
+          "How to grow cotton in winter",
+          "Why washing machines make noise",
+          "How to tie shoelaces"
         ],
         "a": 0,
-        "why": "빗물 정원이 빗물을 흡수·정화하고 나비와 벌 같은 곤충에게도 이로운 역할을 한다는 설명이 중심입니다."
+        "why": "헌 옷과 천 조각을 재활용·재사용하는 다양한 방법을 다루는 글입니다."
       }
     ]
   },
@@ -249,40 +249,40 @@
     "lv": "elementary",
     "tp": "r-dialog",
     "d": 1,
-    "p": "Suho: Look at this small solar car kit, Mina! It runs on sunlight.\nMina: Neat! Where should we test it first?\nSuho: Let's put it on the sunny window table near the plants.\nMina: It's moving! Why does it speed up when I hold a bright lamp near the panel?\nSuho: More light gives the solar panel more energy to turn the tiny motor.\nMina: Science experiments are way more fun when things actually move!",
+    "p": "Jisu: Why does our paper bridge bend in the middle when we put three coins on it, Taro?\nTaro: Because a flat strip of paper bends easily under weight.\nJisu: How can we make it stronger using only one more sheet of paper?\nTaro: Let's fold the sheet like a zigzag fan and place it underneath!\nJisu: Whoa! Now it holds ten coins without sagging!\nTaro: Folding changes the shape and makes the bridge much stiffer.",
     "qs": [
       {
-        "s": "What powers the small car in the conversation?",
+        "s": "What happens to the flat paper bridge when three coins are placed on it?",
         "c": [
-          "Light on a solar panel",
-          "A big gas engine",
-          "A wind-up key",
-          "A horse"
+          "It bends in the middle",
+          "It turns into a circle",
+          "It floats up to the ceiling",
+          "It makes loud music"
         ],
         "a": 0,
-        "why": "수호의 대사 'It runs on sunlight.'와 'More light gives the solar panel more energy to turn the tiny motor.'에서 알 수 있습니다."
+        "why": "지수의 첫 대사 'our paper bridge bend in the middle when we put three coins on it'에서 확인됩니다."
       },
       {
-        "s": "Where do they first place the car to test it?",
+        "s": "How does Taro suggest folding the extra sheet of paper?",
         "c": [
-          "On the sunny window table near the plants",
-          "In a dark closet",
-          "Inside a bathtub",
-          "Under a heavy book"
+          "Like a zigzag fan",
+          "Into a tiny ball",
+          "Into a long straw",
+          "Into four triangles"
         ],
         "a": 0,
-        "why": "수호의 말 'Let's put it on the sunny window table near the plants.'에서 첫 시험 장소를 확인할 수 있습니다."
+        "why": "타로의 대사 'Let's fold the sheet like a zigzag fan and place it underneath!'에서 확인됩니다."
       },
       {
-        "s": "Why does the car speed up near a bright lamp?",
+        "s": "Why does the bridge hold more coins after folding?",
         "c": [
-          "More light provides more energy to the motor",
-          "The lamp blows wind on the wheels",
-          "The car gets lighter in heat",
-          "Mina pushes it with her foot"
+          "Folding changes the shape and makes it much stiffer",
+          "The coins become lighter in the afternoon",
+          "They glued the coins to the floor",
+          "The table was tilted upward"
         ],
         "a": 0,
-        "why": "수호의 설명 'More light gives the solar panel more energy to turn the tiny motor.'에서 원인을 알 수 있습니다."
+        "why": "타로의 마지막 말 'Folding changes the shape and makes the bridge much stiffer.'에서 원인을 알 수 있습니다."
       }
     ]
   }
