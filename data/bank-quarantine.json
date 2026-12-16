@@ -54,6 +54,27 @@
   "c8432b0714b9ef8a": "must, will, can, may 등 모든 조동사가 문맥상 가능함",
   "1f64a007df70ca69": "could, might, will 등 여러 조동사가 문맥상 모두 가능함",
   "d8b4abd9468ca6a0": "will, might, could, can 등 모든 조동사가 문맥상 가능함",
-  "b5b974559a2019e0": "should, must, can 등 여러 조동사가 문맥상 모두 가능함"
+  "b5b974559a2019e0": "should, must, can 등 여러 조동사가 문맥상 모두 가능함",
+  "be1047740fffff07": "make, show도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "babfc2a31737ac44": "\"call sign\"(호출 부호)은 초등 수준에 어색하고 생소한 표현임",
+  "2c11bd1a326ebc80": "\"on a need-to-know basis\"는 초등 수준에 너무 어려운 표현임",
+  "e620c1cef11a6cf9": "문맥이 부족하고 초등 수준에서 \"my object\" 표현이 부자연스러움",
+  "5eb13ef286f3fcb6": "\"I'm hope\"는 비문임(I hope 또는 I'm hoping이 맞음)",
+  "535746695f04abc9": "living, learning도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "873db929dae12bd6": "programs, articles도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "48828becca306b39": "\"on a need-to-know basis\"는 초등 수준에 너무 어려운 표현임",
+  "bebc1e2d3a45791f": "may, can 등 다른 조동사도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "c26a3ddae61f81d9": "can, could 등 다른 조동사도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "5883aecbcd64bb38": "Could, Would도 정중한 요청으로 자연스럽게 맞아 정답이 3개 이상임",
+  "e58466be0c7fb179": "\"I'm hope\"가 비문이고 can, may도 가능함",
+  "8104de1210a47553": "must, could 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "b65e58ab0bef24b9": "should, might 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "c53ca41bcf452f9a": "\"call sign\"이 초등 수준에 생소하고 Did도 가능함",
+  "7953cf9e8c12879b": "\"on a need-to-know basis\"는 초등 수준에 너무 어려운 표현임",
+  "75ec640b9b26222b": "문맥이 부족해 serve, diet 등 여러 보기가 자연스럽게 들어감",
+  "703aa96bfd8ad45f": "\"worked against the opinion\" 표현이 부자연스러움",
+  "c4aeb13857516ebc": "문장이 너무 짧아 문맥이 없고 cold, screen도 자연스럽게 들어가 정답이 3개 이상임",
+  "210425100e0f80a7": "문장이 너무 짧아 문맥이 없고 4개 보기가 모두 자연스럽게 들어감",
+  "cc22bd9ee5c135d7": "should, will 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임"
  }
 }
