@@ -75,6 +75,17 @@
   "703aa96bfd8ad45f": "\"worked against the opinion\" 표현이 부자연스러움",
   "c4aeb13857516ebc": "문장이 너무 짧아 문맥이 없고 cold, screen도 자연스럽게 들어가 정답이 3개 이상임",
   "210425100e0f80a7": "문장이 너무 짧아 문맥이 없고 4개 보기가 모두 자연스럽게 들어감",
-  "cc22bd9ee5c135d7": "should, will 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임"
+  "cc22bd9ee5c135d7": "should, will 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "d4130bd1c10dbf57": "초등 수준에 부적절하고 민감한(죽음/극단적 선택) 소재임",
+  "1b5c185d3e82d418": "문장이 너무 짧아 문맥이 없고 room, place, future 등 여러 보기가 가능함",
+  "647d9e7e4e4e3b1e": "change, park, guide 등 3개 보기가 문맥상 모두 가능함",
+  "4d3f70d80dad937c": "plan, place, market 등 3개 보기가 문맥상 모두 가능함",
+  "d8337a72649173a0": "money, article, file 등 3개 보기가 문맥상 모두 가능함",
+  "7dd61b07884a35a2": "results, terms, hours 등 3개 보기가 문맥상 모두 가능함",
+  "677a296e38649b5f": "plans, answers, loans 등 3개 보기가 문맥상 모두 가능함",
+  "05a50c29245991f0": "should, can, would 등 여러 조동사가 문맥상 모두 가능함",
+  "20850976febcec72": "can, will, may 등 여러 조동사가 문맥상 모두 가능함",
+  "3eb9e07cdce8f50c": "will, could, can 등 여러 조동사가 문맥상 모두 가능함",
+  "8e668b5db61f8d19": "should, will, could, can 등 모든 조동사가 문맥상 가능함"
  }
 }
