@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Minseo loves watching baby sea turtles hatch on the warm sand at dusk. She holds a small red flashlight so the bright white light does not confuse the tiny turtles. One small turtle wiggles out of its shell and heads toward the gentle waves. Minseo counts seven little turtles reaching the cool water safely. She smiles and waves goodbye as the tide carries them out into the dark blue ocean.",
+    "qs": [
+      {
+        "s": "Why does Minseo use a red flashlight instead of a bright white one?",
+        "c": [
+          "So bright white light does not confuse the tiny turtles",
+          "Because red light makes the sand turn into snow",
+          "Because she has no batteries for a white light",
+          "To wake up sleeping crabs on the rocks"
+        ],
+        "a": 0,
+        "why": "지문의 'She holds a small red flashlight so the bright white light does not confuse the tiny turtles.'에서 이유를 알 수 있습니다."
+      },
+      {
+        "s": "How many little turtles does Minseo count reaching the water safely?",
+        "c": [
+          "Seven",
+          "Two",
+          "Twelve",
+          "Zero"
+        ],
+        "a": 0,
+        "why": "지문의 'Minseo counts seven little turtles reaching the cool water safely.'에서 직접 확인할 수 있습니다."
+      },
+      {
+        "s": "What is the story mainly about?",
+        "c": [
+          "Minseo watching baby sea turtles reach the ocean safely",
+          "Minseo building a sandcastle with her dad",
+          "Minseo losing her shoes in a river",
+          "Minseo cooking fish for dinner"
+        ],
+        "a": 0,
+        "why": "저녁 무렵 모래사장에서 태어난 새끼 바다거북들이 바다로 향하는 모습을 민서가 지켜보는 이야기가 중심입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Meteors are small pieces of space rock or dust that burn up when they enter Earth's atmosphere. People often call a bright streak in the night sky a shooting star, even though it is not a star at all. Most meteors are no bigger than a grain of sand or a small pebble. Friction with the air makes them glow brightly for just a second or two. Watching from a dark yard away from bright streetlights makes it easier to spot them.",
+    "qs": [
+      {
+        "s": "What makes meteors glow brightly in the sky?",
+        "c": [
+          "Friction with Earth's air",
+          "Cold water from clouds",
+          "Painted mirrors on rockets",
+          "Loud thunder from storms"
+        ],
+        "a": 0,
+        "why": "지문의 'Friction with the air makes them glow brightly for just a second or two.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "How big are most meteors according to the passage?",
+        "c": [
+          "No bigger than a grain of sand or a small pebble",
+          "Larger than a whole mountain",
+          "As wide as an ocean",
+          "Bigger than the moon"
+        ],
+        "a": 0,
+        "why": "지문의 'Most meteors are no bigger than a grain of sand or a small pebble.'에서 직접 확인됩니다."
+      },
+      {
+        "s": "Why does the passage say 'shooting star' is not a star?",
+        "c": [
+          "Meteors are small space rock or dust burning in the air, not stars",
+          "Stars only shine during the daytime",
+          "Shooting stars are airplanes with lights",
+          "Stars live under the ocean"
+        ],
+        "a": 0,
+        "why": "유성이 별이 아니라 대기권으로 들어오며 타오르는 작은 우주 암석이나 먼지 조각임을 설명하고 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Jiwon: How did you make your rice balls stay together so neatly, Bora?\nBora: I press the warm rice gently with wet hands so it does not stick.\nJiwon: What filling did you put inside?\nBora: Finely chopped tuna and a little corn with a pinch of salt.\nJiwon: That sounds tasty! Can we wrap them in crisp dried seaweed right before lunch?\nBora: Yes! Keeping the seaweed separate keeps it crunchy.",
+    "qs": [
+      {
+        "s": "Why does Bora wet her hands before pressing the warm rice?",
+        "c": [
+          "So the rice does not stick",
+          "To cool the kitchen stove",
+          "To wash the table",
+          "Because the rice is frozen"
+        ],
+        "a": 0,
+        "why": "보라의 첫 대사 'I press the warm rice gently with wet hands so it does not stick.'에서 이유를 알 수 있습니다."
+      },
+      {
+        "s": "What filling is inside Bora's rice balls?",
+        "c": [
+          "Chopped tuna, a little corn, and a pinch of salt",
+          "Strawberry jam and cheese",
+          "Chocolate chips and nuts",
+          "Plain ice cubes"
+        ],
+        "a": 0,
+        "why": "보라의 대사 'Finely chopped tuna and a little corn with a pinch of salt.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "Why do they wait to wrap the seaweed until right before lunch?",
+        "c": [
+          "Keeping it separate keeps the seaweed crunchy",
+          "Seaweed melts in cold air",
+          "They forgot to buy rice",
+          "Lunch is canceled today"
+        ],
+        "a": 0,
+        "why": "보라의 마지막 말 'Keeping the seaweed separate keeps it crunchy.'에서 이유를 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Warming up before sports helps your body get ready for quick movement. Gentle jogging, arm circles, and leg swings wake up stiff muscles and joints. Jumping straight into a fast game when your body is cold can make movements feel clumsy or tiring. A five-minute warm-up takes very little time before practice begins. Cooling down with slow stretches afterward also helps your breathing settle. Taking care of your body before and after play is a smart habit.",
+    "qs": [
+      {
+        "s": "What is the main point of the passage?",
+        "c": [
+          "Warming up and cooling down are smart habits for sports",
+          "Players should skip stretching completely",
+          "Sports games must last all night",
+          "Cold muscles run faster without warm-ups"
+        ],
+        "a": 0,
+        "why": "운동 전 준비운동과 운동 후 정리운동이 몸을 준비시키고 호흡을 가라앉히는 똑똑한 습관이라는 점이 글의 핵심입니다."
+      },
+      {
+        "s": "How long can a warm-up be before practice starts?",
+        "c": [
+          "Five minutes",
+          "Ten hours",
+          "Three weeks",
+          "Zero seconds"
+        ],
+        "a": 0,
+        "why": "지문의 'A five-minute warm-up takes very little time before practice begins.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What does cooling down with slow stretches help do afterward?",
+        "c": [
+          "Helps your breathing settle",
+          "Makes shoes shrink",
+          "Turns grass into water",
+          "Ends the school year"
+        ],
+        "a": 0,
+        "why": "지문의 'Cooling down with slow stretches afterward also helps your breathing settle.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Doyun taps a steady beat on his desk while listening to a drum song. He notices how fast and slow beats can change a song's mood. On Saturday, Doyun tries clapping along to a cheerful march and then swaying to a slow lullaby. His older sister plays a simple melody on her keyboard while Doyun keeps time. They laugh when Doyun speeds up by accident and slows down to match her again. Making music together feels joyful and lively.",
+    "qs": [
+      {
+        "s": "What does Doyun do while his sister plays the keyboard?",
+        "c": [
+          "He keeps time",
+          "He paints a picture",
+          "He washes the car",
+          "He reads a dictionary"
+        ],
+        "a": 0,
+        "why": "지문의 'His older sister plays a simple melody on her keyboard while Doyun keeps time.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "How do fast and slow beats affect a song according to Doyun?",
+        "c": [
+          "They can change a song's mood",
+          "They break the keyboard",
+          "They make drums invisible",
+          "They stop all sound"
+        ],
+        "a": 0,
+        "why": "지문의 'He notices how fast and slow beats can change a song's mood.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What makes Doyun and his sister laugh?",
+        "c": [
+          "Doyun speeds up by mistake and adjusts back to match her",
+          "Their cat jumps onto the table",
+          "Rain leaks through the ceiling",
+          "They lose their sheet music"
+        ],
+        "a": 0,
+        "why": "지문의 'They laugh when Doyun speeds up by accident and slows down to match her again.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Many communities set up clean-up days along rivers and neighborhood parks. Volunteers wear gloves and carry sturdy bags to pick up paper cups, wrappers, and stray bottles. Sorting glass, cans, and plastics keeps recyclable materials out of mixed trash piles. Picking up litter also stops small pieces of plastic from blowing into storm drains. When neighbors work side by side for an hour or two, shared spaces look brighter and feel safer for everyone.",
+    "qs": [
+      {
+        "s": "Why do volunteers sort glass, cans, and plastics?",
+        "c": [
+          "To keep recyclable materials out of mixed trash piles",
+          "To make bags heavier to carry",
+          "To hide bottles under bushes",
+          "To replace park benches"
+        ],
+        "a": 0,
+        "why": "지문의 'Sorting glass, cans, and plastics keeps recyclable materials out of mixed trash piles.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "Where can small pieces of plastic blow if not picked up?",
+        "c": [
+          "Into storm drains",
+          "Onto the moon",
+          "Inside locked safes",
+          "Into closed books"
+        ],
+        "a": 0,
+        "why": "지문의 'Picking up litter also stops small pieces of plastic from blowing into storm drains.'에서 확인됩니다."
+      },
+      {
+        "s": "What is the passage mostly about?",
+        "c": [
+          "How community clean-up days help keep shared spaces clean",
+          "How to build a wooden bridge",
+          "Why rivers freeze in July",
+          "How to bake bread in a park"
+        ],
+        "a": 0,
+        "why": "강변과 동네 공원 정화 활동의 방식과 효과를 설명하는 글입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Haru: Why does the small robot arm stop before touching the block, Jina?\nJina: Its distance sensor sees the block and sends a signal to pause.\nHaru: That is neat! Can we make it lift the block gently?\nJina: Yes, we can set the gripper to close just a little bit.\nHaru: Let's test it on the flat table first so nothing falls.\nJina: Good plan. I'll press the start button now.",
+    "qs": [
+      {
+        "s": "What makes the robot arm pause before touching the block?",
+        "c": [
+          "Its distance sensor sees the block and sends a signal",
+          "Haru pulls the power cord out",
+          "The battery runs out completely",
+          "A loud alarm rings"
+        ],
+        "a": 0,
+        "why": "지나의 첫 대사 'Its distance sensor sees the block and sends a signal to pause.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "Where do they decide to test lifting the block first?",
+        "c": [
+          "On the flat table",
+          "On a moving swing",
+          "In a deep pool",
+          "On a steep roof"
+        ],
+        "a": 0,
+        "why": "하루의 대사 'Let's test it on the flat table first so nothing falls.'에서 확인됩니다."
+      },
+      {
+        "s": "What does Jina say she will do at the end?",
+        "c": [
+          "Press the start button",
+          "Take the robot apart",
+          "Go home for dinner",
+          "Turn off the lights"
+        ],
+        "a": 0,
+        "why": "지나의 마지막 말 'I'll press the start button now.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
