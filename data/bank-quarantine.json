@@ -86,6 +86,16 @@
   "05a50c29245991f0": "should, can, would 등 여러 조동사가 문맥상 모두 가능함",
   "20850976febcec72": "can, will, may 등 여러 조동사가 문맥상 모두 가능함",
   "3eb9e07cdce8f50c": "will, could, can 등 여러 조동사가 문맥상 모두 가능함",
-  "8e668b5db61f8d19": "should, will, could, can 등 모든 조동사가 문맥상 가능함"
+  "8e668b5db61f8d19": "should, will, could, can 등 모든 조동사가 문맥상 가능함",
+  "1c6b717fb1b57ab4": "marketing, making도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "03855a017a46dc6e": "\"income tax return\"(소득세 신고)이 초등 수준에 어렵고 \"soon time\" 표현도 어색함",
+  "591000929f83d11a": "문장에 \"which\"가 두 번 중복되는 오타가 있음",
+  "8364031ccc0af6a8": "could, will 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "890f44bec191791d": "should, can, will 등 여러 조동사가 문장에 들어가 정답이 3개 이상임",
+  "8653b8e0aedb2a82": "문장이 너무 짧아 문맥이 없고 4개 보기가 모두 자연스럽게 들어감",
+  "d2acdb0cb51350b9": "could, may 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "5bcd150968defa31": "good, better도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "33fc815cec7aa772": "could, should 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "8b08b34f4e79cccf": "Could, Would도 정중한 요청으로 자연스럽게 맞아 정답이 3개 이상임"
  }
 }
