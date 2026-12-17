@@ -248,5 +248,20 @@
   "at": "2026-12-17",
   "ok": 290,
   "drop": 10
+ },
+ "reading-20261217-1245-elementary.json": {
+  "at": "2026-12-17",
+  "added": 32,
+  "skipped": 0
+ },
+ "reading-20261217-1245-high.json": {
+  "at": "2026-12-17",
+  "added": 32,
+  "skipped": 0
+ },
+ "reading-20261217-1245-middle.json": {
+  "at": "2026-12-17",
+  "added": 32,
+  "skipped": 0
  }
 }
