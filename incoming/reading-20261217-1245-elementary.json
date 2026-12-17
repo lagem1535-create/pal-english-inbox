@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Turning off the water tap while brushing your teeth is a small habit that helps our planet. Many people let clean water run down the sink for two full minutes. If you use a small cup of water instead, you can save liters of fresh water every day. Let us protect Earth's water together!",
+    "qs": [
+      {
+        "s": "How can you save water while brushing your teeth?",
+        "c": [
+          "By brushing faster for ten seconds",
+          "By turning off the tap and using a cup",
+          "By using warm water instead of cold water",
+          "By washing your hands at the same time"
+        ],
+        "a": 1,
+        "why": "지문의 'Turning off the water tap... If you use a small cup of water instead, you can save liters of fresh water'에서 수도꼭지를 잠그고 컵을 사용하면 물을 아낄 수 있다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "School Coding Club Notice: Do you want to make your own simple computer game? Join our beginner coding club every Wednesday from 3:00 p.m. to 4:00 p.m. in Computer Lab B. You do not need to bring a laptop because the school provides tablets for every student. Please sign up on the library bulletin board by Monday.",
+    "qs": [
+      {
+        "s": "Why do students NOT need to bring a laptop to the coding club?",
+        "c": [
+          "The club only uses paper worksheets.",
+          "The school provides tablets for every student.",
+          "Students will share one big desktop.",
+          "The class meets online from home."
+        ],
+        "a": 1,
+        "why": "지문의 'You do not need to bring a laptop because the school provides tablets for every student.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Hundreds of years ago, Korean people used special stone towers called Cheomseongdae to watch the sky. Built in Gyeongju during the Silla Kingdom, this bottle-shaped tower helped royal astronomers study stars, the moon, and the seasons. Today, visitors from all over the world still admire its smart stone design and peaceful park.",
+    "qs": [
+      {
+        "s": "What was Cheomseongdae built to help people do?",
+        "c": [
+          "Store grain for winter",
+          "Watch the sky and study stars",
+          "Send smoke signals to ships",
+          "Keep royal horses safe"
+        ],
+        "a": 1,
+        "why": "지문의 'watch the sky'와 'helped royal astronomers study stars, the moon, and the seasons.'에서 별과 하늘을 관측하기 위해 지어졌음을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Aunt Jina works as an animal keeper at a city wildlife park. Every morning at six, she slices fresh apples, carrots, and sweet potatoes for the red pandas. She checks their warm wooden houses and cleans their water bowls. Aunt Jina says seeing the furry pandas eat happily is the best part of her job.",
+    "qs": [
+      {
+        "s": "What does Aunt Jina prepare for the red pandas every morning?",
+        "c": [
+          "Fresh fish and rice",
+          "Apples, carrots, and sweet potatoes",
+          "Warm milk and bread",
+          "Green bamboo leaves only"
+        ],
+        "a": 1,
+        "why": "지문의 'she slices fresh apples, carrots, and sweet potatoes for the red pandas.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Hi Yujin! I am having a fun trip in Busan with my family. This morning, we rode a bright cable car high over the blue ocean. From the window, we saw white fishing boats and tall bridges. For lunch, we ate warm fish cake soup by the sea. Tomorrow we will walk along Haeundae Beach. See you soon! From, Minseo.",
+    "qs": [
+      {
+        "s": "What did Minseo's family ride over the ocean this morning?",
+        "c": [
+          "A yellow ferry boat",
+          "A bright cable car",
+          "A fast coastal train",
+          "A red tour bus"
+        ],
+        "a": 1,
+        "why": "지문의 'This morning, we rode a bright cable car high over the blue ocean.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Going to bed at the same time every night helps elementary students grow strong and stay cheerful. When you sleep deeply for nine or ten hours, your body rests and your brain organizes what you learned in class. Try turning off bright screens thirty minutes before bedtime so you can fall asleep quickly and wake up refreshed.",
+    "qs": [
+      {
+        "s": "What should you do thirty minutes before bedtime to fall asleep quickly?",
+        "c": [
+          "Drink a tall glass of cold juice",
+          "Turn off bright screens",
+          "Finish your hardest math homework",
+          "Play an exciting video game"
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'Try turning off bright screens thirty minutes before bedtime so you can fall asleep quickly'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "School Library Winter Break Notice: The library will be open from 9:30 a.m. to 1:30 p.m. on Tuesdays and Thursdays during winter vacation. Each student may borrow up to five books for two weeks. Please return all overdue books before December 24 so other students can enjoy them during the holidays.",
+    "qs": [
+      {
+        "s": "How many books can each student borrow during winter vacation?",
+        "c": [
+          "Up to two books",
+          "Up to three books",
+          "Up to five books",
+          "Up to ten books"
+        ],
+        "a": 2,
+        "why": "지문의 'Each student may borrow up to five books for two weeks.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Dad: Jihoon, Grandpa's seventieth birthday party is this Sunday! Did you finish your gift?\nJihoon: Almost, Dad! I painted a picture of Grandpa's favorite pine tree and wrote a short poem at the bottom.\nDad: He will love that! Let us put it inside a nice wooden frame before we wrap it tonight.",
+    "qs": [
+      {
+        "s": "What did Jihoon make for Grandpa's birthday?",
+        "c": [
+          "A wooden picture frame",
+          "A pine tree painting with a short poem",
+          "A warm wool sweater",
+          "A homemade birthday cake"
+        ],
+        "a": 1,
+        "why": "Jihoon이 'I painted a picture of Grandpa's favorite pine tree and wrote a short poem at the bottom.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Today a new student named Hana joined our fifth-grade class. During recess, she sat quietly at her desk looking shy. I walked over and asked if she wanted to see the school garden and meet our class turtle. Hana smiled brightly and nodded. By lunchtime, we were already laughing together like old friends.",
+    "qs": [
+      {
+        "s": "What did the writer invite Hana to see during recess?",
+        "c": [
+          "The school cafeteria",
+          "The school garden and class turtle",
+          "The music room piano",
+          "The playground soccer field"
+        ],
+        "a": 1,
+        "why": "지문의 'I walked over and asked if she wanted to see the school garden and meet our class turtle.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Eunji: Wow, Minho! Where did you get all these colorful paper cranes?\nMinho: I folded them myself! Origami is my favorite weekend hobby.\nEunji: They look so neat! Could you teach me how to fold a paper boat?\nMinho: Sure! Grab two square sheets of blue paper, and I will show you step by step.",
+    "qs": [
+      {
+        "s": "What does Eunji want Minho to teach her how to fold?",
+        "c": [
+          "A paper crane",
+          "A paper airplane",
+          "A paper boat",
+          "A paper flower"
+        ],
+        "a": 2,
+        "why": "Eunji가 'Could you teach me how to fold a paper boat?'라고 물었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Winter Safety Message: Heavy snow is expected tonight from 9:00 p.m. until tomorrow morning. Sidewalks near the school hill may become very slippery with thin ice. Tomorrow morning, please wear warm boots with rough soles instead of smooth sneakers, keep your hands out of your pockets while walking, and leave home ten minutes early.",
+    "qs": [
+      {
+        "s": "Why should students wear boots with rough soles tomorrow morning?",
+        "c": [
+          "Because school starts earlier than usual",
+          "Because sidewalks may be slippery with thin ice",
+          "Because smooth sneakers are not allowed in class",
+          "Because heavy rain will flood the playground"
+        ],
+        "a": 1,
+        "why": "지문의 'Sidewalks near the school hill may become very slippery with thin ice.'에서 인도가 빙판으로 미끄러울 수 있기 때문이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "City Puppet Theater Weekend Show! Come watch 'The Clever Rabbit' this Saturday and Sunday at 2:00 p.m. in the Blue Hall. All the colorful animal puppets are handmade from soft cloth and wood. Tickets are free for children under twelve, and every child will receive a small rabbit bookmark at the door.",
+    "qs": [
+      {
+        "s": "What gift will children receive at the door?",
+        "c": [
+          "A wooden puppet",
+          "A small rabbit bookmark",
+          "A free ticket for next week",
+          "A colorful coloring book"
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'every child will receive a small rabbit bookmark at the door.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Bike lanes make busy cities safer and cleaner for everyone. When bicycles have their own painted path beside the sidewalk, riders do not have to weave between fast cars and buses. More people feel comfortable riding bikes to school or nearby markets, which means fewer cars on the road and cleaner air in our neighborhood.",
+    "qs": [
+      {
+        "s": "How do bike lanes help make city air cleaner?",
+        "c": [
+          "By painting roads green",
+          "By encouraging more people to ride bikes instead of driving cars",
+          "By making buses drive faster",
+          "By planting tall trees on sidewalks"
+        ],
+        "a": 1,
+        "why": "지문의 'More people feel comfortable riding bikes to school or nearby markets, which means fewer cars on the road and cleaner air'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Have you ever seen a tall sunflower slowly turn its head? Young sunflowers follow the sun across the sky from east to west during the day. At night, they turn back toward the east to wait for the morning sun! Moving with the sunlight helps young sunflowers grow big, strong, and ready to bloom.",
+    "qs": [
+      {
+        "s": "Which way do young sunflowers turn at night?",
+        "c": [
+          "Toward the west",
+          "Toward the east",
+          "Straight down to the soil",
+          "Toward the north"
+        ],
+        "a": 1,
+        "why": "지문의 'At night, they turn back toward the east to wait for the morning sun!'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Teacher: Today we will test which objects float or sink in water. First, what happens when we drop this whole orange into the bowl?\nSoyeon: Look! It floats right on top!\nTeacher: Now let us peel off the orange skin and drop it in again.\nSoyeon: Whoa, it sank to the bottom! The bumpy skin must hold tiny air pockets!",
+    "qs": [
+      {
+        "s": "What happened to the orange after the teacher peeled off its skin?",
+        "c": [
+          "It floated higher on top.",
+          "It sank to the bottom.",
+          "It turned the water orange.",
+          "It spun around in circles."
+        ],
+        "a": 1,
+        "why": "Soyeon이 'Whoa, it sank to the bottom!'이라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Friday evening, Mina's family turns off the television for one whole hour for 'Family Reading Time.' Dad sits on the sofa with a mystery novel, Mom reads a cookbook, and Mina curls up with her favorite comic book about space explorers. Afterward, they drink warm barley tea and share one fun sentence from their books.",
+    "qs": [
+      {
+        "s": "What does Mina's family do after their reading hour?",
+        "c": [
+          "They watch a movie together.",
+          "They drink barley tea and share one fun sentence.",
+          "They go to the neighborhood bookstore.",
+          "They write a book report before bed."
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'Afterward, they drink warm barley tea and share one fun sentence from their books.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Mom: Junsu, why are you making two lists before we go to the supermarket?\nJunsu: One list is for 'Needs' like milk and apples, and the other is for 'Wants' like stickers.\nMom: What a smart plan! If you stick to your Needs list first, you will save enough allowance for your soccer ball.",
+    "qs": [
+      {
+        "s": "Why is Junsu making two shopping lists?",
+        "c": [
+          "To separate items he needs from items he wants",
+          "To compare prices at two different stores",
+          "To remember his mom's favorite snacks",
+          "To buy stickers for all his classmates"
+        ],
+        "a": 0,
+        "why": "Junsu가 'One list is for Needs like milk and apples, and the other is for Wants like stickers.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "On Sunday morning, Yuna and her scout group visited a local animal shelter. They washed muddy dog bowls, folded clean blankets, and walked two gentle old dogs around the sunny yard. Even though Yuna's sneakers got dusty, she felt wonderful knowing the shelter dogs were warm, comfortable, and happy.",
+    "qs": [
+      {
+        "s": "What did Yuna and her scout group do at the animal shelter?",
+        "c": [
+          "Adopted three puppies",
+          "Washed bowls, folded blankets, and walked dogs",
+          "Painted the shelter fence",
+          "Built new wooden doghouses"
+        ],
+        "a": 1,
+        "why": "지문의 'They washed muddy dog bowls, folded clean blankets, and walked two gentle old dogs around the sunny yard.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Did you know that Popsicles were invented by accident by an eleven-year-old boy? In 1905, Frank Epperson mixed sweet soda powder with water in a cup and left the wooden stirring stick inside. He forgot the cup outside on a freezing winter night. The next morning, he pulled out the stick and discovered a delicious frozen treat!",
+    "qs": [
+      {
+        "s": "How did Frank Epperson accidentally invent the Popsicle?",
+        "c": [
+          "He put ice cream in a hot oven.",
+          "He left a cup of mixed drink with a stick outside on a freezing night.",
+          "He froze apple juice inside a plastic bag.",
+          "He dropped sugar onto snow in his yard."
+        ],
+        "a": 1,
+        "why": "지문의 'left the wooden stirring stick inside. He forgot the cup outside on a freezing winter night.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Sea otters are clever ocean animals that love to float on their backs. When a sea otter finds a hard clam, it rests a flat rock on its chest like a tiny table and taps the shell open! To keep from drifting apart while sleeping on the waves, sea otters often hold paws with each other.",
+    "qs": [
+      {
+        "s": "Why do sea otters hold paws while sleeping on the waves?",
+        "c": [
+          "To stay warm in cold snow",
+          "To keep from drifting apart",
+          "To hide flat rocks from birds",
+          "To swim faster underwater"
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'To keep from drifting apart while sleeping on the waves, sea otters often hold paws with each other.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Have you ever wondered why the moon seems to change shape during the month? The moon does not make its own light like the sun does. Instead, it shines because sunlight bounces off its dusty gray surface like a giant mirror in space. As the moon travels around Earth, we see different amounts of its sunlit side. When the whole sunlit side faces us, we see a bright round full moon. A couple of weeks later, the sunlit side faces away from Earth, making the moon look dark in the night sky. Watching the moon change shape is like reading a calendar in the sky!",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "Why the moon looks like it changes shape",
+          "How astronauts walk on the dusty moon",
+          "Why the sun is larger than Earth",
+          "When stars shine brightest in winter"
+        ],
+        "a": 0,
+        "why": "달이 스스로 빛을 내는 것이 아니라 햇빛을 반사하며 지구 주위를 돌기 때문에 모양이 변해 보인다는 원리를 설명하는 글입니다."
+      },
+      {
+        "s": "Why does the moon shine in the night sky?",
+        "c": [
+          "It burns hot gas inside its core.",
+          "Sunlight bounces off its surface.",
+          "Earth's city lights reach the moon.",
+          "Stars sit right behind the moon."
+        ],
+        "a": 1,
+        "why": "지문의 'it shines because sunlight bounces off its dusty gray surface'와 일치합니다."
+      },
+      {
+        "s": "What do we see when the whole sunlit side of the moon faces Earth?",
+        "c": [
+          "A thin silver smile",
+          "A dark night sky",
+          "A bright round full moon",
+          "A glowing orange ring"
+        ],
+        "a": 2,
+        "why": "지문의 'When the whole sunlit side faces us, we see a bright round full moon.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Last Saturday, Sujin decided to cook warm vegetable soup for her parents for the very first time. She carefully washed carrots, potatoes, and sweet onions on the kitchen counter. Her older brother Minjae stood beside her to chop the vegetables safely while Sujin stirred the pot. Suddenly, Sujin noticed she had forgotten to buy salt! Minjae smiled and suggested adding a spoonful of soy sauce and a pinch of dried seaweed instead. When their parents tasted the soup at dinner, Mom's eyes lit up with surprise. 'It tastes rich and cozy!' Dad cheered. Sujin learned that a small kitchen mistake can sometimes lead to an even tastier recipe.",
+    "qs": [
+      {
+        "s": "What is the main topic of the story?",
+        "c": [
+          "Buying fresh vegetables at a market",
+          "Sujin's first time making soup for her parents",
+          "Why Minjae likes eating seaweed",
+          "How to clean a messy kitchen counter"
+        ],
+        "a": 1,
+        "why": "수진이가 부모님을 위해 처음으로 채소 수프를 만들다 소금이 없는 위기를 간장과 김 가루로 멋지게 해결한 이야기입니다."
+      },
+      {
+        "s": "What problem did Sujin notice while cooking?",
+        "c": [
+          "The pot was too small for the carrots.",
+          "She had forgotten to buy salt.",
+          "The soup burned on the stove.",
+          "Her brother was late for dinner."
+        ],
+        "a": 1,
+        "why": "지문의 'Suddenly, Sujin noticed she had forgotten to buy salt!'와 일치합니다."
+      },
+      {
+        "s": "How did Sujin and Minjae solve the problem?",
+        "c": [
+          "They ran to a store to buy salt.",
+          "They ordered soup from a restaurant.",
+          "They added soy sauce and dried seaweed.",
+          "They served plain bread instead of soup."
+        ],
+        "a": 2,
+        "why": "지문의 'Minjae smiled and suggested adding a spoonful of soy sauce and a pinch of dried seaweed instead.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Coach Kim: Welcome to the badminton court, everyone! Before we play matches today, let us practice the 'ready position.'\nDonghyun: Coach, why do we need to bend our knees slightly when waiting for the shuttlecock?\nCoach Kim: Good question, Donghyun! If you stand with stiff, straight legs, it takes extra time to push off the floor. With bent knees and light heels, you can jump left or right in a blink.\nNari: Should we also hold our rackets up in front of our chests?\nCoach Kim: Yes! Keeping your racket up helps you block fast shots quickly. Let us practice moving to each corner for five minutes!",
+    "qs": [
+      {
+        "s": "What are Coach Kim and the students practicing today?",
+        "c": [
+          "How to buy a new badminton racket",
+          "The ready position in badminton",
+          "How to keep score in a match",
+          "Running laps around the gym"
+        ],
+        "a": 1,
+        "why": "김 코치와 학생들이 배드민턴 경기 전에 '준비 자세(ready position)'를 연습하며 무릎과 라켓 위치를 배우고 있습니다."
+      },
+      {
+        "s": "Why should players bend their knees slightly when waiting?",
+        "c": [
+          "To rest their legs during long games",
+          "To jump left or right very quickly",
+          "To make the shuttlecock fly slower",
+          "To hide behind the net"
+        ],
+        "a": 1,
+        "why": "김 코치가 'With bent knees and light heels, you can jump left or right in a blink.'라고 설명했습니다."
+      },
+      {
+        "s": "Where should players hold their rackets in the ready position?",
+        "c": [
+          "Down beside their knees",
+          "Behind their backs",
+          "Up in front of their chests",
+          "Flat on the gym floor"
+        ],
+        "a": 2,
+        "why": "나리의 질문 'hold our rackets up in front of our chests?'에 코치가 'Yes! Keeping your racket up helps you block fast shots quickly.'라고 답했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Playing music together in a school orchestra is very different from practicing an instrument alone in your room. At home, you only need to listen to your own notes. In an orchestra, however, flutes, violins, cellos, and drums must blend into one smooth sound. Every player watches the conductor's hands to start together, speed up, or play softly like a gentle breeze. Sometimes you must play quietly so a friend's solo melody can shine clearly. Learning to listen closely to the musicians beside you teaches patience and respect, turning twenty different instruments into one joyful team.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Violins are louder than flutes in an orchestra.",
+          "Playing in an orchestra requires listening closely and working as a team.",
+          "Practicing alone at home is better than group practice.",
+          "Conductors play every instrument on stage."
+        ],
+        "a": 1,
+        "why": "오케스트라에서는 여러 악기가 조화를 이루기 위해 지휘자를 보고 서로의 소리를 귀 기울여 듣는 팀워크가 중요하다는 글입니다."
+      },
+      {
+        "s": "Why do orchestra players watch the conductor's hands?",
+        "c": [
+          "To know when to pack up their instruments",
+          "To start together, change speed, or control volume",
+          "To count how many people are in the audience",
+          "To see who made a mistake in the front row"
+        ],
+        "a": 1,
+        "why": "지문의 'Every player watches the conductor's hands to start together, speed up, or play softly'와 일치합니다."
+      },
+      {
+        "s": "Why must a player sometimes play quietly during a song?",
+        "c": [
+          "So a friend's solo melody can shine clearly",
+          "Because their instrument is broken",
+          "To end the concert five minutes early",
+          "So the conductor can take a break"
+        ],
+        "a": 0,
+        "why": "지문의 'Sometimes you must play quietly so a friend's solo melody can shine clearly.'와 일치합니다."
+      }
+    ]
+  }
+]
