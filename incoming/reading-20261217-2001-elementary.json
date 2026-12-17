@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Making a new friend at school is not always easy, but small steps can help. First, try smiling and saying hello to someone sitting near you. A warm smile shows that you are kind and friendly. Next, you can ask a simple question, like what their favorite animal or game is. People love talking about things they enjoy. Finally, be a good listener and wait for your turn to speak. That is how good friendships begin.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How to play a fun game at school",
+          "Simple ways to make a new friend",
+          "Why animals make great classroom pets",
+          "How to sit quietly during a lesson"
+        ],
+        "a": 1,
+        "why": "첫 문장 'Making a new friend at school is not always easy, but small steps can help.'에서 학교에서 새 친구를 사귀는 쉬운 방법들을 설명하고 있습니다."
+      },
+      {
+        "s": "What does a warm smile show according to the passage?",
+        "c": [
+          "That you are sleepy and tired",
+          "That you know all the game rules",
+          "That you are kind and friendly",
+          "That you want to sit alone"
+        ],
+        "a": 2,
+        "why": "'A warm smile shows that you are kind and friendly.' 문장에 따뜻한 미소가 친절하고 다정하다는 것을 보여준다고 나와 있습니다."
+      },
+      {
+        "s": "What should you do last to start a good friendship?",
+        "c": [
+          "Ask for a big gift",
+          "Be a good listener and take turns speaking",
+          "Walk away when someone talks",
+          "Talk loudly about your favorite food"
+        ],
+        "a": 1,
+        "why": "'Finally, be a good listener and wait for your turn to speak.' 문장에 마지막 단계로 잘 듣고 차례를 기다려 말하라고 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Saturday morning, Jina takes out her colorful paper box to fold origami. Her favorite thing to make is a tiny paper crane. At first, her paper cranes looked bumpy and uneven. However, Jina practiced a little bit every week without giving up. Yesterday, she folded a smooth blue crane with neat wings. She gave it to her grandmother as a small gift. Her grandmother smiled brightly and put the paper crane on her desk.",
+    "qs": [
+      {
+        "s": "What is Jina's favorite hobby in the story?",
+        "c": [
+          "Painting blue flowers",
+          "Folding origami paper",
+          "Collecting colorful boxes",
+          "Reading stories to her grandmother"
+        ],
+        "a": 1,
+        "why": "첫 문장 'Every Saturday morning, Jina takes out her colorful paper box to fold origami.'에서 지나의 취미가 종이접기임을 알 수 있습니다."
+      },
+      {
+        "s": "How did Jina's paper cranes look at first?",
+        "c": [
+          "Smooth and neat",
+          "Bumpy and uneven",
+          "Very big and heavy",
+          "Bright red and shiny"
+        ],
+        "a": 1,
+        "why": "'At first, her paper cranes looked bumpy and uneven.' 문장에 처음에는 울퉁불퉁하고 고르지 않았다고 나와 있습니다."
+      },
+      {
+        "s": "Where did Jina's grandmother put the blue crane?",
+        "c": [
+          "Inside the paper box",
+          "Near the kitchen window",
+          "On her desk",
+          "Under her pillow"
+        ],
+        "a": 2,
+        "why": "마지막 문장 'Her grandmother smiled brightly and put the paper crane on her desk.'에서 책상 위에 올려두었다고 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Ben: Look outside, Lucy! Dark clouds are covering the sky, and the wind is getting strong.\nLucy: Uh-oh! I think it is going to rain soon. Did you bring your umbrella today?\nBen: Yes, I put my yellow umbrella in my bag this morning. What about you?\nLucy: Oh no, I forgot mine on the chair by the front door.\nBen: Don't worry! My umbrella is very big, so we can share it on our way to the bus stop.\nLucy: Thank you so much, Ben! Let's walk fast before the heavy rain starts.",
+    "qs": [
+      {
+        "s": "What is the weather like outside?",
+        "c": [
+          "Sunny and very hot",
+          "Dark, cloudy, and windy",
+          "Snowy and freezing cold",
+          "Calm and clear with a rainbow"
+        ],
+        "a": 1,
+        "why": "Ben의 첫 말 'Dark clouds are covering the sky, and the wind is getting strong.'에서 어둡고 구름이 많으며 바람이 강해지는 날씨임을 알 수 있습니다."
+      },
+      {
+        "s": "Where did Lucy leave her umbrella?",
+        "c": [
+          "In her school bag",
+          "At the bus stop",
+          "On the chair by the front door",
+          "Under Ben's desk"
+        ],
+        "a": 2,
+        "why": "Lucy가 'Oh no, I forgot mine on the chair by the front door.'라고 말했습니다."
+      },
+      {
+        "s": "How will Lucy stay dry on the way to the bus stop?",
+        "c": [
+          "She will run home to get her coat.",
+          "She will share Ben's big yellow umbrella.",
+          "She will wait inside the classroom all night.",
+          "She will buy a new umbrella at the store."
+        ],
+        "a": 1,
+        "why": "Ben이 'My umbrella is very big, so we can share it on our way to the bus stop.'라고 제안했으므로 Ben의 우산을 함께 쓸 것입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "You do not need expensive paint or a big studio to be an artist. Art is everywhere around you. You can draw funny cartoons with a regular pencil on scrap paper. You can also arrange fallen autumn leaves in pretty patterns on the ground. Making art lets you show your feelings without saying a single word. When you share your drawings with friends and family, you spread _______ to others. So pick up a crayon and create something today.",
+    "qs": [
+      {
+        "s": "What is the writer's main message?",
+        "c": [
+          "Only people with big studios can make real art.",
+          "Anyone can enjoy making art with simple things around them.",
+          "Expensive paint is better than regular pencils.",
+          "Drawing cartoons is harder than arranging leaves."
+        ],
+        "a": 1,
+        "why": "첫 두 문장 'You do not need expensive paint or a big studio to be an artist. Art is everywhere around you.'에서 주변의 간단한 도구로 누구나 예술을 즐길 수 있다는 요지를 밝히고 있습니다."
+      },
+      {
+        "s": "What can you use to make patterns on the ground in autumn?",
+        "c": [
+          "Scrap paper",
+          "Regular pencils",
+          "Fallen leaves",
+          "Big crayons"
+        ],
+        "a": 2,
+        "why": "'You can also arrange fallen autumn leaves in pretty patterns on the ground.' 문장에 떨어진 낙엽을 활용할 수 있다고 나와 있습니다."
+      },
+      {
+        "s": "Which word best fits in the blank?",
+        "c": [
+          "smiles",
+          "homework",
+          "trouble",
+          "rain"
+        ],
+        "a": 0,
+        "why": "친구와 가족에게 자신의 그림을 나누면 다른 사람에게 기쁨과 미소(smiles)를 퍼뜨린다는 긍정적인 문맥이므로 smiles가 가장 알맞습니다."
+      }
+    ]
+  }
+]
