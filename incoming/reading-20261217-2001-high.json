@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "When sociologists investigate how close friendships are formed and sustained across a lifetime, they frequently encounter an unexpected paradox: while people like to believe they choose their friends primarily for shared values, humor, and deep intellectual compatibility, one of the strongest predictors of early friendship is simple physical proximity. Decades of university campus and modern workplace research have consistently demonstrated that individuals who regularly cross paths—sitting at adjacent classroom desks, sharing an office breakroom, or walking the exact same morning commute—are dramatically more likely to become close companions than those who live or work even slightly farther apart. ( ① ) Psychologists trace this striking pattern to the 'mere exposure effect,' a well-documented cognitive tendency in which repeated, neutral familiarity gradually breeds comfort, trust, and positive regard. ( ② ) Seeing the same familiar face each morning quietly lowers the social friction of initiating a casual conversation, turning total strangers into approachable acquaintances without requiring dramatic personal effort or careful advance planning. ( ③ ) Yet physical proximity alone acts only as an initial spark; once students graduate from school or colleagues transfer to different cities, passive everyday contact quickly vanishes and the friendship must transition from effortless convenience to deliberate, ongoing investment. ( ④ ) Those who recognize this fragile turning point actively schedule regular phone calls, share honest updates about their daily lives, and show up during difficult seasons, proving that while geographic distance inevitably tests the durability of a bond, intentional care—not mere geography—ultimately determines which friendships truly endure.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Why Deep Intellectual Compatibility Always Prevents Breakups",
+          "From Proximity to Purpose: How Friendships Begin and Last",
+          "The Negative Side Effects of the Mere Exposure Effect",
+          "How Workplace Breakrooms Reduce Office Productivity"
+        ],
+        "a": 1,
+        "why": "우정은 물리적 근접성(proximity)과 단순 노출 효과로 쉽게 시작되지만, 장기적으로 유지되려면 의도적인 노력과 배려(intentional care)가 필요하다는 내용입니다."
+      },
+      {
+        "s": "Where is the most appropriate place for the following sentence? \"In other words, simply being around someone often makes them feel safer and more likable over time.\"",
+        "c": [
+          "( ① )",
+          "( ② )",
+          "( ③ )",
+          "( ④ )"
+        ],
+        "a": 1,
+        "why": "( ② ) 앞 문장에서 '단순 노출 효과(mere exposure effect)'의 정의를 설명하고 있으며, 제시문은 이를 쉬운 말로 풀어 설명(In other words)하므로 ( ② )에 들어가는 것이 가장 자연스럽습니다."
+      },
+      {
+        "s": "Which of the following is NOT true according to the passage?",
+                "c": [
+          "Repeated contact lowers the social effort needed to start talking.",
+          "Physical proximity is a strong predictor of how early friendships start.",
+          "Passive contact automatically continues after people move to different cities.",
+          "Intentional effort helps determine which friendships last over time."
+        ],
+        "a": 2,
+        "why": "'once students graduate from school or colleagues transfer to different cities, passive everyday contact quickly vanishes'라고 명시되어 있으므로, 이사 후에도 수동적 접촉이 자동으로 이어진다는 3번은 본문과 일치하지 않습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "During the winter break of his junior year, Daniel inherited a heavy wooden box of tarnished mechanical watches from his uncle, an elderly clockmaker who had finally closed his small downtown shop after forty years of steady work. Rather than selling the broken pieces online to collectors, Daniel cleared a quiet corner of his study desk, bought a set of tiny steel screwdrivers, and began watching restoration tutorials every evening after dinner. His first attempt ended in quiet disaster: a hair-thin steel spring suddenly snapped loose and vanished into the thick bedroom carpet, leaving the vintage watch completely dead. Frustrated and exhausted, Daniel nearly shoved the entire box into the back of his closet. Yet the next afternoon, remembering how his uncle used to tap his reading glasses and say, 'Every machine keeps a patience score,' Daniel spread a clean white sheet beneath his chair, took a slow, deep breath, and started over carefully with a bright magnifying lens. Over the next three weeks, he learned to track each microscopic gear in labeled bottle caps, gently clean dried oil from tiny ruby jewels, and listen closely for the faint, steady rhythm of a working balance wheel. On the final Sunday evening before school reopened, a 1970s wristwatch he had painstakingly reassembled suddenly let out a crisp, steady tick-tick-tick. Daniel sat motionless for a full minute, listening to the sound of time returning to life in his palm. What began as a curious winter project had unexpectedly taught him that in an age of instant replacements, patiently restoring something broken can also _______.",
+    "qs": [
+      {
+        "s": "What happened during Daniel's first attempt to fix a watch?",
+        "c": [
+          "He accidentally dropped the entire box into the trash.",
+          "A tiny steel spring broke loose and disappeared into the carpet.",
+          "He sold the watch online before finishing the repair.",
+          "He discovered the watch was already working properly."
+        ],
+        "a": 1,
+        "why": "'a hair-thin steel spring suddenly snapped loose and vanished into the thick bedroom carpet, leaving the vintage watch completely dead.' 문장에 첫 시도의 실패 원인이 나와 있습니다."
+      },
+      {
+        "s": "Which word is closest in meaning to 'tarnished' as used in the passage?",
+        "c": [
+          "Brand new",
+          "Dull and discolored",
+          "Extremely expensive",
+          "Digitally programmed"
+        ],
+        "a": 1,
+        "why": "오래된 기계식 시계 상자를 물려받았다는 문맥에서 'tarnished'는 금속이 변색되고 빛을 잃은 상태(Dull and discolored)를 뜻합니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank at the end of the passage?",
+        "c": [
+          "prove that old tools are useless today",
+          "quiet a hurried mind and build lasting patience",
+          "guarantee a high profit from online auctions",
+          "replace the need to study for school exams"
+        ],
+        "a": 1,
+        "why": "즉각적 교체의 시대에 고장 난 것을 인내심을 갖고 수리하는 과정이 '서두르는 마음을 차분하게 하고 지속적인 인내심을 길러 준다'는 맥락이므로 2번이 가장 적절합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Nara: Did you see the updated weather radar for tomorrow's annual outdoor science fair? A strong coastal storm front is moving inland much faster than local meteorologists predicted on Monday morning.\nDevon: I just checked the forecast ten minutes ago on my phone. The hourly report now shows heavy rain and strong gusts up to forty kilometers per hour starting right at noon. If we leave our delicate solar car prototypes outside on the front lawn, the exposed wiring will get completely ruined.\nNara: Exactly, and that would waste three months of lab work. I'm worried that the principal might cancel the entire fair if we wait until tomorrow morning to react to the storm. Should we email Mr. Carter right now and propose moving all student booths into the main gymnasium?\nDevon: Moving indoors is definitely smart for safety, though the gymnasium won't have direct sunlight for the solar car racing track. Remember, several engineering teams spent weeks carefully calibrating their light sensors specifically for bright midday sun.\nNara: Good point, I hadn't thought carefully about the indoor lighting problem. What if we ask the theater stage crew whether we can borrow four high-intensity LED work lamps to simulate sunlight along a shorter indoor track? It won't be identical to real noon sun, of course, but at least every team gets to demonstrate their design safely and fairly.\nDevon: That's a really thoughtful compromise. I'll measure the available gymnasium floor space and sketch a backup booth layout this evening while you draft the email to Mr. Carter and the stage crew. It's far better to prepare calmly for a storm tonight than scramble in the rain at sunrise.",
+    "qs": [
+      {
+        "s": "Why are Nara and Devon concerned about tomorrow's science fair?",
+        "c": [
+          "The gymnasium floor is too small for any tables.",
+          "A fast-moving storm threatens to damage outdoor solar car prototypes.",
+          "Meteorologists canceled all outdoor school events on Monday.",
+          "The principal asked them to postpone the fair until summer."
+        ],
+        "a": 1,
+        "why": "Devon이 'heavy rain and strong gusts up to forty kilometers per hour starting right at noon. If we leave our delicate solar car prototypes outside on the front lawn, the exposed wiring will get completely ruined.'라고 우려했습니다."
+      },
+      {
+        "s": "What problem does Devon point out about moving the fair into the gymnasium?",
+        "c": [
+          "Students will not be able to plug in their laptops.",
+          "The gym lacks direct sunlight needed for the solar cars' light sensors.",
+          "Visitors will have trouble finding the gymnasium entrance.",
+          "The stage crew refuses to lend any equipment to the fair."
+        ],
+        "a": 1,
+        "why": "Devon이 'the gymnasium won't have direct sunlight for the solar car racing track. Remember, several engineering teams spent weeks carefully calibrating their light sensors specifically for bright midday sun.'라고 지적했습니다."
+      },
+      {
+        "s": "How do Nara and Devon divide the preparation work?",
+        "c": [
+          "Devon drafts the email while Nara measures the gym floor.",
+          "Both of them wait until sunrise before contacting Mr. Carter.",
+          "Devon sketches a backup layout while Nara emails Mr. Carter and the stage crew.",
+          "Nara borrows the LED lamps alone while Devon tests his car outside."
+        ],
+        "a": 2,
+        "why": "마지막 말 'I'll measure the available gymnasium floor space and sketch a backup booth layout this evening while you draft the email to Mr. Carter and the stage crew.'에 역할 분담이 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Every few years, a breathtaking technological tool sparks the same anxious question: if a machine can generate a convincing painting, compose a polished melody, or draft a neat essay in seconds, what remains of human art? That worry rests on a quiet misunderstanding—namely, that the primary value of art lies in the finished product sitting on a gallery wall. In truth, a painting or poem is not merely a decorative object designed to satisfy visual taste; it is the visible trace of a human being wrestling with uncertainty, memory, grief, and wonder. When an artist chooses to pause, erase a line, or leave an awkward brushstroke untouched, that hesitation carries lived experience that no statistical pattern can replicate. Psychologists who study creative expression note that audiences rarely connect with absolute technical perfection; instead, they are moved by the fragile sense that another conscious mind stood behind the work, noticing something specific about being alive and daring to share it. Moreover, making art is just as transformative for the creator as it is for the viewer. Sketching a quiet street corner or practicing a difficult violin phrase forces us to slow down, pay close attention, and shape vague feelings into tangible form. Outsourcing that entire creative struggle to a faster tool may deliver smoother surfaces, yet it silently strips away the very process that deepens our empathy and self-understanding. Ultimately, the enduring reason we need human art is not that machines lack technical skill, but that art is how we _______.",
+    "qs": [
+      {
+        "s": "What is the main argument of the passage?",
+        "c": [
+          "Technological tools will soon replace all human musicians and painters.",
+          "The value of human art lies in lived experience and creative struggle, not mere perfection.",
+          "Gallery visitors prefer flawless images generated in a few seconds.",
+          "Practicing difficult violin phrases is only useful for professional artists."
+        ],
+        "a": 1,
+        "why": "예술의 가치는 매끄러운 완성품이나 기술적 완벽함이 아니라 인간의 삶의 경험, 망설임, 그리고 창작 과정의 내면적 성장에 있다는 주장입니다."
+      },
+      {
+        "s": "According to the passage, why do audiences often feel moved by human artwork?",
+        "c": [
+          "Because human artwork never contains awkward brushstrokes.",
+          "Because it reflects another conscious mind sharing lived experience.",
+          "Because it is cheaper to produce than digital images.",
+          "Because machines cannot follow visual patterns at all."
+        ],
+        "a": 1,
+        "why": "'they are moved by the fragile sense that another conscious mind stood behind the work, noticing something specific about being alive and daring to share it.' 문장에 근거가 있습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank at the end of the passage?",
+        "c": [
+          "compete with machines on speed and output",
+          "translate our inner humanity into shared meaning",
+          "avoid paying attention to vague emotions",
+          "produce identical objects for every gallery wall"
+        ],
+        "a": 1,
+        "why": "예술은 기계의 기술 부족 때문이 아니라 우리가 내면의 인간성을 서로 공감할 수 있는 의미로 번역하는 방식이기 때문에 필요하다는 결론이므로 2번이 가장 적절합니다."
+      }
+    ]
+  }
+]
