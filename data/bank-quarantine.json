@@ -111,6 +111,26 @@
   "4fe49b6e3e714ca2": "중학생 수준에 부적절하거나 민감한 보기 단어(breast) 포함",
   "d593d7b5a72dab38": "중학생 수준에 부적절하거나 민감한 보기 단어(lingerie) 포함",
   "21db256cc838cf16": "부적절한 보기 단어(holdem) 포함",
-  "36a484dc92c1f34a": "중학생 수준에 부적절하거나 민감한 보기 단어(lingerie) 포함"
+  "36a484dc92c1f34a": "중학생 수준에 부적절하거나 민감한 보기 단어(lingerie) 포함",
+  "14c8a37d38e1eccd": "\"This child don't\"는 주어-동사 수일치 오류임(doesn't가 맞음)",
+  "964ef332baec475e": "plan, gallery도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "3fde04e278e0161a": "\"someone else to do this\"는 어색함(someone else do 또는 someone to do가 맞음)",
+  "07588cd9d5c1e5b6": "power, server도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "1a91f65771b978c9": "videos, shoes도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "e384e90755f029aa": "\"write a very good hand\"는 초등 수준에 생소하고 부자연스러운 표현임",
+  "02646bc77d18d9bc": "questions, videos, shoes도 모두 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "fbf2bc02a011706f": "\"This child don't\"는 주어-동사 수일치 오류임(doesn't가 맞음)",
+  "623b633cd97f0a10": "May, Can도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "214667756ad7fa40": "can, must, would 모두 문법적으로 자연스럽게 들어감",
+  "5babb84fa0aa2aab": "may, should 등 다른 조동사도 문장에 자연스럽게 들어감",
+  "9ef859b6fa7de428": "\"have someone else to do\"는 비문임(to 없이 do가 맞음)",
+  "f64fae472906e065": "문장이 불완전하고 So, And 등 여러 접속사가 가능함",
+  "04cb0a77dc81d25f": "\"This child don't\"는 주어-동사 수일치 오류임(doesn't가 맞음)",
+  "723a50db0c2a95d2": "\"This child don't\"는 주어-동사 수일치 오류임(doesn't가 맞음)",
+  "daa19ec60bbadd3e": "can, must 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "e4c5dec73b0921dd": "Should, May도 문장에 자연스럽게 들어가 정답이 3개 이상임",
+  "a8bdbea4bdcdaee6": "will, might 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
+  "e624a96ecfea9a1b": "might, can, could 모두 문장에 자연스럽게 들어감",
+  "09ac9bdd700c0355": "\"write a very good hand\"는 초등 수준에 생소하고 부자연스러운 표현임"
  }
 }
