@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Yuna visits the city aquarium with her dad on Saturday morning. They watch a pod of silver dolphins glide smoothly across the tall glass tank. One dolphin leaps above the water and splashes lightly before diving back down. Near the coral shelf, a spotted pufferfish puffs up slightly when a tiny crab passes by. Yuna takes notes in her small sketchbook so she can draw the dolphins at home. Before leaving, she buys a postcard of the harbor seals.",
+    "qs": [
+      {
+        "s": "What do Yuna and her dad watch first in the tall glass tank?",
+        "c": [
+          "A pod of silver dolphins",
+          "A flock of penguins on ice",
+          "A herd of mountain goats",
+          "A school of flying owls"
+        ],
+        "a": 0,
+        "why": "지문의 'They watch a pod of silver dolphins glide smoothly across the tall glass tank.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "Why does Yuna take notes in her small sketchbook?",
+        "c": [
+          "So she can draw the dolphins at home",
+          "To keep score in a soccer match",
+          "To write a grocery shopping list",
+          "To record bus ticket prices"
+        ],
+        "a": 0,
+        "why": "지문의 'Yuna takes notes in her small sketchbook so she can draw the dolphins at home.'에서 확인됩니다."
+      },
+      {
+        "s": "What does Yuna buy before leaving the aquarium?",
+        "c": [
+          "A postcard of the harbor seals",
+          "A winter coat",
+          "A bicycle bell",
+          "A bag of rice"
+        ],
+        "a": 0,
+        "why": "지문의 'Before leaving, she buys a postcard of the harbor seals.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Rovers are robotic vehicles sent to explore planets and moons where humans have not walked yet. Powered by solar panels or compact batteries, rovers roll slowly over rocks and craters. Cameras on their masts send pictures back to scientists on Earth so they can study soil layers. Wheels with deep treads help rovers grip loose sand without getting stuck. Engineers check every command carefully because radio signals take minutes to cross space.",
+    "qs": [
+      {
+        "s": "How do rovers power themselves according to the passage?",
+        "c": [
+          "By solar panels or compact batteries",
+          "By burning wood logs",
+          "By flapping giant wings",
+          "By wind sails"
+        ],
+        "a": 0,
+        "why": "지문의 'Powered by solar panels or compact batteries, rovers roll slowly over rocks and craters.'에서 확인됩니다."
+      },
+      {
+        "s": "What helps rovers grip loose sand without getting stuck?",
+        "c": [
+          "Wheels with deep treads",
+          "Glass balloons",
+          "Long wooden skis",
+          "Rubber magnets"
+        ],
+        "a": 0,
+        "why": "지문의 'Wheels with deep treads help rovers grip loose sand without getting stuck.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What is the passage mostly about?",
+        "c": [
+          "How space rovers work and explore other worlds",
+          "How to cook noodles in a dorm",
+          "Why umbrellas turn inside out",
+          "How to plant tulips in spring"
+        ],
+        "a": 0,
+        "why": "행성·위성 탐사용 로버의 동력, 바퀴 구조, 통신 특성 등을 설명하는 글입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Joon: Why did you add toasted sesame seeds to the cucumber salad, Mira?\nMira: They add a nutty crunch and make the dressing taste richer.\nJoon: Smells great! Did you use rice vinegar in the dressing too?\nMira: Yes, just two spoons with a little honey and salt.\nJoon: I'll pass the bowls around while you grab the chopsticks.\nMira: Thanks! Lunch is ready.",
+    "qs": [
+      {
+        "s": "Why does Mira add toasted sesame seeds to the salad?",
+        "c": [
+          "For a nutty crunch and richer flavor",
+          "To make the cucumbers freeze solid",
+          "To turn the bowls blue",
+          "To clean the kitchen sink"
+        ],
+        "a": 0,
+        "why": "미라의 첫 대사 'They add a nutty crunch and make the dressing taste richer.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "Which ingredients are in Mira's dressing?",
+        "c": [
+          "Rice vinegar, a little honey, and salt",
+          "Lemonade, pepper, and ketchup",
+          "Soy milk, cocoa, and flour",
+          "Garlic butter and cheese"
+        ],
+        "a": 0,
+        "why": "미라의 대사 'just two spoons with a little honey and salt'에서 확인됩니다."
+      },
+      {
+        "s": "What does Joon offer to do?",
+        "c": [
+          "Pass the bowls around",
+          "Wash the car outside",
+          "Sweep the rooftop",
+          "Cancel lunch"
+        ],
+        "a": 0,
+        "why": "준의 대사 'I'll pass the bowls around while you grab the chopsticks.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Outdoor relay races teach students both speed and smooth handoffs. Passing a baton inside the exchange zone takes trust between teammates who practice together. If a runner drops the baton, the whole team loses valuable seconds trying to recover it. Cheering from the sidelines also lifts runners when their legs start to feel heavy. Whether a team finishes first or fourth, everyone learns to support one another.",
+    "qs": [
+      {
+        "s": "What is the main message of the passage?",
+        "c": [
+          "Relay races depend on teamwork, careful handoffs, and mutual support",
+          "Only one runner matters in a relay race",
+          "Dropping a baton never costs any time",
+          "Teammates should never practice passing together"
+        ],
+        "a": 0,
+        "why": "계주에서 바통 전달 연습, 팀워크, 서로를 응원하는 태도가 중요하다는 핵심 메시지를 담고 있습니다."
+      },
+      {
+        "s": "What happens if a runner drops the baton?",
+        "c": [
+          "The team loses valuable seconds recovering it",
+          "The race stops forever",
+          "The runner gets extra points",
+          "The track disappears"
+        ],
+        "a": 0,
+        "why": "지문의 'If a runner drops the baton, the whole team loses valuable seconds trying to recover it.'에서 확인됩니다."
+      },
+      {
+        "s": "How does cheering from the sidelines help runners?",
+        "c": [
+          "It lifts runners when their legs feel heavy",
+          "It cools down the sun",
+          "It ties their shoelaces",
+          "It shortens the track"
+        ],
+        "a": 0,
+        "why": "지문의 'Cheering from the sidelines also lifts runners when their legs start to feel heavy.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Seoho tunes his wooden ukulele before the school club showcase. He plucks each string gently and listens for a clear, steady pitch. His friend Hana checks the tempo on a small metronome so they start at the same speed. Together they play a bright island song with simple chords. A few classmates tap their feet in time, and Seoho smiles warmly at the final chord.",
+    "qs": [
+      {
+        "s": "What does Seoho do before the showcase?",
+        "c": [
+          "Tunes his wooden ukulele",
+          "Paints a giant boat",
+          "Bakes twelve pies",
+          "Rides a scooter home"
+        ],
+        "a": 0,
+        "why": "지문의 'Seoho tunes his wooden ukulele before the school club showcase.'에서 확인됩니다."
+      },
+      {
+        "s": "Why does Hana check the tempo on a metronome?",
+        "c": [
+          "So they start at the same speed",
+          "To measure the room's temperature",
+          "To turn off the stage lights",
+          "To count tickets at the door"
+        ],
+        "a": 0,
+        "why": "지문의 'checks the tempo on a small metronome so they start at the same speed.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "How do some classmates react during the song?",
+        "c": [
+          "They tap their feet in time",
+          "They walk out of the building",
+          "They cover their eyes",
+          "They fall asleep on desks"
+        ],
+        "a": 0,
+        "why": "지문의 'A few classmates tap their feet in time'에서 확인됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Refill stations in schools and libraries let students top up reusable bottles instead of buying single-use plastics. Clean water fountains often include a angled spout so bottles fill quickly without splashing. Keeping a marked bottle in your backpack also helps you drink water during busy study hours. When fewer plastic bottles are tossed out, custodians have less sorting to do at the end of the day.",
+    "qs": [
+      {
+        "s": "Why do schools and libraries set up refill stations?",
+        "c": [
+          "So students can top up reusable bottles instead of using single-use plastics",
+          "To replace all textbooks with water",
+          "To heat up soup for dinner",
+          "To wash winter jackets"
+        ],
+        "a": 0,
+        "why": "지문의 'let students top up reusable bottles instead of buying single-use plastics.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What is one benefit of fewer plastic bottles being tossed out?",
+        "c": [
+          "Custodians have less sorting to do at the end of the day",
+          "Backpacks become heavier",
+          "Classrooms lose all windows",
+          "Water turns into ice"
+        ],
+        "a": 0,
+        "why": "지문의 'custodians have less sorting to do at the end of the day.'에서 확인됩니다."
+      },
+      {
+        "s": "What is the passage mostly about?",
+        "c": [
+          "How water refill stations reduce plastic waste and support hydration",
+          "How to build a swimming pool",
+          "Why rivers flow into seas",
+          "How to paint lockers"
+        ],
+        "a": 0,
+        "why": "재사용 물병 급수대의 장점과 환경적 효과를 설명하는 글입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Eunwoo: How did you make the paper lantern glow without a candle, Sora?\nSora: I taped a tiny LED tea light inside the bottom frame.\nEunwoo: Safe and bright! Can we hang two more along the bookshelf?\nSora: Sure, let's use soft yarn so we do not scratch the wood.\nEunwoo: Good idea. The reading corner looks cozy already.",
+    "qs": [
+      {
+        "s": "What lights up Sora's paper lantern?",
+        "c": [
+          "A tiny LED tea light",
+          "A tall wax candle",
+          "A matchstick",
+          "A flashlight on the ceiling"
+        ],
+        "a": 0,
+        "why": "소라의 대사 'I taped a tiny LED tea light inside the bottom frame.'에서 확인됩니다."
+      },
+      {
+        "s": "Why does Sora suggest using soft yarn to hang the lanterns?",
+        "c": [
+          "So they do not scratch the wood",
+          "Because yarn is heavier than iron",
+          "To block all light",
+          "To tie the books shut"
+        ],
+        "a": 0,
+        "why": "소라의 말 'so we do not scratch the wood.'에서 이유를 알 수 있습니다."
+      },
+      {
+        "s": "How does Eunwoo describe the reading corner at the end?",
+        "c": [
+          "Cozy",
+          "Noisy",
+          "Empty",
+          "Flooded"
+        ],
+        "a": 0,
+        "why": "은우의 마지막 말 'The reading corner looks cozy already.'에서 확인됩니다."
+      }
+    ]
+  }
+]
