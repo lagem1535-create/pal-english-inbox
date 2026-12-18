@@ -139,6 +139,24 @@
   "fa8e4a481ef6a473": "중학생 수준에 부적절하거나 민감한 보기 단어(breast) 포함",
   "3b4f7b9a4b7b30a9": "중학생 수준에 부적절하거나 민감한 보기 단어(sexual) 포함",
   "753fde14208f2566": "음주(drinking) 소재가 중학생 수준에 부적절하고 camping도 문맥상 가능함",
-  "fa70f9287e401c94": "중학생 수준에 부적절하거나 민감한 보기 단어(sexual) 포함"
+  "fa70f9287e401c94": "중학생 수준에 부적절하거나 민감한 보기 단어(sexual) 포함",
+  "c97f794ccd6cf9d4": "문맥이 부족해 question, function, discussion, position이 모두 자연스러움",
+  "a709488c4437b1af": "문맥이 부족해 doing, buying, making이 모두 자연스러움",
+  "0682f3dae62c1234": "문맥이 부족해 watch, improve, edit가 모두 자연스러움",
+  "bee2fc706e5eea14": "초등 수준에 동사 fast(금식하다)는 어렵고 어색함",
+  "3d3f5b01a1aa7169": "문장이 고어투이고 부자연스러우며 정답 단어가 문장 앞에 이미 노출됨",
+  "5034b377d53bc866": "문맥이 부족해 option, position, vision, session이 모두 자연스러움",
+  "85ba6165426d6484": "문맥이 부족해 can, must, might, would가 모두 자연스러움",
+  "0763831d18439f95": "문맥이 부족해 would, can, might, should가 모두 자연스러움",
+  "46959a1ebb539944": "문맥이 부족해 will, could, must가 모두 자연스러움",
+  "cb79386637db3f12": "문맥이 부족해 How, Why, Where가 모두 자연스러움",
+  "18a90ebfc441b35b": "문장이 고어투이고 초등 수준에 부자연스러움",
+  "652188a34fe8bdb2": "초등 수준에 동사 fast(금식하다)는 어렵고 어색함",
+  "edee76bba951405b": "문맥이 부족해 Could, Would, Should가 모두 자연스러움",
+  "98bfc8ca3778d719": "문맥이 부족해 could, would, should, will이 모두 자연스러움",
+  "34be425805e0866f": "문맥이 부족해 must, will, could, may가 모두 자연스러움",
+  "39d27ea9bab21486": "문맥이 부족해 would, could, might가 모두 자연스러움",
+  "fde7d56dcfb31e29": "문맥이 부족해 should, will, could, may가 모두 자연스러움",
+  "550c82c291fd2602": "문장이 고어투이고 부자연스러움"
  }
 }

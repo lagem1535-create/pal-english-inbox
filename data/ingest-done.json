@@ -367,5 +367,10 @@
  "reading-20261219-0438-high.json": {
   "at": "2026-12-19",
   "error": "Expected double-quoted property name in JSON at position 28033"
+ },
+ "decisions-20261219-0852.json": {
+  "at": "2026-12-19",
+  "ok": 282,
+  "drop": 18
  }
 }
