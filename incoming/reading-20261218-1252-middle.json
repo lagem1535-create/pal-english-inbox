@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Password Safety Guide: Many students reuse one easy password across games, email, and study apps to save time. However, if a single website suffers a data leak, hackers can unlock all your other accounts automatically. Cybersecurity experts recommend creating a unique 'passphrase'—three random words combined with a number—so every account stays strong yet easy to remember.",
+    "qs": [
+      {
+        "s": "Why do experts advise against reusing the same password on multiple websites?",
+        "c": [
+          "Websites charge extra fees for repeated passwords.",
+          "A leak on one site lets hackers unlock other accounts easily.",
+          "Long passwords slow down smartphone charging.",
+          "Study apps delete accounts with identical passwords."
+        ],
+        "a": 1,
+        "why": "지문의 'if a single website suffers a data leak, hackers can unlock all your other accounts automatically.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Did you know that ancient Koreans built a clever water clock called Jagyeongnu in 1434? Created by engineer Jang Yeong-sil during King Sejong's reign, this royal clock used flowing water to fill bronze jars steadily throughout the day and night. When water reached a set height, small iron balls rolled down tracks to strike bells and gongs automatically—announcing the exact hour without human help.",
+    "qs": [
+      {
+        "s": "How did Jagyeongnu announce the exact hour automatically?",
+        "c": [
+          "By shining sunlight through a glass lens",
+          "By rolling small iron balls to strike bells and gongs",
+          "By ringing a bell pulled by a palace guard",
+          "By burning marked wooden candles every hour"
+        ],
+        "a": 1,
+        "why": "지문의 'small iron balls rolled down tracks to strike bells and gongs automatically—announcing the exact hour without human help.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Student: What do you enjoy most about being a museum conservator?\nConservator: Restoring fragile paintings and old ceramics so future generations can enjoy them! Last week, I spent three days gently removing gray dust and yellowed varnish from a hundred-year-old landscape painting using tiny cotton swabs.\nStudent: That sounds nerve-wracking!\nConservator: It takes steady hands and patience, but watching original bright colors reappear feels magical.",
+    "qs": [
+      {
+        "s": "What did the museum conservator do to the hundred-year-old landscape painting?",
+        "c": [
+          "Painted a brand-new frame around it",
+          "Gently removed dust and yellowed varnish with cotton swabs",
+          "Copied it onto digital canvas for a website",
+          "Locked it away in a dark basement"
+        ],
+        "a": 1,
+        "why": "보존전문가가 'gently removing gray dust and yellowed varnish from a hundred-year-old landscape painting using tiny cotton swabs.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Sokcho Coastal Train Pass Notice: Enjoy unlimited weekend rides between five scenic ocean stations this winter! Passes cost ten thousand won for middle school students and include a free postcard at the main station desk. Trains depart every forty minutes from 8:00 a.m. to 6:00 p.m. Please bring your student ID when picking up your pass at the ticket booth.",
+    "qs": [
+      {
+        "s": "What must students bring when picking up their train pass?",
+        "c": [
+          "A printed postcard",
+          "Their student ID",
+          "A written permission note",
+          "A bicycle helmet"
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'Please bring your student ID when picking up your pass at the ticket booth.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Skipping breakfast to gain fifteen extra minutes of sleep often backfires by third period. Without morning fuel, blood sugar drops, leaving students tired, irritable, and unable to concentrate during lessons. Even a quick, balanced breakfast—such as whole-grain toast with a boiled egg or yogurt with banana slices—supplies steady energy to your brain until lunchtime.",
+    "qs": [
+      {
+        "s": "What happens when students skip breakfast in the morning?",
+        "c": [
+          "They sleep better during third period.",
+          "Their blood sugar drops, making it harder to concentrate.",
+          "They need less energy until dinnertime.",
+          "Their memory improves noticeably before lunch."
+        ],
+        "a": 1,
+        "why": "지문의 'Without morning fuel, blood sugar drops, leaving students tired, irritable, and unable to concentrate during lessons.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Science Lab Safety Update: Before beginning Friday's chemistry lab, remember to tie back long hair, wear closed-toe shoes, and put on safety goggles provided inside Cabinet 2. Never taste or smell chemicals directly from beakers; instead, gently wave your hand above the opening to waft a tiny scent toward your nose. Report any cracked glassware to the teacher immediately.",
+    "qs": [
+      {
+        "s": "How should students safely check the smell of a chemical in the lab?",
+        "c": [
+          "Place their nose directly inside the beaker",
+          "Wave their hand gently above the opening toward their nose",
+          "Pour a small drop onto a paper towel",
+          "Ask a lab partner to taste it first"
+        ],
+        "a": 1,
+        "why": "지문의 'gently wave your hand above the opening to waft a tiny scent toward your nose.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Every winter solstice, my grandmother teaches me how to roll tiny white rice-flour balls for red-bean porridge. My first balls always turned out lumpy or oval, while Grandma's were smooth and perfectly round. Smiling patiently, she showed me how adding just two drops of warm water keeps the dough soft without cracking. Now our kitchen smells like warm red beans and laughter every December.",
+    "qs": [
+      {
+        "s": "What tip did Grandma share for keeping the rice-flour dough soft?",
+        "c": [
+          "Put the dough in the refrigerator overnight.",
+          "Add just two drops of warm water.",
+          "Mix in extra sugar before rolling.",
+          "Boil the dough before shaping it."
+        ],
+        "a": 1,
+        "why": "지문의 'adding just two drops of warm water keeps the dough soft without cracking.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Before our school English speech contest, I felt so nervous that I kept forgetting my opening line during practice. My friend Yebin offered to listen after school in the empty music room. Instead of interrupting me whenever I stumbled, she held up a green card every time I spoke clearly and slowly. Her calm encouragement helped me deliver my entire speech confidently on stage.",
+    "qs": [
+      {
+        "s": "How did Yebin encourage the writer during speech practice?",
+        "c": [
+          "She interrupted every time the writer made a mistake.",
+          "She held up a green card when the writer spoke clearly and slowly.",
+          "She memorized and gave the speech herself.",
+          "She recorded the speech on a noisy hallway phone."
+        ],
+        "a": 1,
+        "why": "지문의 'she held up a green card every time I spoke clearly and slowly.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Hojin: Have you tried bird-watching along the Han River wetlands yet?\nSumin: Not yet! Do I need an expensive camera to get started?\nHojin: Not at all. A simple pair of lightweight binoculars and a free bird-guide app are plenty. If you go early Saturday morning, you might spot white egrets and bright kingfishers hunting near the reeds.",
+    "qs": [
+      {
+        "s": "What does Hojin say a beginner needs for bird-watching?",
+        "c": [
+          "An expensive telephoto camera",
+          "Lightweight binoculars and a free bird-guide app",
+          "A wooden boat for the river",
+          "A loud whistle to attract birds"
+        ],
+        "a": 1,
+        "why": "호진이 'A simple pair of lightweight binoculars and a free bird-guide app are plenty.'라고 답했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Why do we always see a flash of lightning before hearing the rumble of thunder, even though both happen at the exact same instant? Light travels through air at an astonishing speed of nearly three hundred thousand kilometers per second, reaching your eyes almost immediately. Sound, however, moves much more slowly—taking about three seconds to travel just one kilometer.",
+    "qs": [
+      {
+        "s": "Why do we see lightning before hearing thunder?",
+        "c": [
+          "Lightning always starts ten seconds before thunder.",
+          "Light travels much faster through air than sound does.",
+          "Thunder clouds sit farther away than lightning bolts.",
+          "Raindrops block sound waves until lightning stops."
+        ],
+        "a": 1,
+        "why": "지문의 'Light travels through air at an astonishing speed... Sound, however, moves much more slowly'에서 빛이 소리보다 훨씬 빠르게 이동하기 때문임을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Hanji Lantern Workshop: Discover the beauty of traditional Korean handmade mulberry paper! This Saturday from 1:00 p.m. to 3:30 p.m., local craft masters at the Youth Culture Hall will teach middle school students how to fold glowing paper lanterns using natural dyes and bamboo strips. All materials are included in the three-thousand-won fee. Register at the front desk by Thursday.",
+    "qs": [
+      {
+        "s": "How much is the fee for the Hanji Lantern Workshop?",
+        "c": [
+          "Free of charge",
+          "One thousand won",
+          "Three thousand won",
+          "Five thousand won"
+        ],
+        "a": 2,
+        "why": "지문의 'All materials are included in the three-thousand-won fee.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Over the past twenty years, several cities have turned abandoned railway tracks into peaceful linear parks for walkers and cyclists. Instead of letting rusty steel tracks gather weeds and litter, urban designers preserved old bridges and planted wildflowers along the gravel paths. These green corridors reconnect divided neighborhoods and let residents enjoy morning jogs safely away from busy traffic.",
+    "qs": [
+      {
+        "s": "What benefit do linear parks built on old railway tracks offer residents?",
+        "c": [
+          "They allow faster commuter trains to cross neighborhoods.",
+          "They reconnect neighborhoods and provide safe paths away from traffic.",
+          "They replace all downtown subway stations.",
+          "They give drivers extra free parking lanes."
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'These green corridors reconnect divided neighborhoods and let residents enjoy morning jogs safely away from busy traffic.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Cacti survive in scorching deserts where rain may not fall for months by storing water inside their thick, sponge-like stems. Unlike leafy forest trees that lose huge amounts of moisture through flat green leaves, desert cacti evolved sharp spines instead. Those narrow spines shade the plant's skin, prevent water evaporation, and discourage thirsty desert animals from biting into the stem.",
+    "qs": [
+      {
+        "s": "How do sharp spines help desert cacti survive?",
+        "c": [
+          "They absorb rainwater directly from clouds.",
+          "They reduce water loss and protect the stem from hungry animals.",
+          "They grow into flat green leaves during summer.",
+          "They trap sand around the roots to block sunlight."
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'Those narrow spines shade the plant's skin, prevent water evaporation, and discourage thirsty desert animals from biting into the stem.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Jiwon: Why did our homemade baking-soda volcano foam up so wildly when we poured in vinegar?\nTeacher: Baking soda is a base, and vinegar is an acid. When they mix, they trigger a chemical reaction that releases carbon dioxide gas.\nJiwon: Oh, so those fizzing bubbles are actually tiny pockets of carbon dioxide!\nTeacher: Exactly! It is the same gas that makes sparkling water fizzy.",
+    "qs": [
+      {
+        "s": "What causes the fizzing bubbles in the baking-soda volcano experiment?",
+        "c": [
+          "Oxygen released from boiling water",
+          "Carbon dioxide gas produced by a chemical reaction",
+          "Air trapped inside the paper cone",
+          "Heat generated by mixing two liquids"
+        ],
+        "a": 1,
+        "why": "선생님이 'When they mix, they trigger a chemical reaction that releases carbon dioxide gas.'라고 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Audiobooks are not 'cheating' at reading—they are a wonderful way to experience stories during busy days. Listening to a skilled narrator read aloud while you fold laundry or ride the bus brings dialogue, emotion, and rhythm vividly to life. Whether your eyes scan printed pages or your ears follow spoken words, your brain still builds vocabulary, imagination, and comprehension.",
+    "qs": [
+      {
+        "s": "What is the writer's opinion about audiobooks?",
+        "c": [
+          "They are less helpful than comic books for building vocabulary.",
+          "They are a great way to enjoy stories and build comprehension.",
+          "They should only be used by people learning to drive.",
+          "They make dialogue harder to understand than silent reading."
+        ],
+        "a": 1,
+        "why": "지문의 'Audiobooks are not cheating at reading—they are a wonderful way to experience stories... your brain still builds vocabulary, imagination, and comprehension.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Understanding the '24-Hour Rule' for Smart Spending. Online shopping apps make it dangerously easy to click 'Buy Now' late at night when you feel tired or bored. Next time you spot an item you suddenly want, add it to your cart and wait twenty-four hours before paying. Often, the next afternoon you will realize you do not truly need it—saving both money and closet space.",
+    "qs": [
+      {
+        "s": "What does the '24-Hour Rule' suggest shoppers do before buying an impulse item online?",
+        "c": [
+          "Buy it immediately before it sells out",
+          "Put it in the cart and wait a day before paying",
+          "Ask three friends to pay for it together",
+          "Delete the shopping app for twenty-four hours"
+        ],
+        "a": 1,
+        "why": "지문의 'add it to your cart and wait twenty-four hours before paying.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Once a month, our student volunteer team visits a local community center to help elementary students with English picture books. Last Saturday, a shy first-grader named Doyun refused to read aloud at first. Instead of pressuring him, I read the funny animal voices and let him turn the pages. By the final chapter, Doyun was giggling and reading every short line himself.",
+    "qs": [
+      {
+        "s": "How did the writer help shy Doyun feel comfortable with the picture book?",
+        "c": [
+          "By asking Doyun to memorize the first page",
+          "By reading the funny voices and letting him turn the pages",
+          "By calling Doyun's parents into the room",
+          "By switching to a harder chapter book"
+        ],
+        "a": 1,
+        "why": "지문의 'Instead of pressuring him, I read the funny animal voices and let him turn the pages.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Did you know that sticky notes were born from a 'failed' glue experiment? In 1968, scientist Spencer Silver tried to invent an ultra-strong glue, but instead created a weak adhesive that peeled off easily without tearing paper. Years later, his colleague Art Fry used that gentle glue on tiny scraps of paper to mark pages in his choir songbook—turning a laboratory mistake into a desk favorite.",
+    "qs": [
+      {
+        "s": "How did Spencer Silver's 'failed' glue become useful?",
+        "c": [
+          "It was mixed with ink to make permanent markers.",
+          "His colleague used it to make removable page markers.",
+          "It was sold to repair broken glass windows.",
+          "It replaced metal staples inside thick textbooks."
+        ],
+        "a": 1,
+        "why": "지문의 'his colleague Art Fry used that gentle glue on tiny scraps of paper to mark pages in his choir songbook'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Octopuses are among the most intelligent invertebrates in the ocean. Not only can they unscrew sealed glass jars to reach crabs inside, but they also possess remarkable camouflage skills. Special pigment cells in an octopus's skin allow it to change color and texture in less than a second—blending seamlessly against sandy ocean floors, jagged rocks, or colorful coral reefs to hide from predators.",
+    "qs": [
+      {
+        "s": "How do octopuses change their skin color and texture so rapidly?",
+        "c": [
+          "By swimming through muddy clouds of ink",
+          "By using special pigment cells in their skin",
+          "By swallowing tiny pieces of colorful coral",
+          "By hiding beneath flat ocean rocks"
+        ],
+        "a": 1,
+        "why": "지문의 'Special pigment cells in an octopus's skin allow it to change color and texture in less than a second'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Why does a year on Mercury last only eighty-eight Earth days, while a year on Neptune lasts 165 Earth years? A planet's 'year' is simply the time it takes to complete one full trip around the sun. Because Mercury sits closest to the sun, it travels along a much shorter oval path at blazing speed. Distant Neptune orbits far out in the chilly solar system, taking over a century for one lap.",
+    "qs": [
+      {
+        "s": "Why is a year on Mercury much shorter than a year on Neptune?",
+        "c": [
+          "Mercury spins backward on its axis.",
+          "Mercury travels a much shorter path closer to the sun.",
+          "Neptune has more moons slowing it down.",
+          "Mercury is much larger than Neptune."
+        ],
+        "a": 1,
+        "why": "지문의 'Because Mercury sits closest to the sun, it travels along a much shorter oval path at blazing speed.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Have you ever noticed how quickly sliced apples or bananas turn brown when left sitting on a kitchen plate? That familiar color change is caused by a natural chemical process called enzymatic browning. Inside intact plant cells, helpful enzymes stay safely separated from oxygen in the air. The moment a knife cuts through the apple's crisp flesh, those cells break open and expose the inside to air. Oxygen reacts with the enzymes to produce a harmless brownish pigment called melanin—the same natural compound that gives freckles their color. Thankfully, you can slow this reaction easily at home. Brushing apple slices with a splash of lemon juice works like a shield because lemon juice is rich in vitamin C and natural acid. The acid lowers the surface pH, slowing the browning enzymes so packed lunchbox fruit stays bright, fresh, and appealing until noon.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How to bake crispy apple pies at home",
+          "Why sliced fruit turns brown and how to slow the process",
+          "Why bananas contain more vitamin C than lemons",
+          "How to grow apples without using knives"
+        ],
+        "a": 1,
+        "why": "사과나 바나나 단면이 갈색으로 변하는 효소적 갈변 현상의 원리와 레몬즙으로 이를 늦추는 방법을 설명하는 글입니다."
+      },
+      {
+        "s": "When does enzymatic browning begin in a fresh apple?",
+        "c": [
+          "While the apple is still growing on a tree",
+          "When cells break open and expose the inside to oxygen",
+          "Right after putting the apple in lemon juice",
+          "Only when the apple is heated in an oven"
+        ],
+        "a": 1,
+        "why": "지문의 'The moment a knife cuts through the apple's crisp flesh, those cells break open and expose the inside to air. Oxygen reacts with the enzymes...'와 일치합니다."
+      },
+      {
+        "s": "Why does lemon juice help keep sliced apples looking fresh?",
+        "c": [
+          "It freezes the apple surface immediately.",
+          "Its natural acid slows down the browning enzymes.",
+          "It adds extra sugar to protect the skin.",
+          "It removes all oxygen from the lunchbox."
+        ],
+        "a": 1,
+        "why": "마지막 문장의 'The acid lowers the surface pH, slowing the browning enzymes so packed lunchbox fruit stays bright, fresh, and appealing until noon.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Many young athletes assume that practicing a sport every single day without stopping is the fastest road to winning trophies. Yet sports scientists consistently remind coaches and students that rest days are just as essential as hard workouts. During intense running, swimming, or jumping, microscopic tears naturally form inside hardworking muscle fibers. While you push yourself on the field, your muscles are actually getting temporarily tired and weaker—not stronger. The real improvement happens afterward, when you sleep deeply, eat nutritious meals, and take a calm day off. During recovery, your body repairs those tiny tears and rebuilds the muscle slightly stronger than before. Without enough rest, players often feel sore, lose focus, and face a much higher risk of painful injuries. Smart athletes treat recovery not as laziness, but as a vital part of ______.",
+    "qs": [
+      {
+        "s": "What is the main message of the passage?",
+        "c": [
+          "Young athletes should exercise twice as hard every day.",
+          "Rest and recovery are essential for building stronger muscles and preventing injury.",
+          "Swimming causes fewer muscle tears than running.",
+          "Sleeping less helps athletes stay focused on the field."
+        ],
+        "a": 1,
+        "why": "강도 높은 훈련만큼이나 휴식과 회복이 근육 성장과 부상 예방에 필수적이라는 내용의 글입니다."
+      },
+      {
+        "s": "When does the body actually rebuild muscle fibers slightly stronger?",
+        "c": [
+          "During the middle of an exhausting sprint",
+          "During rest, deep sleep, and recovery",
+          "Right before skipping breakfast",
+          "Only when playing in championship games"
+        ],
+        "a": 1,
+        "why": "지문의 'During recovery, your body repairs those tiny tears and rebuilds the muscle slightly stronger than before.'와 일치합니다."
+      },
+      {
+        "s": "Which word best fits the blank in the last sentence?",
+        "c": [
+          "training",
+          "forgetting",
+          "complaining",
+          "quitting"
+        ],
+        "a": 0,
+        "why": "똑똑한 운동선수는 회복을 게으름이 아니라 '훈련(training)'의 필수적인 일부로 여긴다는 문맥이 가장 적절합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Last spring, our middle school choir decided to perform a lively pop song at the community festival. Everything sounded smooth in rehearsal—until the final week, when our lead pianist caught a bad cold and had to stay home. Our teacher looked worried because we had no backup piano player to keep the bright melody moving. Sitting quietly in the back row, my classmate Seohyun raised her hand and suggested something bold: 'What if we sing it a cappella—using only our voices?' At first, several students laughed nervously, unsure how we could replace an entire piano. Yet during our next rehearsal, four boys started a soft rhythmic beatbox groove while the alto section hummed steady chords like warm strings. By Friday afternoon, our voices blended even more closely because everyone had to listen intently to one another without leaning on a piano. On festival day, the crowd erupted into wild applause. Losing our piano had accidentally unlocked our choir's most memorable performance.",
+    "qs": [
+      {
+        "s": "What problem did the choir face during the final week before the festival?",
+        "c": [
+          "Their teacher lost the sheet music.",
+          "Their lead pianist caught a cold and had to stay home.",
+          "The festival stage was too small for a choir.",
+          "The alto section forgot the lyrics."
+        ],
+        "a": 1,
+        "why": "지문의 'our lead pianist caught a bad cold and had to stay home.'와 일치합니다."
+      },
+      {
+        "s": "How did the choir solve the problem without a piano?",
+        "c": [
+          "They canceled their festival performance.",
+          "They played a recorded video on a laptop.",
+          "They performed a cappella using only their voices.",
+          "They borrowed a drummer from another school."
+        ],
+        "a": 2,
+        "why": "지문의 'What if we sing it a cappella—using only our voices?'를 받아들여 비트박스와 화음으로 멋지게 소화했습니다."
+      },
+      {
+        "s": "Why did the students' voices blend even more closely during rehearsal?",
+        "c": [
+          "Because they sang half as loudly as before",
+          "Because everyone had to listen closely to one another without a piano",
+          "Because the boys stopped humming chords",
+          "Because they practiced outside in the wind"
+        ],
+        "a": 1,
+        "why": "지문의 'our voices blended even more closely because everyone had to listen intently to one another without leaning on a piano.'와 일치합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minho: Have you seen the new repair cafe that opened near the subway station?\nSora: A repair cafe? Do they sell coffee while fixing phones?\nMinho: Almost! Neighbors bring broken lamps, torn backpacks, or wobbly wooden chairs, and volunteer mechanics teach you how to fix them for free—while sipping warm tea.\nSora: That sounds amazing! Why did the town start it?\nMinho: Because people throw away tons of useful items every year just because one tiny screw or zipper broke. Replacing a three-dollar zipper keeps an entire backpack out of the landfill.\nSora: I have a desk lamp with a loose switch at home. Could I bring it next Saturday?\nMinho: Definitely! They open from ten to two, and you even learn handy skills you can use for life.",
+    "qs": [
+      {
+        "s": "What do people do at the new repair cafe near the subway station?",
+        "c": [
+          "Buy brand-new wooden chairs at a discount",
+          "Learn from volunteers how to fix broken everyday items for free",
+          "Trade old smartphones for free coffee",
+          "Drop off trash to send to the landfill"
+        ],
+        "a": 1,
+        "why": "민호가 'Neighbors bring broken lamps, torn backpacks, or wobbly wooden chairs, and volunteer mechanics teach you how to fix them for free'라고 설명했습니다."
+      },
+      {
+        "s": "Why did the town start the repair cafe?",
+        "c": [
+          "To keep useful items out of landfills when only small parts break",
+          "To teach middle schoolers how to brew warm tea",
+          "To compete with large electronics stores",
+          "To sell expensive zippers and switches"
+        ],
+        "a": 0,
+        "why": "민호가 'people throw away tons of useful items every year just because one tiny screw or zipper broke. Replacing a three-dollar zipper keeps an entire backpack out of the landfill.'라고 말했습니다."
+      },
+      {
+        "s": "What broken item does Sora want to bring next Saturday?",
+        "c": [
+          "A torn backpack",
+          "A wobbly wooden chair",
+          "A desk lamp with a loose switch",
+          "An old smartphone"
+        ],
+        "a": 2,
+        "why": "소라가 'I have a desk lamp with a loose switch at home. Could I bring it next Saturday?'라고 물었습니다."
+      }
+    ]
+  }
+]
