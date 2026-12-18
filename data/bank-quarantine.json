@@ -131,6 +131,14 @@
   "e4c5dec73b0921dd": "Should, May도 문장에 자연스럽게 들어가 정답이 3개 이상임",
   "a8bdbea4bdcdaee6": "will, might 등 다른 조동사도 자연스럽게 들어가 정답이 3개 이상임",
   "e624a96ecfea9a1b": "might, can, could 모두 문장에 자연스럽게 들어감",
-  "09ac9bdd700c0355": "\"write a very good hand\"는 초등 수준에 생소하고 부자연스러운 표현임"
+  "09ac9bdd700c0355": "\"write a very good hand\"는 초등 수준에 생소하고 부자연스러운 표현임",
+  "a52e95f4c7b72bc5": "voting, hunting, eating, dancing 등 모든 보기가 문맥상 가능함",
+  "7439975c2209e02c": "중학생 수준에 부적절하거나 민감한 보기 단어(breast) 포함",
+  "80d44b71ecfaed49": "calling, sitting, thinking 등 3개 보기가 문맥상 모두 가능함",
+  "ba5d7acb50a6902d": "중학생 수준에 부적절하거나 민감한 보기 단어(terrorist) 포함",
+  "fa8e4a481ef6a473": "중학생 수준에 부적절하거나 민감한 보기 단어(breast) 포함",
+  "3b4f7b9a4b7b30a9": "중학생 수준에 부적절하거나 민감한 보기 단어(sexual) 포함",
+  "753fde14208f2566": "음주(drinking) 소재가 중학생 수준에 부적절하고 camping도 문맥상 가능함",
+  "fa70f9287e401c94": "중학생 수준에 부적절하거나 민감한 보기 단어(sexual) 포함"
  }
 }
