@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Gardening is often seen as a hobby for adults who own big backyards, but you do not need much space to grow your own plants. Indoor window gardening has become a popular hobby for students living in apartments. Herbs like basil and mint grow very easily in small pots placed near a sunny kitchen window. Taking care of a living plant every day teaches patience and responsibility because you must remember to water it regularly and watch how much sunlight it gets. Researchers have also found that spending time around green plants can lower stress and brighten your mood after a long day at school. Even better, you can pick fresh leaves from your own herb pot to add flavor to pasta or tea. Starting with just one easy plant is a rewarding way to bring nature into your room.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Why Apartments Need Bigger Backyards",
+          "Window Gardening: A Simple and Rewarding Hobby",
+          "How to Cook Pasta with Fresh Mint Leaves",
+          "The Most Expensive Flowers for Sunny Kitchens"
+        ],
+        "a": 1,
+        "why": "아파트에 사는 학생들도 창가에서 작은 화분으로 허브를 기르며 인내심과 책임감을 배우고 스트레스를 줄일 수 있다는 내용입니다."
+      },
+      {
+        "s": "Which is NOT mentioned as a benefit of indoor gardening?",
+        "c": [
+          "It teaches patience and responsibility.",
+          "It can help lower stress and brighten your mood.",
+          "You can use fresh herb leaves for food or tea.",
+          "It guarantees you will save money on apartment rent."
+        ],
+        "a": 3,
+        "why": "본문에는 인내심·책임감, 스트레스 완화·기분 전환, 식용 허브 수확이 언급되었으나 집세 절약은 나오지 않습니다."
+      },
+      {
+        "s": "What kind of plants does the writer say grow easily in small pots?",
+        "c": [
+          "Tall apple trees and orange bushes",
+          "Herbs like basil and mint",
+          "Large pumpkins and watermelons",
+          "Rare wild flowers from high mountains"
+        ],
+        "a": 1,
+        "why": "'Herbs like basil and mint grow very easily in small pots placed near a sunny kitchen window.' 문장에 바질과 민트가 언급되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Last October, our school planned an outdoor picnic by the lake, and I had spent the whole evening packing sandwiches and fruit. However, when I woke up on Saturday morning, gray fog covered the entire town, and a cold drizzle tapped softly against my window. At first, I felt deeply disappointed and thought our whole weekend was ruined. Just as I was about to crawl back into bed, my mom smiled and suggested an indoor 'campout' in the living room. Together, we draped a large cotton blanket over four dining chairs to build a cozy tent. We turned off the ceiling lights, placed two small flashlights inside, and spread our picnic blanket right on the floor. Listening to the gentle rain outside while eating sandwiches inside our blanket tent felt surprisingly magical. Sometimes unexpected weather cancels our original plans, yet it can also lead to our favorite memories.",
+    "qs": [
+      {
+        "s": "Why was the narrator disappointed on Saturday morning?",
+        "c": [
+          "The sandwiches in the fridge had gone bad.",
+          "Fog and cold rain ruined the outdoor picnic plan.",
+          "The narrator overslept and missed the school bus.",
+          "Mom refused to let the narrator go to the lake."
+        ],
+        "a": 1,
+        "why": "'gray fog covered the entire town, and a cold drizzle tapped softly against my window. At first, I felt deeply disappointed' 문장에서 날씨 때문에 야외 소풍이 무산될까 봐 실망했음을 알 수 있습니다."
+      },
+      {
+        "s": "How did the narrator and Mom build the tent inside the house?",
+        "c": [
+          "By buying a plastic camping tent online",
+          "By hanging a blanket over four dining chairs",
+          "By stacking cardboard boxes in the hallway",
+          "By moving the sofa near the front door"
+        ],
+        "a": 1,
+        "why": "'we draped a large cotton blanket over four dining chairs to build a cozy tent.' 문장에 만드는 방법이 나와 있습니다."
+      },
+      {
+        "s": "How did the narrator feel by the end of the story?",
+        "c": [
+          "Still upset about the rainy weather",
+          "Bored with staying in the living room",
+          "Happy and amazed by the cozy indoor picnic",
+          "Worried about cleaning the dining chairs"
+        ],
+        "a": 2,
+        "why": "'felt surprisingly magical'과 'lead to our favorite memories'에서 즐겁고 특별한 기분을 느꼈음을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Hana: Daniel, did you see the colorful mural on the wall next to the school gym?\nDaniel: Yes! I walked past it this morning on my way to class. It shows students reading books under a giant green tree with bright blue birds. Did our school art club paint it?\nHana: Right! They spent three full weekends painting it after getting permission from the principal.\nDaniel: That gray brick wall used to look so dull and boring. Now the whole hallway feels much brighter and friendlier for everyone.\nHana: I totally agree with you. Oh, they're also inviting other students to paint small handprints along the bottom border this Friday afternoon.\nDaniel: Really? That sounds awesome! I'd love to join you right after class and add my handprint to the wall.",
+    "qs": [
+      {
+        "s": "Who painted the colorful mural next to the school gym?",
+        "c": [
+          "A famous painter from downtown",
+          "The school's art club",
+          "Hana and Daniel during gym class",
+          "The principal and school teachers"
+        ],
+        "a": 1,
+        "why": "Daniel의 질문에 Hana가 'Right! They spent three full weekends painting it'라고 답해 미술 동아리가 그렸음을 알 수 있습니다."
+      },
+      {
+        "s": "How did the wall look before the mural was painted?",
+        "c": [
+          "Bright and full of green plants",
+          "Dull and boring",
+          "Covered with student handprints",
+          "Painted with giant yellow trees"
+        ],
+        "a": 1,
+        "why": "Daniel이 'That gray brick wall used to look so dull and boring.'이라고 말했습니다."
+      },
+      {
+        "s": "What do Hana and Daniel plan to do this Friday afternoon?",
+        "c": [
+          "Read books under the giant tree",
+          "Paint blue birds on the gym door",
+          "Add their handprints to the bottom border of the mural",
+          "Ask the principal for permission to join the art club"
+        ],
+        "a": 2,
+        "why": "Hana가 금요일 오후에 아래쪽 테두리에 작은 손도장을 찍는 행사가 있다고 알렸고, Daniel이 함께 참여하겠다고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "When city planners design a new neighborhood, they often focus on building wider roads so cars can travel faster. However, wide roads packed with loud traffic can make a city feel stressful and unsafe for people walking or riding bicycles. Today, many cities around the world are trying a smarter idea: creating 'car-free zones' and wider, tree-lined sidewalks. When a street is closed to cars, small cafes put out chairs, families stroll comfortably, and children can walk to school without worrying about speeding vehicles. Local shops often welcome the change too, because pedestrians stop to look at windows and shop more often than drivers rushing past. A truly great city is not measured by how fast cars can drive through it, but by _______.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Cities should build wider roads to help cars move faster.",
+          "Making streets safer for walkers improves city life and local shops.",
+          "Car-free zones cause families to leave big cities.",
+          "Riding bicycles is more dangerous than driving fast cars."
+        ],
+        "a": 1,
+        "why": "차 없는 거리와 넓은 보도를 만들면 보행자가 안전하고 편안해지며 지역 상점에도 도움이 된다는 내용입니다."
+      },
+      {
+        "s": "According to the passage, why do local shops often welcome car-free zones?",
+        "c": [
+          "Drivers can park directly in front of the store windows.",
+          "Pedestrians are more likely to stop, look, and shop.",
+          "Rent prices automatically drop to zero.",
+          "Delivery trucks can drive much faster through the street."
+        ],
+        "a": 1,
+        "why": "'because pedestrians stop to look at windows and shop more often than drivers rushing past.' 문장에 이유가 설명되어 있습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank?",
+        "c": [
+          "how many parking lots it builds",
+          "how comfortable it feels for people living there",
+          "how tall its office buildings grow",
+          "how quickly drivers leave the neighborhood"
+        ],
+        "a": 1,
+        "why": "차가 얼마나 빨리 지나가는지가 아니라 그곳에 사는 사람들이 얼마나 편안하게 느끼는가(how comfortable it feels for people living there)가 좋은 도시의 기준이라는 결론이므로 2번이 가장 적절합니다."
+      }
+    ]
+  }
+]
