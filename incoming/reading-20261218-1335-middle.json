@@ -1,0 +1,289 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "When Jihun joined the city museum's teen docent program, he worried he would freeze up whenever visitors asked unexpected questions. During training, the curator told him that saying 'I'm not sure, let's check the catalog note together' builds more trust than guessing. On his first tour, a student asked why an old ceramic jar had a repaired crack along its rim. Jihun explained that mending valuable vessels with lacquer showed how past households valued repair over disposal. By the end of the shift, answering questions felt like a conversation rather than a test.",
+    "qs": [
+      {
+        "s": "What advice did the curator give Jihun during training?",
+        "c": [
+          "Admitting uncertainty and checking together builds more trust than guessing",
+          "Always invent an answer quickly so visitors never pause",
+          "Skip every question asked by students",
+          "Point at the exit whenever a tour begins"
+        ],
+        "a": 0,
+        "why": "지문의 'saying \"I'm not sure, let's check the catalog note together\" builds more trust than guessing.'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What did the repaired crack on the ceramic jar show according to Jihun?",
+        "c": [
+          "Past households valued repair over disposal",
+          "The jar was made out of melted glass",
+          "Nobody in the city ever used bowls",
+          "The museum closed every Tuesday"
+        ],
+        "a": 0,
+        "why": "지문의 'mending valuable vessels with lacquer showed how past households valued repair over disposal.'에서 확인됩니다."
+      },
+      {
+        "s": "How did Jihun's experience of answering questions change by the end of his shift?",
+        "c": [
+          "It felt like a conversation rather than a test",
+          "It made him vow never to visit a museum again",
+          "It turned into a silent lecture",
+          "It required him to memorize every book in the city"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'answering questions felt like a conversation rather than a test.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Satellite constellations and ground-based observatories face a growing challenge as orbital traffic increases. Bright sunlight reflecting off satellites can leave streaks across long-exposure images, sometimes masking faint galaxies or asteroids. Astronomers and spacecraft engineers are collaborating on darker coatings, sunshades, and better orbital-tracking schedules so telescopes can plan observations around bright passes. Sharing accurate trajectory data also lowers collision risks in crowded orbits. Balancing global communication needs with clear night-sky science requires ongoing international cooperation.",
+    "qs": [
+      {
+        "s": "How can sunlight reflecting off satellites affect astronomy images?",
+        "c": [
+          "It can leave streaks across long-exposure images and mask faint objects",
+          "It turns every telescope lens into a mirror",
+          "It stops Earth from rotating",
+          "It makes galaxies move backward"
+        ],
+        "a": 0,
+        "why": "지문의 'leave streaks across long-exposure images, sometimes masking faint galaxies or asteroids.'에서 확인됩니다."
+      },
+      {
+        "s": "Which mitigation measure is mentioned in the passage?",
+        "c": [
+          "Darker coatings, sunshades, and better orbital-tracking schedules",
+          "Launching rockets without any fuel",
+          "Turning off all radios on Earth",
+          "Painting the moon black"
+        ],
+        "a": 0,
+        "why": "지문의 'collaborating on darker coatings, sunshades, and better orbital-tracking schedules'에서 확인할 수 있습니다."
+      },
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "Managing satellite growth to protect night-sky observation and orbital safety",
+          "How to cook meals inside a space capsule",
+          "Why comets never return to the sun",
+          "A history of ancient sundials"
+        ],
+        "a": 0,
+        "why": "위성 증가가 천문 관측과 궤도 안전에 미치는 영향 및 대응 방안을 다루는 글입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Nari: Should we cook rice and stir-fried vegetables in one batch for our picnic, Daeun?\nDaeun: Keeping the sauces separate until we pack the boxes stops the vegetables from getting soggy.\nNari: Smart! What about the fruit salad?\nDaeun: Let's pack citrus segments and grapes in a sealed container with a cold pack.\nNari: Sounds easy to carry in my backpack.\nDaeun: Great, I'll label the lids so we know what's inside.",
+    "qs": [
+      {
+        "s": "Why does Daeun suggest keeping sauces separate until packing?",
+        "c": [
+          "To keep the vegetables from getting soggy",
+          "To make the boxes heavier",
+          "Because knives are missing",
+          "To cool the stove faster"
+        ],
+        "a": 0,
+        "why": "다은의 첫 대사 'stops the vegetables from getting soggy.'에서 이유를 확인할 수 있습니다."
+      },
+      {
+        "s": "How will they store the fruit salad?",
+        "c": [
+          "In a sealed container with a cold pack",
+          "Wrapped loosely in newspaper",
+          "Inside a warm thermos",
+          "On an open tray"
+        ],
+        "a": 0,
+        "why": "다은의 대사 'pack citrus segments and grapes in a sealed container with a cold pack.'에서 확인됩니다."
+      },
+      {
+        "s": "What does Daeun say she will do at the end?",
+        "c": [
+          "Label the lids",
+          "Cancel the picnic",
+          "Buy new backpacks",
+          "Bake a cake"
+        ],
+        "a": 0,
+        "why": "다은의 마지막 말 'I'll label the lids so we know what's inside.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Watching live sports teaches spectators more than final scores; it reveals how momentum shifts across an entire match. A team that falls behind early can still regain control through disciplined defense, smart substitutions, and calm communication. At the same time, fans often overestimate a single play while overlooking steady groundwork built ten minutes earlier. Paying attention to tactics makes broadcasts far richer than arguing only about referee calls. Good sportsmanship in the stands mirrors the respect expected on the field.",
+    "qs": [
+      {
+        "s": "What is the author's main point?",
+        "c": [
+          "Understanding tactics, momentum, and sportsmanship enriches live sports viewing",
+          "Final scores are the only thing worth noticing in sports",
+          "Fans should never discuss team strategy",
+          "Substitutions never change a match"
+        ],
+        "a": 0,
+        "why": "경기 흐름과 전술, 경기장 밖 스포츠맨십을 함께 볼 때 스포츠 관람이 더 깊어진다는 주장입니다."
+      },
+      {
+        "s": "What can help a team that falls behind early regain control?",
+        "c": [
+          "Disciplined defense, smart substitutions, and calm communication",
+          "Leaving the stadium early",
+          "Ignoring all teammates",
+          "Stopping the clock permanently"
+        ],
+        "a": 0,
+        "why": "지문의 'regain control through disciplined defense, smart substitutions, and calm communication.'에서 확인됩니다."
+      },
+      {
+        "s": "What mistake do fans often make according to the passage?",
+        "c": [
+          "Overestimating a single play while overlooking steady groundwork",
+          "Cheering too quietly after goals",
+          "Checking the weather before games",
+          "Wearing team colors"
+        ],
+        "a": 0,
+        "why": "지문의 'fans often overestimate a single play while overlooking steady groundwork built ten minutes earlier.'에서 확인됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Before the school orchestra rehearsal, Soyeon noticed that the cello section lacked enough rosin and spare endpin stoppers. She organized a small repair caddy in the corner of the practice room with labels for each item. Within minutes, classmates fixed slipping instruments and tuned their strings without delaying the conductor. Soyeon realized that quiet backstage organization often saves more rehearsal time than extra speeches. Her caddy stayed in the room for the rest of the semester.",
+    "qs": [
+      {
+        "s": "What did Soyeon notice was missing before rehearsal?",
+        "c": [
+          "Enough rosin and spare endpin stoppers for the cello section",
+          "Sheet music for the drums",
+          "Stage curtains",
+          "Microphone cables"
+        ],
+        "a": 0,
+        "why": "지문의 'the cello section lacked enough rosin and spare endpin stoppers.'에서 확인됩니다."
+      },
+      {
+        "s": "What benefit did Soyeon's repair caddy provide?",
+        "c": [
+          "Classmates fixed instruments and tuned up without delaying the conductor",
+          "The orchestra stopped practicing completely",
+          "Every cello became a violin",
+          "Ticket prices doubled"
+        ],
+        "a": 0,
+        "why": "지문의 'fixed slipping instruments and tuned their strings without delaying the conductor.'에서 알 수 있습니다."
+      },
+      {
+        "s": "What lesson does Soyeon realize?",
+        "c": [
+          "Quiet backstage organization can save significant rehearsal time",
+          "Speeches always replace instrument tuning",
+          "Labels confuse musicians",
+          "Caddies should be thrown away after one day"
+        ],
+        "a": 0,
+        "why": "지문의 'quiet backstage organization often saves more rehearsal time than extra speeches.'에서 확인됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Permeable pavements allow rainwater to drain through tiny gaps into underlying gravel layers instead of pooling on asphalt. Used along sidewalks, parking lanes, and school courtyards, these surfaces reduce puddles and lighten the load on storm drains during heavy downpours. However, fine silt and leaves can clog pores over time if crews do not sweep or vacuum them periodically. Combining permeable paving with street trees and retention basins works best in flood-prone districts.",
+    "qs": [
+      {
+        "s": "How does permeable pavement handle rainwater differently from standard asphalt?",
+        "c": [
+          "It lets water drain through gaps into gravel layers instead of pooling",
+          "It turns rainwater into steam immediately",
+          "It blocks every drop from entering the ground",
+          "It freezes water on contact"
+        ],
+        "a": 0,
+        "why": "지문의 'allow rainwater to drain through tiny gaps into underlying gravel layers instead of pooling on asphalt.'에서 확인됩니다."
+      },
+      {
+        "s": "What maintenance issue can reduce the effectiveness of permeable pavement?",
+        "c": [
+          "Fine silt and leaves clogging the pores without periodic sweeping or vacuuming",
+          "Sunlight fading the gravel",
+          "Cars driving too slowly",
+          "Cold winter nights"
+        ],
+        "a": 0,
+        "why": "지문의 'fine silt and leaves can clog pores over time if crews do not sweep or vacuum them periodically.'에서 확인됩니다."
+      },
+      {
+        "s": "What is the passage mostly about?",
+        "c": [
+          "How permeable pavements manage runoff and require routine upkeep",
+          "How to pave mountain highways with snow",
+          "Why umbrellas break in rain",
+          "How to build bridges over oceans"
+        ],
+        "a": 0,
+        "why": "투수성 포장의 원리, 장점, 유지 관리 및 병행 전략을 설명하는 글입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minho: How did you decide which photos to include in our science club zine, Mina?\nMina: I picked shots where the captions explain what changed, not just pretty angles.\nMinho: Makes sense. Should we add a short glossary for terms like 'erosion'?\nMina: Yes, two or three clear sentences at the bottom will help younger readers.\nMinho: I'll format the layout tonight and send you a draft link.\nMina: Great, I'll double-check the spelling of every species name.",
+    "qs": [
+      {
+        "s": "What criterion did Mina use when selecting photos for the zine?",
+        "c": [
+          "Captions that explain what changed rather than only pretty angles",
+          "Only black-and-white photos from ten years ago",
+          "Pictures without any labels",
+          "Photos taken inside a dark closet"
+        ],
+        "a": 0,
+        "why": "미나의 첫 대사 'shots where the captions explain what changed, not just pretty angles.'에서 확인됩니다."
+      },
+      {
+        "s": "Why does Minho suggest adding a short glossary?",
+        "c": [
+          "To help younger readers understand terms like 'erosion'",
+          "To fill empty space on the cover",
+          "To remove all photographs",
+          "To raise printing costs"
+        ],
+        "a": 0,
+        "why": "민호의 대사 'two or three clear sentences at the bottom will help younger readers.'에서 확인됩니다."
+      },
+      {
+        "s": "What task does Mina plan to do?",
+        "c": [
+          "Double-check the spelling of every species name",
+          "Print ten thousand posters alone",
+          "Cancel the science club",
+          "Rewrite every caption in Latin"
+        ],
+        "a": 0,
+        "why": "미나의 마지막 말 'I'll double-check the spelling of every species name.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
