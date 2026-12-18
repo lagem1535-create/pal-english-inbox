@@ -303,5 +303,20 @@
   "at": "2026-12-18",
   "ok": 280,
   "drop": 20
+ },
+ "reading-20261218-1252-elementary.json": {
+  "at": "2026-12-18",
+  "added": 32,
+  "skipped": 0
+ },
+ "reading-20261218-1252-high.json": {
+  "at": "2026-12-18",
+  "added": 32,
+  "skipped": 0
+ },
+ "reading-20261218-1252-middle.json": {
+  "at": "2026-12-18",
+  "added": 32,
+  "skipped": 0
  }
 }
