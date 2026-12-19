@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Career Day Notice! Next Friday, parents will visit our school gym from 10:00 a.m. to 12:00 p.m. A baker, a firefighter, and a veterinarian will talk about their jobs. Students can ask questions and try on a firefighter's hat. Please bring a notebook and a pencil to write down what you learn.",
+    "qs": [
+      {
+        "s": "Where will Career Day take place?",
+        "c": [
+          "In the school library",
+          "In the school gym",
+          "At a bakery",
+          "At a fire station"
+        ],
+        "a": 1,
+        "why": "지문 두 번째 문장에서 'parents will visit our school gym'이라고 했으므로 학교 체육관에서 열립니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Minji: Hi, Tom! Did you pack your bag for the trip to Jeju?\nTom: Yes! I put my swimsuit, sunglasses, and hat inside.\nMinji: Don't forget your raincoat. The weather news said it might rain on Saturday.\nTom: Oh, thank you for telling me! I will put it in my bag right now.",
+    "qs": [
+      {
+        "s": "What did Minji tell Tom not to forget?",
+        "c": [
+          "His swimsuit",
+          "His sunglasses",
+          "His hat",
+          "His raincoat"
+        ],
+        "a": 3,
+        "why": "민지가 'Don't forget your raincoat.'라고 말했으므로 우비를 챙기라고 알려 주었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Healthy Teeth Tips! Brush your teeth for two minutes every morning and every night before bed. Use a soft toothbrush and a small amount of toothpaste. Eating too much candy and drinking sweet soda can hurt your teeth. After eating sweets, drink a glass of water to keep your smile bright and clean.",
+    "qs": [
+      {
+        "s": "How long should you brush your teeth each time?",
+        "c": [
+          "For one minute",
+          "For two minutes",
+          "For five minutes",
+          "For ten minutes"
+        ],
+        "a": 1,
+        "why": "지문에서 'Brush your teeth for two minutes every morning and every night'라고 안내하고 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Dear Class 4-2, Our school library will be closed this Wednesday because the shelves are being painted. If you need to return a book on Wednesday, please put it in the blue box outside the front door. The library will open again on Thursday morning at 8:30 a.m. Thank you for understanding!",
+    "qs": [
+      {
+        "s": "Why will the library be closed on Wednesday?",
+        "c": [
+          "The shelves are being painted.",
+          "The librarian is sick.",
+          "It is a school holiday.",
+          "New computers are arriving."
+        ],
+        "a": 0,
+        "why": "지문에서 'because the shelves are being painted'라고 닫는 이유를 밝혔습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Today is my grandmother's birthday. My brother and I wanted to make her a special gift. I drew a picture of our whole family in the park, and my brother folded a paper flower. We put them inside a yellow box with a ribbon. When Grandma opened it, she smiled and hugged us both.",
+    "qs": [
+      {
+        "s": "What did the writer's brother make for Grandma?",
+        "c": [
+          "A birthday cake",
+          "A picture of the park",
+          "A paper flower",
+          "A yellow hat"
+        ],
+        "a": 2,
+        "why": "지문에서 'my brother folded a paper flower'라고 했으므로 종이꽃을 만들었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Jisoo: Hey, Leo! Are you free after school today?\nLeo: I have piano practice at 4:00, so I am free after 5:00.\nJisoo: Great! Do you want to ride bikes at the river park at 5:15?\nLeo: That sounds fun! I will meet you by the big yellow bridge.",
+    "qs": [
+      {
+        "s": "Where will Jisoo and Leo meet?",
+        "c": [
+          "At the piano room",
+          "At the school gate",
+          "By the big yellow bridge",
+          "At Leo's house"
+        ],
+        "a": 2,
+        "why": "레오가 'I will meet you by the big yellow bridge.'라고 약속 장소를 정했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Join Our Origami Club! Do you like making animals, stars, and boats out of paper? Our club meets every Tuesday after school in Room 203. All paper and scissors are free for members. Beginners are very welcome because our teacher shows every step slowly. Come and bring a friend this week!",
+    "qs": [
+      {
+        "s": "What day does the Origami Club meet?",
+        "c": [
+          "Every Monday",
+          "Every Tuesday",
+          "Every Thursday",
+          "Every Friday"
+        ],
+        "a": 1,
+        "why": "지문에서 'Our club meets every Tuesday after school'이라고 안내하고 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Hello, students! Today's weather is very cold and windy. The morning temperature is minus three degrees, and it may snow in the afternoon. Please wear a warm coat, a scarf, and gloves when you go home. Also, walk slowly on the playground because some parts might be slippery from the ice.",
+    "qs": [
+      {
+        "s": "Why should students walk slowly on the playground?",
+        "c": [
+          "It is very dark outside.",
+          "There is a lot of mud.",
+          "Some parts might be slippery.",
+          "Workers are fixing the gate."
+        ],
+        "a": 2,
+        "why": "지문 마지막 문장에서 'because some parts might be slippery from the ice'라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Kids' Painting Contest! Show your love for our town by painting your favorite place. You can use crayons, markers, or watercolors on drawing paper. Please write your name and grade on the back. Hand in your artwork to the art room by October 25. The best five paintings will be shown in the hallway!",
+    "qs": [
+      {
+        "s": "Where should students write their name and grade?",
+        "c": [
+          "On the front corner",
+          "On the back of the paper",
+          "On a yellow sticker",
+          "On the art room door"
+        ],
+        "a": 1,
+        "why": "지문에서 'Please write your name and grade on the back.'라고 안내합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "City Bus Rule Reminder: When you get on the bus, tap your card on the front reader. Please wait behind the yellow line while the bus is moving. Always hold the handrail if you are standing. When you want to get off, press the red bell button once before your stop. Thank you!",
+    "qs": [
+      {
+        "s": "What should you do when you want to get off the bus?",
+        "c": [
+          "Call the driver's phone",
+          "Tap your card twice",
+          "Press the red bell button once",
+          "Stand near the front door"
+        ],
+        "a": 2,
+        "why": "지문에서 'When you want to get off, press the red bell button once'라고 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Last Sunday, my dad and I climbed Green Hill near our house. The trees were full of red and orange leaves. Halfway up, we stopped to drink warm tea and saw a small squirrel holding an acorn. It looked at us for a second and ran quickly up a tall oak tree.",
+    "qs": [
+      {
+        "s": "What was the squirrel holding?",
+        "c": [
+          "A red leaf",
+          "A small berry",
+          "An acorn",
+          "A piece of bread"
+        ],
+        "a": 2,
+        "why": "지문에서 'saw a small squirrel holding an acorn'이라고 했으므로 도토리를 들고 있었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Fun Water Experiment! Fill a clear glass halfway with cold water. Next, add three big spoons of salt and stir well until the salt disappears. Now carefully place a fresh egg inside the glass. You will see the egg float near the top! Salt water helps hold the egg up better than plain water.",
+    "qs": [
+      {
+        "s": "What happens to the egg in the salty water?",
+        "c": [
+          "It breaks open.",
+          "It floats near the top.",
+          "It turns blue.",
+          "It sinks to the bottom."
+        ],
+        "a": 1,
+        "why": "지문에서 'You will see the egg float near the top!'이라고 실험 결과를 알려 줍니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Summer Reading Challenge! Read five storybooks during your summer vacation and write two short sentences about each book in your reading card. Bring your finished card to your homeroom teacher on the first day of school. Every student who finishes the challenge will get a shiny star sticker and a colorful bookmark!",
+    "qs": [
+      {
+        "s": "How many sentences should students write about each book?",
+        "c": [
+          "One sentence",
+          "Two short sentences",
+          "Five long sentences",
+          "Ten sentences"
+        ],
+        "a": 1,
+        "why": "지문에서 'write two short sentences about each book'이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Hana wanted to buy a blue soccer ball that cost twenty dollars. She got five dollars every week for helping with chores at home. She saved her money in a glass jar instead of buying snacks. After four weeks, she counted her bills and smiled because she finally had enough money to buy it.",
+    "qs": [
+      {
+        "s": "How long did it take Hana to save enough money?",
+        "c": [
+          "Two weeks",
+          "Three weeks",
+          "Four weeks",
+          "Five weeks"
+        ],
+        "a": 2,
+        "why": "지문에서 'After four weeks, she counted her bills'라고 했고 주당 5달러씩 모아 20달러가 되었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Park Clean-Up Day! This Saturday at 9:00 a.m., volunteers will meet at the east gate of Sunny Park. We will pick up trash and plant pretty yellow flowers near the benches. We will give everyone gloves and trash bags, so you only need to bring a hat and a water bottle. Let's make our park clean!",
+    "qs": [
+      {
+        "s": "What should volunteers bring themselves?",
+        "c": [
+          "Gloves and trash bags",
+          "Yellow flowers",
+          "A hat and a water bottle",
+          "Brooms and buckets"
+        ],
+        "a": 2,
+        "why": "장갑과 쓰레기봉투는 제공되며, 'you only need to bring a hat and a water bottle'이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Do you know about the invention of the sticky note? A scientist made a weak glue by mistake. It did not stick strongly, so people thought it was useless at first. Later, another worker used that weak glue on small pieces of paper to mark pages in his songbook. Today, millions of people use sticky notes!",
+    "qs": [
+      {
+        "s": "What did the worker first use the sticky paper for?",
+        "c": [
+          "Fixing broken chairs",
+          "Marking pages in his songbook",
+          "Decorating his bicycle",
+          "Closing birthday cards"
+        ],
+        "a": 1,
+        "why": "지문에서 'to mark pages in his songbook'라고 처음 사용한 용도를 설명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Meet Our Baby Penguin! Last month, a cute baby penguin was born at Star Aquarium. Right now, it is covered in soft gray feathers and weighs only two kilograms. It stays close to its parents and eats small fish every day. You can watch the penguin family every afternoon from 2:00 p.m. to 4:00 p.m.",
+    "qs": [
+      {
+        "s": "What color are the baby penguin's feathers right now?",
+        "c": [
+          "Black and white",
+          "Soft gray",
+          "Bright yellow",
+          "Dark brown"
+        ],
+        "a": 1,
+        "why": "지문에서 'it is covered in soft gray feathers'라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Star Watching Night! Our science club invites families to the school roof this Friday night from 7:30 p.m. to 9:00 p.m. We will use two big telescopes to look closely at the bright Moon and Saturn's rings. Hot chocolate will be served for free. If the sky is cloudy, we will meet next Friday.",
+    "qs": [
+      {
+        "s": "What happens if the sky is cloudy this Friday?",
+        "c": [
+          "Everyone watches a movie.",
+          "The event moves inside.",
+          "They will meet next Friday.",
+          "The event is canceled forever."
+        ],
+        "a": 2,
+        "why": "마지막 문장에서 'If the sky is cloudy, we will meet next Friday.'라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Mom: Dinner will be ready in twenty minutes, Sam.\nSam: Yum! What are we having tonight?\nMom: I am making vegetable curry and rice. Can you wash the apples for dessert?\nSam: Sure! I will wash four apples and put them in the white bowl on the table.",
+    "qs": [
+      {
+        "s": "What is Mom making for dinner?",
+        "c": [
+          "Chicken soup",
+          "Tomato pasta",
+          "Vegetable curry and rice",
+          "Cheese sandwiches"
+        ],
+        "a": 2,
+        "why": "엄마가 'I am making vegetable curry and rice.'라고 말했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Junior Soccer Tryouts! Do you love running and kicking a ball with friends? Our school soccer team is looking for new players in grades 4 to 6. Tryouts will be held on Monday and Tuesday after school on the grass field. Please wear sports shoes and bring plenty of water. Everyone is welcome to try!",
+    "qs": [
+      {
+        "s": "Who can join the soccer tryouts?",
+        "c": [
+          "Only grade 6 students",
+          "Students in grades 1 to 3",
+          "Students in grades 4 to 6",
+          "Parents and teachers"
+        ],
+        "a": 2,
+        "why": "지문에서 'looking for new players in grades 4 to 6'이라고 대상 학년을 밝혔습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Yuna started learning the violin last spring. At first, her violin made loud, squeaky sounds that made her dog run under the sofa. Yuna felt a little sad and wanted to stop. However, her music teacher told her, 'Every great musician starts slowly.' So Yuna decided to practice for twenty minutes every afternoon after doing her homework. Week by week, her songs began to sound soft and sweet. Last Friday, she played 'Twinkle, Twinkle, Little Star' at her school concert. When she finished, her parents clapped loudly, and her dog even wagged its tail happily at home later.",
+    "qs": [
+      {
+        "s": "What is the best title for this story?",
+        "c": [
+          "A Dog Who Hates Music",
+          "Yuna's Practice Pays Off",
+          "How to Buy a New Violin",
+          "A Quiet Day at School"
+        ],
+        "a": 1,
+        "why": "처음에는 서툴렀지만 매일 20분씩 연습해서 연주회를 성공적으로 마친 이야기이므로 'Yuna's Practice Pays Off'가 알맞습니다."
+      },
+      {
+        "s": "How long did Yuna practice every afternoon?",
+        "c": [
+          "Ten minutes",
+          "Twenty minutes",
+          "One hour",
+          "Two hours"
+        ],
+        "a": 1,
+        "why": "지문에서 'practice for twenty minutes every afternoon'이라고 했습니다."
+      },
+      {
+        "s": "How did Yuna's playing change after practicing?",
+        "c": [
+          "It became soft and sweet.",
+          "It became louder and faster.",
+          "She forgot all the notes.",
+          "She stopped playing the violin."
+        ],
+        "a": 0,
+        "why": "지문에서 'her songs began to sound soft and sweet'라고 변화된 모습을 묘사했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Keeping our Earth clean is very important for animals, plants, and people. Many students think only adults can help nature, but children can do many easy things every day. First, bring your own cloth bag when you go shopping with your family. This helps use fewer plastic bags. Second, turn off the water tap while you brush your teeth so you do not waste clean water. Third, recycle paper, glass, and plastic bottles by putting them in the right bins. When everyone does small good habits together, our planet becomes a much greener and happier home.",
+    "qs": [
+      {
+        "s": "What is the main idea of this passage?",
+        "c": [
+          "Only adults can protect the Earth.",
+          "Shopping with family is always fun.",
+          "Children can help the Earth with easy daily habits.",
+          "Plastic bags are better than cloth bags."
+        ],
+        "a": 2,
+        "why": "아이들도 매일 할 수 있는 쉬운 습관(천 가방 쓰기, 물 잠그기, 분리수거)으로 지구를 지킬 수 있다는 내용입니다."
+      },
+      {
+        "s": "Why should you bring a cloth bag when shopping?",
+        "c": [
+          "To carry heavier rocks",
+          "To use fewer plastic bags",
+          "To get free candy",
+          "To keep your shoes clean"
+        ],
+        "a": 1,
+        "why": "지문에서 'This helps use fewer plastic bags.'라고 이유를 설명했습니다."
+      },
+      {
+        "s": "Which is NOT mentioned as a good habit?",
+        "c": [
+          "Turning off the water while brushing teeth",
+          "Putting bottles in the right bins",
+          "Riding a bicycle to school",
+          "Using a cloth bag"
+        ],
+        "a": 2,
+        "why": "천 가방 사용, 양치 시 물 잠그기, 분리수거는 언급되었지만 자전거 통학은 나오지 않았습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Today, smart robots help people in many surprising places. In some big hospitals, small delivery robots roll quietly down the hallways. They carry clean towels, meals, and medicine from the kitchen or desk straight to the nurses. This helps busy nurses spend more time taking care of sick patients. In libraries, other smart robots can scan shelves at night to find books that are in the wrong spot. They even send a map to the librarian's tablet the next morning. Robots do not replace friendly human helpers, but they are great teammates that make hard jobs easier.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "How robots play soccer games",
+          "How smart robots help people at work",
+          "Why people should stop using tablets",
+          "How to build a hospital kitchen"
+        ],
+        "a": 1,
+        "why": "병원과 도서관에서 스마트 로봇이 사람들의 일을 돕는 방법을 설명하고 있습니다."
+      },
+      {
+        "s": "What do the library robots do at night?",
+        "c": [
+          "They read stories to children.",
+          "They wash the windows.",
+          "They scan shelves for misplaced books.",
+          "They carry meals to nurses."
+        ],
+        "a": 2,
+        "why": "지문에서 'scan shelves at night to find books that are in the wrong spot'라고 했습니다."
+      },
+      {
+        "s": "According to the passage, robots are great ______.",
+        "c": [
+          "teachers",
+          "teammates",
+          "patients",
+          "doctors"
+        ],
+        "a": 1,
+        "why": "마지막 문장에서 'they are great teammates that make hard jobs easier'라고 표현했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "A long time ago in Korea, people did not have phones or the internet to send fast messages. Instead, they built special stone towers called bongsu-dae on the tops of high mountains. When soldiers saw danger near the sea or border, they used fire at night and smoke during the day. Watchers on the next mountain saw the signal and quickly lit their own fire or smoke. In this clever way, news traveled all the way to the king's palace in Seoul in just a few hours. People worked together carefully to keep the country safe.",
+    "qs": [
+      {
+        "s": "What was the main job of bongsu-dae?",
+        "c": [
+          "To cook food for travelers",
+          "To send fast messages about danger",
+          "To store rice for winter",
+          "To watch the stars at night"
+        ],
+        "a": 1,
+        "why": "위험이 있을 때 불과 연기로 빠른 신호를 보내기 위해 봉수대를 세웠습니다."
+      },
+      {
+        "s": "What did soldiers use during the day?",
+        "c": [
+          "Smoke",
+          "Bright lanterns",
+          "Loud drums",
+          "Paper airplanes"
+        ],
+        "a": 0,
+        "why": "지문에서 'they used fire at night and smoke during the day'라고 낮에는 연기를 사용했다고 했습니다."
+      },
+      {
+        "s": "How long did it take for news to reach the palace?",
+        "c": [
+          "Several months",
+          "Just a few hours",
+          "Two whole weeks",
+          "One full year"
+        ],
+        "a": 1,
+        "why": "지문에서 'in just a few hours'라고 걸리는 시간을 명시했습니다."
+      }
+    ]
+  }
+]
