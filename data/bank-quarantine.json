@@ -157,6 +157,18 @@
   "34be425805e0866f": "문맥이 부족해 must, will, could, may가 모두 자연스러움",
   "39d27ea9bab21486": "문맥이 부족해 would, could, might가 모두 자연스러움",
   "fde7d56dcfb31e29": "문맥이 부족해 should, will, could, may가 모두 자연스러움",
-  "550c82c291fd2602": "문장이 고어투이고 부자연스러움"
+  "550c82c291fd2602": "문장이 고어투이고 부자연스러움",
+  "03189a8b6cb1bfd4": "중학생 수준에 부적절하거나 민감한 보기 단어(naked) 포함",
+  "9721be81a6e11700": "중학생 수준에 부적절하거나 민감한 보기 단어(livecam) 포함",
+  "6d9e016caae4b9e3": "중학생 수준에 부적절하거나 민감한 보기 단어(fetish) 포함",
+  "df48903fd016ac89": "officers, languages, objectives 등 3개 이상의 보기가 문맥상 가능함",
+  "0aef29164d5a2f54": "will, may, could, might 등 여러 조동사가 문맥상 모두 가능함",
+  "08685242e5c88c93": "술집(bars) 등 중학생 수준에 부적절한 소재임",
+  "aa8a1a3d3bfd42a6": "총기 사용 등 중학생 수준에 부적절한 소재임",
+  "99c11902996af641": "성적 지향 관련 표현으로 중학생 수준에 민감하거나 부자연스러움",
+  "3d0412a3da4e7e48": "asked to me는 비문임",
+  "a80323c965bd7e14": "should, can, may, might 등 여러 조동사가 문맥상 모두 가능함",
+  "b749b66acdcb83a4": "should, will, would 등 여러 조동사가 문맥상 모두 가능함",
+  "7a0684856d57f647": "wear red dress는 관사 또는 복수형이 빠져 문법이 어색함"
  }
 }
