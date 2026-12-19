@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Jumping rope is a fun and easy hobby you can do almost anywhere. You only need a soft rope and comfortable shoes. Jumping rope helps make your heart strong and gives your legs lots of energy. At first, you can jump slowly and count to ten. Later, you can try fun tricks like jumping on one foot or crossing the rope. Many kids also jump with friends using one long rope.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How to buy expensive running shoes",
+          "Why jumping rope is a fun and healthy hobby",
+          "How to count to ten in English class",
+          "Why long ropes are better than short ropes"
+        ],
+        "a": 1,
+        "why": "첫 문장 'Jumping rope is a fun and easy hobby you can do almost anywhere.'에서 줄넘기가 재미있고 건강에 좋은 취미임을 설명하고 있습니다."
+      },
+      {
+        "s": "How does jumping rope help your body?",
+        "c": [
+          "It makes your hands very cold.",
+          "It helps you fall asleep right away.",
+          "It makes your heart strong and gives your legs energy.",
+          "It makes your shoes last longer."
+        ],
+        "a": 2,
+        "why": "'Jumping rope helps make your heart strong and gives your legs lots of energy.' 문장에 근거가 있습니다."
+      },
+      {
+        "s": "What fun trick is mentioned in the passage?",
+        "c": [
+          "Jumping while holding a book",
+          "Crossing the rope while jumping",
+          "Running backward on a bed",
+          "Sitting down on the grass"
+        ],
+        "a": 1,
+        "why": "'you can try fun tricks like jumping on one foot or crossing the rope.' 문장에 줄을 교차해 뛰는 기술이 언급되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Last Sunday morning, a big rainbow appeared in the sky after a short summer rain. Minji looked out her bedroom window and saw the seven bright colors right over the park. She quickly ran to the living room and called her little brother, Jinu. Together, they stood on the balcony and watched the rainbow slowly fade away. Minji took a photo with Mom's phone so they could remember the pretty sky.",
+    "qs": [
+      {
+        "s": "When did the rainbow appear in the sky?",
+        "c": [
+          "Before a snowstorm at night",
+          "After a short summer rain on Sunday morning",
+          "During lunchtime on Friday",
+          "Early on a windy Monday"
+        ],
+        "a": 1,
+        "why": "첫 문장 'Last Sunday morning, a big rainbow appeared in the sky after a short summer rain.'에 시기와 날씨가 정확히 나와 있습니다."
+      },
+      {
+        "s": "Where did Minji and Jinu stand to watch the rainbow?",
+        "c": [
+          "In the middle of the park",
+          "On the balcony",
+          "Under a big tree",
+          "Inside the kitchen"
+        ],
+        "a": 1,
+        "why": "'Together, they stood on the balcony and watched the rainbow slowly fade away.' 문장에 발코니에 서서 보았다고 나와 있습니다."
+      },
+      {
+        "s": "Why did Minji take a photo of the sky?",
+        "c": [
+          "To send it to her school teacher",
+          "To remember the pretty rainbow later",
+          "To win a photo contest at the park",
+          "To show it to her pet dog"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'Minji took a photo with Mom's phone so they could remember the pretty sky.'에 이유가 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Sam: Look at my new wooden flute, Dana! I bought it at the music shop yesterday.\nDana: Wow, it looks so smooth and shiny! Can you play a song for me?\nSam: I am still learning, so I can only play 'Twinkle, Twinkle, Little Star' right now.\nDana: That is one of my favorite songs! Please play it for me.\nSam: Okay! Listen closely.\nDana: Great job, Sam! You already sound like a real musician.",
+    "qs": [
+      {
+        "s": "Where did Sam buy his wooden flute?",
+        "c": [
+          "At the school library",
+          "At the music shop",
+          "At the toy store near his home",
+          "From Dana's older brother"
+        ],
+        "a": 1,
+        "why": "Sam의 첫 말 'I bought it at the music shop yesterday.'에서 악기점에서 샀음을 알 수 있습니다."
+      },
+      {
+        "s": "What song can Sam play right now?",
+        "c": [
+          "Happy Birthday",
+          "Twinkle, Twinkle, Little Star",
+          "Jingle Bells",
+          "A fast rock song"
+        ],
+        "a": 1,
+        "why": "Sam이 'I can only play Twinkle, Twinkle, Little Star right now.'라고 말했습니다."
+      },
+      {
+        "s": "How did Dana feel after listening to Sam play?",
+        "c": [
+          "She was very impressed and praised him.",
+          "She was bored and walked away.",
+          "She was angry about the loud sound.",
+          "She felt sleepy right away."
+        ],
+        "a": 0,
+        "why": "마지막에 Dana가 'Great job, Sam! You already sound like a real musician.'이라고 칭찬했으므로 감탄했음을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Cities are full of busy buses, trains, and tall apartment buildings. Because so many people live close together, keeping our city clean is everyone's job. Never drop candy wrappers or empty cups on the sidewalk. Instead, carry your trash until you find a recycling bin or a trash can. You can also use a cloth bag when you shop at the market. Small actions from every person help make our city clean and _______.",
+    "qs": [
+      {
+        "s": "What is the main message of the passage?",
+        "c": [
+          "Everyone should help keep our busy city clean.",
+          "Only bus drivers need to pick up trash.",
+          "Tall apartment buildings make cities look messy.",
+          "People should never buy snacks at the market."
+        ],
+        "a": 0,
+        "why": "도시에는 많은 사람들이 함께 살기 때문에 모두의 작은 실천으로 도시를 깨끗하게 지켜야 한다는 내용입니다."
+      },
+      {
+        "s": "What does the writer suggest using when you shop at the market?",
+        "c": [
+          "A plastic box",
+          "A cloth bag",
+          "A paper cup",
+          "A candy wrapper"
+        ],
+        "a": 1,
+        "why": "'You can also use a cloth bag when you shop at the market.' 문장에 장바구니(천 가방)를 쓰라고 권하고 있습니다."
+      },
+      {
+        "s": "Which word best fits in the blank?",
+        "c": [
+          "noisy",
+          "dirty",
+          "healthy",
+          "broken"
+        ],
+        "a": 2,
+        "why": "모두의 작은 실천이 도시를 깨끗하고 건강하게(healthy) 만든다는 긍정적 결론이므로 healthy가 가장 알맞습니다."
+      }
+    ]
+  }
+]
