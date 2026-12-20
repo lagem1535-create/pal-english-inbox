@@ -169,6 +169,22 @@
   "3d0412a3da4e7e48": "asked to me는 비문임",
   "a80323c965bd7e14": "should, can, may, might 등 여러 조동사가 문맥상 모두 가능함",
   "b749b66acdcb83a4": "should, will, would 등 여러 조동사가 문맥상 모두 가능함",
-  "7a0684856d57f647": "wear red dress는 관사 또는 복수형이 빠져 문법이 어색함"
+  "7a0684856d57f647": "wear red dress는 관사 또는 복수형이 빠져 문법이 어색함",
+  "abfbbf383c49229a": "문맥이 부족해 care, return, join이 모두 자연스러움",
+  "cccccc62ba55cad6": "초등 수준에 부적절한 표현임",
+  "22c981c882000a56": "초등 수준에 부적절한 보기 단어가 포함됨",
+  "f441ed7fa494c73e": "문맥이 부족해 can, could, would, will이 모두 자연스러움",
+  "f797df802cd48ae8": "문맥이 부족해 should, could, must가 모두 자연스러움",
+  "86e988de7e6a179a": "문맥이 부족해 would, should, might가 모두 자연스러움",
+  "4dd8106c7abd0206": "문맥이 부족해 must, should, can, will이 모두 자연스러움",
+  "cfc529d02cb1672c": "문맥이 부족해 should, can, might, could가 모두 자연스러움",
+  "a2fa745524b9c71e": "문맥이 부족해 can, should, could가 모두 자연스러움",
+  "16d878cd8d18345c": "문장에 to가 빠져 문법적으로 어색함",
+  "6bebd8c937794a4c": "문맥이 부족해 should, could, can, must가 모두 자연스러움",
+  "acdea3e7224a43c5": "문맥이 부족해 will, would, might, may가 모두 자연스러움",
+  "8b4607110c2eded8": "문맥이 부족해 may, might, must가 모두 자연스러움",
+  "102ea09e2d0a02af": "문맥이 부족해 must, might, may, would가 모두 자연스러움",
+  "d763ce2084c9c785": "문맥이 부족해 Will, Can, Could가 모두 자연스러움",
+  "0894dec53a364e53": "문맥이 부족해 Would, Will, Could, Can이 모두 자연스러움"
  }
 }
