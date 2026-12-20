@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Mixing colors is a fun way to learn about art. Red, yellow, and blue are called the three primary colors. You cannot make them by mixing other colors. However, when you mix two primary colors together, you get a brand new color. For example, red and yellow make bright orange. Blue and yellow make green like fresh grass. Red and blue make pretty purple. You can try this at home with watercolors and a soft brush.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How to buy soft brushes for painting",
+          "Making new colors by mixing primary colors",
+          "Why green is the best color for grass",
+          "How to clean watercolor paint off your hands"
+        ],
+        "a": 1,
+        "why": "빨강, 노랑, 파랑의 삼원색을 섞어 새로운 색을 만드는 방법을 설명하는 글입니다."
+      },
+      {
+        "s": "What color do you get when you mix blue and yellow?",
+        "c": [
+          "Bright orange",
+          "Pretty purple",
+          "Green",
+          "Dark brown"
+        ],
+        "a": 2,
+        "why": "'Blue and yellow make green like fresh grass.' 문장에 파랑과 노랑을 섞으면 초록색이 된다고 나와 있습니다."
+      },
+      {
+        "s": "Which is NOT one of the three primary colors?",
+        "c": [
+          "Red",
+          "Yellow",
+          "Blue",
+          "Orange"
+        ],
+        "a": 3,
+        "why": "'Red, yellow, and blue are called the three primary colors.'라고 되어 있어 주황색(Orange)은 삼원색이 아닙니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Last Saturday, Junho took the subway with his dad to visit the big city for the first time. Everything looked huge and bright. Tall glass buildings reached high into the blue sky, and yellow buses drove down wide streets. At lunchtime, they visited a busy city market and ate warm dumplings together. Before going home, they walked across a pretty bridge over the wide river. Junho loved seeing so many new places in the city.",
+    "qs": [
+      {
+        "s": "How did Junho and his dad travel to the big city?",
+        "c": [
+          "By yellow bus",
+          "By subway",
+          "By bicycle",
+          "On foot"
+        ],
+        "a": 1,
+        "why": "첫 문장 'Last Saturday, Junho took the subway with his dad to visit the big city'에서 지하철을 타고 갔음을 알 수 있습니다."
+      },
+      {
+        "s": "What did Junho and his dad eat for lunch?",
+        "c": [
+          "Cold noodles",
+          "Cheese pizza",
+          "Warm dumplings",
+          "Fresh fruit salad"
+        ],
+        "a": 2,
+        "why": "'At lunchtime, they visited a busy city market and ate warm dumplings together.' 문장에 따뜻한 만두를 먹었다고 나와 있습니다."
+      },
+      {
+        "s": "Where did they walk before going home?",
+        "c": [
+          "Inside a tall glass building",
+          "Around a small school yard",
+          "Across a pretty bridge over the river",
+          "Along a quiet mountain path"
+        ],
+        "a": 2,
+        "why": "'Before going home, they walked across a pretty bridge over the wide river.' 문장에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Hana: Wow, Leo! Look at those bright orange leaves falling from the maple tree.\nLeo: They look so pretty in the autumn sunlight! Let's collect a few flat ones.\nHana: Good idea! Look at this big red leaf I found on the grass.\nLeo: Oh, I love its star shape. What should we do with our leaves?\nHana: We can put them inside a heavy book to press them flat. Then we can make bookmarks for our friends.\nLeo: That sounds like a wonderful nature project!",
+    "qs": [
+      {
+        "s": "What season is it in the conversation?",
+        "c": [
+          "Spring",
+          "Summer",
+          "Autumn",
+          "Winter"
+        ],
+        "a": 2,
+        "why": "Leo의 말 'They look so pretty in the autumn sunlight!'에서 가을임을 알 수 있습니다."
+      },
+      {
+        "s": "What shape is the big red leaf Hana found?",
+        "c": [
+          "A round circle",
+          "A star shape",
+          "A long triangle",
+          "A small square"
+        ],
+        "a": 1,
+        "why": "Leo가 'Oh, I love its star shape.'라고 말했습니다."
+      },
+      {
+        "s": "What will Hana and Leo make with the flat leaves?",
+        "c": [
+          "Paper hats",
+          "Bookmarks for their friends",
+          "Warm scarves",
+          "Toys for their pets"
+        ],
+        "a": 1,
+        "why": "Hana가 'Then we can make bookmarks for our friends.'라고 제안했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Doing simple science experiments at home is a fun way to learn how the world works. You can test if an orange floats or sinks in a bowl of water. First, put an unpeeled orange in the water, and watch it float. Next, peel the orange and try again. Without its thick skin, the orange sinks to the bottom! Asking 'why?' and testing your ideas is the first step to becoming a great _______.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "Why oranges are healthy snacks to eat",
+          "A simple floating experiment you can try at home",
+          "How to peel fruit quickly without a knife",
+          "Why water in a bowl is good for plants"
+        ],
+        "a": 1,
+        "why": "집에서 오렌지로 할 수 있는 간단한 부력(뜨고 가라앉음) 과학 실험을 소개하고 있습니다."
+      },
+      {
+        "s": "What happens to the orange after you peel off its skin?",
+        "c": [
+          "It floats higher on the water.",
+          "It turns completely blue.",
+          "It sinks to the bottom of the bowl.",
+          "It jumps out of the water."
+        ],
+        "a": 2,
+        "why": "'Without its thick skin, the orange sinks to the bottom!' 문장에 껍질을 벗기면 바닥으로 가라앉는다고 나와 있습니다."
+      },
+      {
+        "s": "Which word best fits in the blank?",
+        "c": [
+          "scientist",
+          "baker",
+          "pilot",
+          "singer"
+        ],
+        "a": 0,
+        "why": "'왜?'라고 질문하고 생각을 실험해 보는 것은 훌륭한 과학자(scientist)가 되는 첫걸음이므로 scientist가 가장 알맞습니다."
+      }
+    ]
+  }
+]
