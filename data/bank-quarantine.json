@@ -185,6 +185,16 @@
   "8b4607110c2eded8": "문맥이 부족해 may, might, must가 모두 자연스러움",
   "102ea09e2d0a02af": "문맥이 부족해 must, might, may, would가 모두 자연스러움",
   "d763ce2084c9c785": "문맥이 부족해 Will, Can, Could가 모두 자연스러움",
-  "0894dec53a364e53": "문맥이 부족해 Would, Will, Could, Can이 모두 자연스러움"
+  "0894dec53a364e53": "문맥이 부족해 Would, Will, Could, Can이 모두 자연스러움",
+  "eaac92fbf37304fb": "good, better, best 모두 문맥상 자연스럽게 들어감",
+  "4e92d9b15bde988f": "reports, computers, keywords 등 복수 보기가 모두 문맥상 자연스러움",
+  "f593a31b2e5f9cbd": "총을 쐈다는 뜻의 부자연스럽고 폭력적인 문맥",
+  "af881ea02ecaf510": "문법 오류(going to win에서 to 누락)",
+  "8bf5f71b9a52fb53": "중학생에게 부적절한 보기 단어(virgin) 포함",
+  "174334058b912e7c": "중학생에게 부적절한 보기 단어(babes) 포함",
+  "cb85d6d340434014": "중학생에게 부적절한 보기 단어(fetish) 포함",
+  "a11e561dfcd5ffd8": "plans, models, players 모두 문맥상 가능함",
+  "f7910f004db22f2a": "중학생에게 부적절한 음주 질문 문맥",
+  "141ef4baab16b3c2": "must, could, will, would 모두 문법적·문맥상 가능함"
  }
 }
