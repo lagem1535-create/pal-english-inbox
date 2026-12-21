@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "During hot summer days, many big cities feel much warmer than the quiet countryside nearby. Scientists call this the 'urban heat island' effect. Dark asphalt roads, concrete buildings, and flat black roofs absorb heat from the sun all day long and slowly release it back into the air at night. At the same time, cars and air conditioners produce extra warmth on busy streets. Fortunately, cities have found clever ways to cool down naturally. Planting more street trees creates wide patches of shade over sidewalks, while 'green roofs' covered with grass and small plants keep buildings cooler inside. Some cities also paint flat roofs bright white so they reflect sunlight instead of trapping it. These simple changes help lower summer temperatures and save electricity across crowded neighborhoods.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Why Countryside Towns Have More Traffic",
+          "The Urban Heat Island and How Cities Cool Down",
+          "How to Build Taller Concrete Apartments",
+          "Why Air Conditioners Should Run All Winter"
+        ],
+        "a": 1,
+        "why": "도시 열섬 현상(urban heat island)의 원인과 가로수, 옥상 녹화, 흰색 지붕 같은 해결 방법을 설명하는 글입니다."
+      },
+      {
+        "s": "Why do big cities stay warmer at night?",
+        "c": [
+          "Dark roads and buildings release trapped daytime heat.",
+          "Street trees blow warm wind into the city.",
+          "White roofs absorb extra sunlight after sunset.",
+          "People turn off their air conditioners too early."
+        ],
+        "a": 0,
+        "why": "'Dark asphalt roads, concrete buildings, and flat black roofs absorb heat from the sun all day long and slowly release it back into the air at night.' 문장에 근거가 있습니다."
+      },
+      {
+        "s": "How does painting a flat roof bright white help a building?",
+        "c": [
+          "It helps rain flow faster into the street.",
+          "It reflects sunlight instead of trapping heat.",
+          "It makes the roof strong enough for cars.",
+          "It helps grass grow taller on top of the roof."
+        ],
+        "a": 1,
+        "why": "'Some cities also paint flat roofs bright white so they reflect sunlight instead of trapping it.' 문장에 이유가 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Last spring, my parents and I camped near a quiet mountain lake for the weekend. On Sunday before sunrise, my dad gently woke me up and whispered that we should hike to the small wooden deck overlooking the water. I rubbed my sleepy eyes and complained slightly because the morning air felt chilly. Still, I pulled on my jacket and followed him along the misty trail. When we reached the deck, everything was completely still, and soft orange light was slowly spreading behind the dark pine trees. Moments later, two wild deer stepped quietly down to the shore to drink from the mirror-like lake. I held my breath so I would not break the silence. Watching the mist lift above the water made me forget all about being cold or sleepy. Sometimes the best gifts in nature only appear when we wake up early and stay patient.",
+    "qs": [
+      {
+        "s": "Why did the narrator complain slightly when Dad woke up?",
+        "c": [
+          "The narrator lost a favorite jacket inside the tent.",
+          "The narrator felt sleepy and the morning air was chilly.",
+          "The wooden deck was too far from the lake.",
+          "It was raining heavily outside the tent."
+        ],
+        "a": 1,
+        "why": "'I rubbed my sleepy eyes and complained slightly because the morning air felt chilly.' 문장에 이유가 나와 있습니다."
+      },
+      {
+        "s": "What animals did they see by the shore?",
+        "c": [
+          "Three brown bears",
+          "A flock of white ducks",
+          "Two wild deer",
+          "Several playful squirrels"
+        ],
+        "a": 2,
+        "why": "'two wild deer stepped quietly down to the shore to drink from the mirror-like lake.' 문장에 두 마리의 야생 사슴이 나왔다고 되어 있습니다."
+      },
+      {
+        "s": "What lesson did the narrator learn from the morning hike?",
+        "c": [
+          "Camping near a lake is only fun during hot summers.",
+          "Waking up early and being patient reveals nature's quiet beauty.",
+          "Wild deer always visit wooden decks at noon.",
+          "Dark pine trees block all sunlight in the morning."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'Sometimes the best gifts in nature only appear when we wake up early and stay patient.'에 교훈이 담겨 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Nadia: Hey, Tom! For our science fair project, do you want to test which type of paper towel absorbs water the fastest?\nTom: That sounds super practical! How can we make sure our test is fair?\nNadia: Good question. We should cut every brand's paper towel into the exact same square size, like fifteen by fifteen centimeters.\nTom: Right, and we should pour the exact same amount of water into each shallow tray—maybe fifty milliliters.\nNadia: Exactly! Then we can use a stopwatch on your phone to see how many seconds each square takes to soak up all the water.\nTom: Awesome. Let's repeat the test three times for each brand so our results are really reliable.\nNadia: Deal! I'll bring the measuring cup and trays tomorrow, and you bring the ruler and stopwatch.",
+    "qs": [
+      {
+        "s": "What are Nadia and Tom testing for their science fair project?",
+        "c": [
+          "Which paper towel brand is the cheapest to buy",
+          "Which paper towel absorbs water the fastest",
+          "Which shallow tray holds the most water",
+          "Which ruler measures centimeters accurately"
+        ],
+        "a": 1,
+        "why": "Nadia의 첫 말 'do you want to test which type of paper towel absorbs water the fastest?'에서 실험 주제를 알 수 있습니다."
+      },
+      {
+        "s": "Why will they repeat the test three times for each brand?",
+        "c": [
+          "To make their results more reliable",
+          "To use up all the extra water in the trays",
+          "To practice using the phone camera",
+          "Because their first tray broke yesterday"
+        ],
+        "a": 0,
+        "why": "Tom이 'Let's repeat the test three times for each brand so our results are really reliable.'라고 이유를 말했습니다."
+      },
+      {
+        "s": "What items will Tom bring tomorrow?",
+        "c": [
+          "The measuring cup and shallow trays",
+          "The three brands of paper towels",
+          "The ruler and stopwatch",
+          "A notebook and three pens"
+        ],
+        "a": 2,
+        "why": "마지막 말 'I'll bring the measuring cup and trays tomorrow, and you bring the ruler and stopwatch.'에서 Tom이 자와 초시계를 가져올 것을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "In an age of short videos and quick social media posts, reading a long book might seem old-fashioned to many teenagers. Yet psychologists say that reading a book for twenty minutes a day trains your brain in a way that scrolling cannot. When you scroll through clips, your attention jumps to something new every ten seconds. In contrast, following a full story helps you focus deeply, imagine scenes inside your own head, and understand the feelings of people whose lives are very different from yours. That skill—called empathy—makes us kinder classmates and better listeners in real life. You do not need to finish a giant novel overnight; starting with just one chapter of a mystery, biography, or comic you love can quietly strengthen _______.",
+    "qs": [
+      {
+        "s": "What is the main argument of the passage?",
+        "c": [
+          "Teenagers should delete all video apps from their phones.",
+          "Reading books builds deep focus and empathy unlike fast scrolling.",
+          "Short videos are better for imagining scenes than long stories.",
+          "Only giant novels are worth reading for school."
+        ],
+        "a": 1,
+        "why": "짧은 영상 스크롤링과 달리 책 읽기가 깊은 집중력과 타인의 감정을 이해하는 공감 능력을 길러준다는 내용입니다."
+      },
+      {
+        "s": "According to the passage, how does reading help build empathy?",
+        "c": [
+          "It teaches you to scroll through clips much faster.",
+          "It helps you understand people with very different lives.",
+          "It forces you to finish a long book in one night.",
+          "It replaces talking to classmates in real life."
+        ],
+        "a": 1,
+        "why": "'understand the feelings of people whose lives are very different from yours. That skill—called empathy' 문장에 근거가 있습니다."
+      },
+      {
+        "s": "Which phrase best fits in the blank?",
+        "c": [
+          "your phone battery",
+          "your mind and heart",
+          "your scrolling speed",
+          "your video views"
+        ],
+        "a": 1,
+        "why": "집중력(mind)과 공감 능력(heart)을 조용히 키워준다는 문맥이므로 'your mind and heart'가 가장 알맞습니다."
+      }
+    ]
+  }
+]
