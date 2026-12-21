@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-20T21:38:16.865Z",
- "total": 11856,
- "reviewed": 8446,
- "quarantined": 196,
+ "updatedAt": "2026-12-21T00:24:50.378Z",
+ "total": 11837,
+ "reviewed": 8727,
+ "quarantined": 215,
  "byLevel": {
   "elementary": {
-   "vocab": 1374,
-   "grammar": 1812,
+   "vocab": 1369,
+   "grammar": 1798,
    "reading": 750,
    "listening": 0
   },
@@ -24,20 +24,20 @@
   }
  },
  "byTopic": {
-  "elementary|v-cloze": 1374,
+  "elementary|v-cloze": 1369,
   "elementary|g-be": 113,
   "elementary|g-have": 113,
   "elementary|g-pron": 565,
   "elementary|g-art": 113,
-  "elementary|g-prep": 110,
-  "elementary|g-modal": 57,
-  "elementary|g-do": 106,
+  "elementary|g-prep": 109,
+  "elementary|g-modal": 48,
+  "elementary|g-do": 105,
   "elementary|g-conj": 107,
-  "elementary|g-wh": 106,
-  "elementary|g-tense": 105,
+  "elementary|g-wh": 105,
+  "elementary|g-tense": 104,
   "elementary|g-plural": 105,
   "elementary|g-compare": 105,
-  "elementary|g-pos": 107,
+  "elementary|g-pos": 106,
   "elementary|r-info": 249,
   "elementary|r-dialog": 175,
   "elementary|r-story": 195,
@@ -87,7 +87,7 @@
   "2026-12-17": 2130,
   "2026-12-18": 1580,
   "2026-12-19": 1462,
-  "2026-12-20": 1473,
-  "2026-12-21": 777
+  "2026-12-20": 1463,
+  "2026-12-21": 768
  }
 }

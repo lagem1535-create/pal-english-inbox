@@ -195,6 +195,25 @@
   "cb85d6d340434014": "중학생에게 부적절한 보기 단어(fetish) 포함",
   "a11e561dfcd5ffd8": "plans, models, players 모두 문맥상 가능함",
   "f7910f004db22f2a": "중학생에게 부적절한 음주 질문 문맥",
-  "141ef4baab16b3c2": "must, could, will, would 모두 문법적·문맥상 가능함"
+  "141ef4baab16b3c2": "must, could, will, would 모두 문법적·문맥상 가능함",
+  "4660809988582024": "get away with this에서 with가 빠져 문법적으로 어색함",
+  "c429ba6740d0d610": "문맥이 부족해 movie, story, record가 모두 자연스러움",
+  "76779228e2dc9b3f": "문맥이 부족해 second, main, official이 모두 자연스러움",
+  "495643d724a12a07": "초등 수준에 poker(도박성 카드 게임)는 부적절함",
+  "e8003bc47afc2bd5": "문장 의미가 논리적으로 모순되고 부자연스러움",
+  "efeb9bfb9654c034": "get away with this에서 with가 빠져 문법적으로 어색함",
+  "361da1c0ce22d1a9": "문맥이 부족해 must, will, would, could가 모두 자연스러움",
+  "9f22cad046873248": "문맥이 부족해 must, will, can, would가 모두 자연스러움",
+  "2324eb3cd2fce813": "문맥이 부족해 will, could, should가 모두 자연스러움",
+  "09db9f2cbd7ab8d6": "문맥이 부족해 can, may, must가 모두 자연스러움",
+  "72d37be750c1b020": "get away with this에서 with가 빠져 문법적으로 어색함",
+  "b07b7127c7b5e0ce": "get away with this에서 with가 빠져 문법적으로 어색함",
+  "45e7b8e26967846e": "문맥이 부족해 could, would, will, may가 모두 자연스러움",
+  "723695893b1acb3e": "문맥이 부족해 will, might, can, would가 모두 자연스러움",
+  "045d0854ffc46601": "문맥이 부족해 Will, Would, Could가 모두 자연스러움",
+  "3e760656b7a83f43": "문맥이 부족해 must, can, might, should가 모두 자연스러움",
+  "b9e040885598d305": "문맥이 부족해 should, could, will이 모두 자연스러움",
+  "83357cf1643d23de": "초등 수준에 poker(도박성 카드 게임)는 부적절함",
+  "bd9e023d63f97220": "초등 수준에 poker(도박성 카드 게임)는 부적절함"
  }
 }
