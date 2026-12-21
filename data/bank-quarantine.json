@@ -214,6 +214,21 @@
   "3e760656b7a83f43": "문맥이 부족해 must, can, might, should가 모두 자연스러움",
   "b9e040885598d305": "문맥이 부족해 should, could, will이 모두 자연스러움",
   "83357cf1643d23de": "초등 수준에 poker(도박성 카드 게임)는 부적절함",
-  "bd9e023d63f97220": "초등 수준에 poker(도박성 카드 게임)는 부적절함"
+  "bd9e023d63f97220": "초등 수준에 poker(도박성 카드 게임)는 부적절함",
+  "dead78c5cd3df005": "good, better, best 모두 문맥상 자연스럽게 들어감",
+  "448e4851f9b55e8b": "중학생에게 부적절한 보기 단어(sexual) 포함",
+  "d48e0e394f6e7599": "살해 언급 등 폭력적 문맥이며 boys, guys 복수 정답 가능",
+  "ce6873f7d5bb9f08": "중학생에게 부적절한 보기 단어(naked) 포함",
+  "b70451dfff4f2987": "중학생 어휘 문제에 부적절한 보기 단어(lesbian) 포함",
+  "353db98525e4ee57": "중학생에게 부적절한 보기 단어(virgin) 포함",
+  "36e49b90a8275e9c": "중학생 수준에 민감할 수 있는 임신 소재",
+  "0ef47cfccda42c34": "의문문 물음표 누락 및 문맥이 부자연스러움",
+  "5cba3da3a7ccac89": "eating, drinking, sharing 모두 문맥상 자연스러움",
+  "f68fcaae986b7589": "반려동물 살해 언급으로 불쾌·폭력적 문맥",
+  "6e56d7ac2e76bef9": "중학생 어휘 문제에 부적절한 보기 단어(lesbians) 포함",
+  "7873427abfae7272": "can, might, would, must 모두 문법적·문맥상 가능함",
+  "a7d4a3d6fae4a8a6": "will, must, could, may 모두 문법적·문맥상 가능함",
+  "779949acb958f795": "where, how, why 모두 문맥상 자연스러움",
+  "9588d924e098eb4d": "good, better, best 모두 문맥상 자연스럽게 들어감"
  }
 }
