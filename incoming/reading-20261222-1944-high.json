@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Conventional urban planning treated rainwater as a nuisance to be erased from city streets as rapidly as possible. Smooth asphalt roads, vast concrete plazas, and buried concrete pipes were engineered to funnel downpours straight into nearby rivers before puddles could inconvenience drivers or pedestrians. Yet as extreme storms grow more frequent and intense, this drainage-first model increasingly defeats itself. Sealed surfaces prevent water from soaking naturally into the soil, sending sudden, overwhelming surges into aging storm sewers and triggering destructive flash floods in low-lying neighborhoods. Even cities with expensive concrete channels find that each heavier rainfall pushes their buried systems past capacity. In response, several municipal governments have adopted the concept of the 'sponge city.' Rather than fighting water with thicker concrete walls, sponge cities weave absorbent features directly into the urban fabric: permeable sidewalks that let rain filter through layered gravel beds, sunken rain gardens along busy boulevards, rooftop planters that capture initial bursts, and restored riverside wetlands that absorb overflow safely. Beyond lowering peak flood volume, these green corridors recharge depleted groundwater reserves and release cool moisture through evaporation during summer heatwaves, measurably moderating the urban heat island effect. Still, transforming dense, established districts is rarely effortless or quick. Fragmented property lines, tangled underground utility cables, historic preservation rules, and tight municipal budgets often force engineers to retrofit one block, parking lot, or schoolyard at a time rather than redesigning an entire watershed overnight. Consequently, urban planners emphasize that long-term climate resilience depends less on a single monumental dam than on thousands of modest, interconnected sites working silently together whenever the sky opens.",
+    "qs": [
+      {
+        "s": "Which of the following is the best title for the passage?",
+        "c": [
+          "Why Underground Utility Cables Fail During Heatwaves",
+          "From Sealed Drainage to Absorbent Cities: Managing Urban Rain",
+          "Building Taller Concrete Dams to Replace City Parks",
+          "How Asphalt Roads Reduce Groundwater Evaporation"
+        ],
+        "a": 1,
+        "why": "빗물을 빠르게 흘려보내는 기존 콘크리트 배수 중심 설계의 한계와, 물을 흡수·순환시키는 '스펀지 도시' 설계로의 전환을 설명합니다."
+      },
+      {
+        "s": "Which statement does NOT match the contents of the passage?",
+        "c": [
+          "Sealed urban surfaces can worsen flash floods in low-lying areas.",
+          "Permeable sidewalks allow rainwater to filter through gravel beds.",
+          "Green corridors can help cool cities during summer heatwaves.",
+          "Established districts can easily redesign entire watersheds overnight."
+        ],
+        "a": 3,
+        "why": "본문은 부지 경계·지하 매설물·예산 때문에 'rather than redesigning an entire watershed overnight'라며 한 블록씩 단계적으로 개보수해야 한다고 말하므로 4번이 일치하지 않습니다."
+      },
+      {
+        "s": "In the context of the passage, the phrase 'defeats itself' is closest in meaning to:",
+        "c": [
+          "achieves the opposite of its intended purpose",
+          "reduces construction costs over several decades",
+          "operates silently beneath crowded intersections",
+          "eliminates the need for municipal maintenance"
+        ],
+        "a": 0,
+        "why": "홍수를 막고자 만든 배수 우선 모델이 오히려 돌발 홍수를 악화시키므로 '의도한 목적과 정반대 결과를 낳다'라는 뜻입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "Every April for seven consecutive years, coastal ecologist Dr. Nari Kim set up her tripod and spotting scope along the same curved edge of a tidal mudflat. Her seasonal assignment looked deceptively simple on paper: count the migrating shorebirds stopping there to refuel between winter grounds in the southern hemisphere and brief nesting sites in the far north. For most of those seasons, the rhythm felt remarkably dependable. When the tide pulled back, tiny crabs and buried worms surfaced across the glistening expanse, and dense flocks fanned out along the waterline with choreographed precision, probing the silt for hours before resting on higher sandbars. This spring, however, the morning flats felt eerily quiet. Only half the usual number of birds arrived, and those that landed paced restlessly across the exposed ground before lifting back into the cold wind without feeding much. Curious and mildly alarmed, Kim downloaded the county's river-flow logs and walked two kilometers upstream along the embankment. There, a newly installed temporary barrier near a bridge repair site had slightly shifted where fine river silt settled after the last heavy spring storm. The mudflat itself still looked broad, empty, and healthy from the coastal road, yet its soft upper layer had grown noticeably firmer and slightly sandier—just enough to reduce the tiny buried invertebrates the shorebirds depended on during their exhausted stopover. Standing beside the water as the remaining flock circled northward, Kim realized that ecological stability rarely collapses in dramatic, headline-grabbing spectacles. More often, it hinges on subtle shifts in timing, flow, and soil texture that go entirely unnoticed by human observers until a weary traveler arrives on schedule and finds the table empty.",
+    "qs": [
+      {
+        "s": "What can be inferred as the primary lesson Dr. Kim learned this spring?",
+        "c": [
+          "Migratory birds prefer nesting directly beside concrete bridges.",
+          "Even small, unnoticed habitat shifts can disrupt distant ecological links.",
+          "Spotting scopes are unreliable tools for counting coastal wildlife.",
+          "River silt barriers always increase the population of buried worms."
+        ],
+        "a": 1,
+        "why": "다리 보수 공사의 임시 구조물로 인한 작은 퇴적물 변화가 갯벌 먹이를 줄여 철새의 이동에 영향을 주었다는 점에서, 미세하고 눈에 띄지 않는 변화가 생태적 연결을 흔들 수 있음을 깨달았습니다."
+      },
+      {
+        "s": "Why did fewer shorebirds stay on the mudflat compared with previous Aprils?",
+        "c": [
+          "A severe winter freeze sealed the ocean surface in April.",
+          "The mudflat had become firmer and sandier, reducing available food.",
+          "Heavy tourist traffic permanently closed the viewing trail.",
+          "Local fishers removed all the spotting scopes from the shore."
+        ],
+        "a": 1,
+        "why": "'its soft upper layer had grown noticeably firmer and slightly sandier—just enough to reduce the tiny buried invertebrates the shorebirds depended on'에 원인이 명확히 제시되어 있습니다."
+      },
+      {
+        "s": "Which choice best explains the meaning of 'finds the table empty' in the last sentence?",
+        "c": [
+          "discovers that the tide is too low to swim",
+          "encounters a lack of expected food upon arrival",
+          "cannot locate the bridge repair site upstream",
+          "realizes that winter grounds are warmer than before"
+        ],
+        "a": 1,
+        "why": "지친 철새가 중간 기착지인 갯벌에 제때 도착했으나 먹이(무척추동물)가 부족한 상황을 '식탁이 비어 있다'고 비유한 것입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Minji: Looking closely at the scatter plot from yesterday's enzyme reaction trial, four of our five runs line up cleanly along the expected curve. Only Trial 3 sits way below the trend line. Should we drop it before writing up the final lab report?\nTaeho: Hold on—did we record anything unusual in the bench notebook during Trial 3? A bumped flask, a late stopwatch click, a contaminated pipette tip, or a loose cable?\nMinji: I checked both pages twice just to be certain. The procedure log is spotless, and the digital temperature probe stayed within a tenth of a degree of our target throughout the entire run.\nTaeho: Then deleting it just to make the graph look tidy would be a serious mistake. An outlier without a documented error might actually be the most honest clue we have.\nMinji: I understand that in theory, but our teaching assistant will notice the sudden drop in the R-squared value immediately, and we might lose points on statistical fit.\nTaeho: Better to explain a real anomaly than quietly hide it. What if the spectrophotometer lamp drifted briefly after warming up for two hours, or our substrate stock wasn't mixed evenly by the third tube? If we omit Trial 3 silently, we risk turning a testable scientific question into ________.\nMinji: That's a fair point. Let's inspect the instrument calibration log from yesterday, run two fresh replicates under the exact same conditions, and include all original points in the report whether or not the dip repeats.\nTaeho: Agreed. A credible conclusion doesn't come from forcing raw data to agree with our expectations; it comes from showing exactly what happened and testing why.",
+    "qs": [
+      {
+        "s": "Which phrase best fills in the blank?",
+        "c": [
+          "a perfected calibration curve",
+          "a disguised assumption",
+          "an automated measurement",
+          "a reusable flask label"
+        ],
+        "a": 1,
+        "why": "원인이 밝혀지지 않은 이상치(Trial 3)를 조용히 삭제하면 검증 가능한 과학적 질문이 '숨겨진 가정(근거 없는 편향)'으로 변질된다는 문맥입니다."
+      },
+      {
+        "s": "Why does Taeho oppose removing Trial 3 from the lab report?",
+        "c": [
+          "Deleting it violates the lab's rule on ink color.",
+          "There is no documented procedural error explaining the outlier.",
+          "Trial 3 produced the highest reading among all five runs.",
+          "The teaching assistant specifically asked them to keep only one run."
+        ],
+        "a": 1,
+        "why": "기록된 실험 오류가 없으므로('without a documented error') 그래프를 깔끔하게 보이려고 빼는 것은 잘못이라고 태호가 반대합니다."
+      },
+      {
+        "s": "What do Minji and Taeho decide to do next?",
+        "c": [
+          "Rewrite the notebook to hide the temperature probe reading.",
+          "Check the calibration log, run two replicates, and report all original data.",
+          "Cancel the experiment and choose a different textbook chapter.",
+          "Submit only the four runs that matched the expected curve."
+        ],
+        "a": 1,
+        "why": "민지가 제안하고 태호가 동의한 내용('inspect the instrument calibration log from yesterday, run two fresh replicates... and include all original points')이 그대로 맞습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Supporters of rapid digital reading often point out that today's learners process far more words per week than previous generations ever did. From breaking news alerts and forum threads to hyperlinked essays, information arrives continuously and can be skimmed in a matter of seconds. Yet equating raw word volume with genuine comprehension overlooks a quiet cognitive trade-off that deserves closer attention. (1) Deep, linear reading—staying patiently with a single sustained argument across multiple pages without jumping outward—asks the brain to hold earlier premises in working memory, weigh subtle qualifications, and test whether a conclusion actually follows from the evidence offered. (2) Every embedded hyperlink, banner notification, or sudden layout shift offers an effortless exit ramp that interrupts that fragile mental scaffolding before it settles into long-term understanding. (3) Over time, readers trained primarily on brisk scanning may become remarkably agile at locating isolated facts, comparing headlines, or summarizing surface points, while growing noticeably less patient with dense prose that unfolds slowly or resists immediate bullet-point summary. (4) Rather, it suggests that reading speed and analytical depth rely on distinctly different habits of sustained attention. In classrooms, libraries, and workplaces alike, those quieter habits of sustained reading must be practiced deliberately with uninterrupted time rather than simply assumed to develop automatically alongside faster digital tools. When a society celebrates efficiency of intake above durability of thought, it risks producing fluent skimmers who can retrieve almost anything on demand yet struggle to dwell long enough inside a difficult idea to examine, challenge, and truly make it their own.",
+    "qs": [
+      {
+        "s": "Which of the following best summarizes the main argument of the passage?",
+        "c": [
+          "Printed books are scientifically superior because paper improves eyesight.",
+          "Frequent skimming boosts word volume but may weaken deep analytical reading.",
+          "Hyperlinks help learners remember long arguments with less effort.",
+          "Modern readers encounter fewer words per week than earlier generations."
+        ],
+        "a": 1,
+        "why": "디지털 환경의 빠른 훑어보기(skimming)는 정보 섭취량을 늘릴지 몰라도, 지속적인 논증을 따라가는 깊은 분석적 독해 습관을 약화시킬 수 있다는 주장입니다."
+      },
+      {
+        "s": "Where would the following sentence best fit? \"That shift does not mean printed books possess magic or that digital texts lack value.\"",
+        "c": [
+          "(1)",
+          "(2)",
+          "(3)",
+          "(4)"
+        ],
+        "a": 3,
+        "why": "'That shift'는 바로 앞 문장의 변화를 가리키며, 뒤 문장 'Rather, it suggests that...'과 자연스럽게 대조·연결되므로 (4) 위치가 가장 적절합니다."
+      },
+      {
+        "s": "In the passage, what does the author imply about 'fluent skimmers'?",
+        "c": [
+          "They cannot use search engines to find basic facts.",
+          "They find facts quickly but may struggle to internalize complex ideas.",
+          "They prefer reading slow essays without any hyperlinks.",
+          "They always read printed books faster than digital articles."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'who can retrieve almost anything on demand yet struggle to dwell long enough inside a difficult idea to examine, challenge, and truly make it their own.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
