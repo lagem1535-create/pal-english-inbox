@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "In many crowded cities, finding a safe place to park a bicycle is becoming harder than riding one. Sidewalks filled with parked bikes can block pedestrians and make busy streets look messy. To solve this problem, some cities have started building underground bicycle parking garages. Instead of walking down stairs with a heavy bike, a rider places the front wheel into a small slot at street level. A computer system then checks the rider's card and lowers the bicycle smoothly beneath the ground, where it stays dry and safe from theft. When the owner returns, the machine brings the bike back up in less than twenty seconds. By saving surface space for trees and wide walkways, these automated garages encourage more commuters to choose bicycles over cars.",
+    "qs": [
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "Why bicycles should be banned on city sidewalks",
+          "How automated underground garages solve bike parking problems",
+          "The history of subway stations in crowded cities",
+          "Ways to repair broken bicycle wheels at home"
+        ],
+        "a": 1,
+        "why": "좁은 보도 공간을 차지하는 자전거 주차 문제를 해결하기 위해 도입된 자동화 지하 자전거 주차장의 작동 방식과 장점을 설명합니다."
+      },
+      {
+        "s": "According to the passage, how long does it take to retrieve a parked bike?",
+        "c": [
+          "About five minutes",
+          "Exactly one minute",
+          "Less than twenty seconds",
+          "Half an hour"
+        ],
+        "a": 2,
+        "why": "'the machine brings the bike back up in less than twenty seconds.'에 20초 미만으로 걸린다고 나와 있습니다."
+      },
+      {
+        "s": "What can be inferred about the benefit of these garages for non-riders?",
+        "c": [
+          "They get free bicycles to ride on weekends.",
+          "They gain wider, clearer sidewalks and more space for trees.",
+          "They can park their cars underground for free.",
+          "They do not need to wait at traffic lights anymore."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'saving surface space for trees and wide walkways'와 보도를 막던 자전거가 줄어드는 점을 통해 유추할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Last Saturday, Sorah hiked along a narrow trail beside a clear mountain stream with her father. After walking for nearly an hour, she stopped on a wooden footbridge and pointed down at the water. Near a bend in the stream, several smooth stones and fallen branches were piled together, forming a tiny natural wall. Behind it, the water slowed down into a quiet, shallow pool where small silver fish swam calmly. Sorah wondered if another hiker had built the wall for fun. Her father shook his head and smiled. He explained that heavy rain often washes twigs and pebbles downstream until they catch on a larger rock. Instead of hurting the stream, this natural barrier slows rushing water during storms and gives young fish a safe place to rest and feed. Sorah watched the pool quietly, realizing nature often builds its own shelters.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Cleaning Up Litter in the Woods",
+          "A Lost Trail in the Mountains",
+          "Nature's Shelter in a Mountain Stream",
+          "Building a Wooden Bridge Together"
+        ],
+        "a": 2,
+        "why": "나뭇가지와 돌이 자연스럽게 모여 만든 작은 둑이 물살을 늦추고 어린 물고기에게 쉼터를 준다는 이야기입니다."
+      },
+      {
+        "s": "How was the tiny wall in the stream actually formed?",
+        "c": [
+          "Park workers built it with cement.",
+          "Hikers stacked stones for a photo contest.",
+          "Heavy rain washed twigs and pebbles against a larger rock.",
+          "Beavers cut down trees beside the footbridge."
+        ],
+        "a": 2,
+        "why": "아버지가 'heavy rain often washes twigs and pebbles downstream until they catch on a larger rock.'라고 설명합니다."
+      },
+      {
+        "s": "Why is the natural barrier helpful for young fish?",
+        "c": [
+          "It keeps the water warm during snowy winters.",
+          "It creates a calm pool where they can rest and feed safely.",
+          "It blocks sunlight completely from entering the stream.",
+          "It pushes the fish quickly toward the ocean."
+        ],
+        "a": 1,
+        "why": "'slows rushing water during storms and gives young fish a safe place to rest and feed.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Doyun: Yejin, our science demonstration is tomorrow morning. Should we put the ice cubes out now to test our timing?\nYejin: Good idea. Here are two identical ice cubes. I'll place one on the wooden cutting board and the other on the aluminum tray.\nDoyun: Wait—why did you choose aluminum? Wouldn't the wood feel warmer to the touch?\nYejin: That's the surprising part! Both surfaces are actually at the same room temperature. Let's watch them for two minutes.\nDoyun: No way! The ice on the metal tray is already surrounded by a big puddle, while the cube on the wood has barely melted.\nYejin: Right. Metal conducts heat from the room into the ice much faster than wood does. That's also why metal feels colder against your fingers.\nDoyun: That will definitely surprise our classmates tomorrow.",
+    "qs": [
+      {
+        "s": "What are Doyun and Yejin preparing for?",
+        "c": [
+          "A cooking contest using aluminum trays",
+          "A science demonstration on heat transfer",
+          "A school art show about winter weather",
+          "A cleaning day in the school kitchen"
+        ],
+        "a": 1,
+        "why": "나무 도마와 알루미늄 쟁반 위에서 얼음이 녹는 속도를 비교하며 열전도 원리를 보여주는 과학 발표를 준비 중입니다."
+      },
+      {
+        "s": "Which statement is TRUE about the wooden board and the metal tray before the ice is placed?",
+        "c": [
+          "The wooden board was kept in an oven.",
+          "The metal tray was taken straight from a freezer.",
+          "Both surfaces were at the same room temperature.",
+          "The metal tray was covered with hot water."
+        ],
+        "a": 2,
+        "why": "예진이 'Both surfaces are actually at the same room temperature.'라고 말합니다."
+      },
+      {
+        "s": "Why does the ice cube melt faster on the aluminum tray?",
+        "c": [
+          "Aluminum transfers heat into the ice much faster than wood.",
+          "Aluminum stops air from touching the ice cube.",
+          "Wood freezes the water around the ice cube.",
+          "The ice cube on the aluminum tray was much smaller."
+        ],
+        "a": 0,
+        "why": "'Metal conducts heat from the room into the ice much faster than wood does.'가 직접적인 이유입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Many students feel that once they finish a book, there is no reason to open it again. After all, they already know how the story ends. However, rereading a favorite book a few years later can feel like visiting an old town with new eyes. While the sentences printed on the pages never change, the reader certainly does. When you were younger, you might have laughed only at the funny scenes or rooted for the fastest hero. Years later, new experiences at school and with friends allow you to notice quiet details, hidden feelings, and difficult choices that you previously skipped. Rereading also reduces the rush to reach the final chapter, so you can appreciate the author's careful wording. A truly good book is not something you finish once; it grows alongside you.",
+    "qs": [
+      {
+        "s": "What is the author's main claim?",
+        "c": [
+          "Students should only read short stories they already know.",
+          "Rereading a favorite book years later offers fresh insights.",
+          "Good authors always write surprising endings.",
+          "Reading faster helps you remember more details."
+        ],
+        "a": 1,
+        "why": "좋아하는 책을 몇 년 뒤에 다시 읽으면 독자의 성장 덕분에 새로운 의미와 세부 내용을 발견할 수 있다는 주장입니다."
+      },
+      {
+        "s": "What allows readers to notice hidden feelings when they reread a book?",
+        "c": [
+          "Publishers change the words in older books.",
+          "New life experiences change how they understand the story.",
+          "Friends tell them the ending before they start.",
+          "They read only the final chapter slowly."
+        ],
+        "a": 1,
+        "why": "'new experiences at school and with friends allow you to notice quiet details, hidden feelings, and difficult choices'에 근거가 있습니다."
+      },
+      {
+        "s": "According to the passage, why does rereading help readers appreciate an author's wording?",
+        "c": [
+          "They already know the ending, so they feel less rushed.",
+          "They read the book aloud to a teacher.",
+          "They write a book report on every single page.",
+          "They skip every dialogue scene in the story."
+        ],
+        "a": 0,
+        "why": "'Rereading also reduces the rush to reach the final chapter, so you can appreciate the author's careful wording.'에 나와 있습니다."
+      }
+    ]
+  }
+]
