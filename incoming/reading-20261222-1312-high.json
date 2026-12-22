@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Standardized assessments excel at measuring rapid recall under timed conditions, yet they rarely capture intellectual curiosity or collaborative resilience. When curricula narrow exclusively toward testable formulas, students often become risk-averse tacticians hesitant to pursue open-ended questions. Incorporating authentic research portfolios alongside exams rewards deeper synthesis and teaches learners to wrestle productively with ambiguity.",
+    "qs": [
+      {
+        "s": "Why does the author suggest pairing exams with research portfolios?",
+        "c": [
+          "To eliminate all grading standards from high schools",
+          "To reward deeper synthesis and handling of open-ended ambiguity",
+          "To shorten the time students spend studying mathematics",
+          "To help schools reduce textbook printing costs"
+        ],
+        "a": 1,
+        "why": "'rewards deeper synthesis and teaches learners to wrestle productively with ambiguity'가 이유입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Generational misunderstandings inside families frequently stem not from indifference, but from divergent definitions of care. Older relatives raised during periods of economic scarcity often express affection through practical vigilance—urging financial caution, stable careers, or extra warm coats. Younger members may crave emotional validation over tactical advice. Translating each side's underlying concern softens friction without forcing identical perspectives.",
+    "qs": [
+      {
+        "s": "What is the main source of generational friction identified in the passage?",
+        "c": [
+          "Complete lack of affection among family members",
+          "Different ways of expressing and defining care",
+          "Disagreements over international sports rules",
+          "Refusal to share household appliances"
+        ],
+        "a": 1,
+        "why": "'stem not from indifference, but from divergent definitions of care'라고 핵심 원인을 짚었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Sustaining close friendships across adulthood requires shifting from convenience to intentionality. In school, shared bells and hallways manufacture daily proximity effortlessly; later, diverging careers and obligations quietly erode casual contact. Relationships that endure rarely rely on grand reunions alone. Instead, small unglamorous gestures—remembering an interview date, sending a brief check-in—keep mutual trust resilient over decades.",
+    "qs": [
+      {
+        "s": "Why do adult friendships require more intentional effort than school friendships?",
+        "c": [
+          "Adults lose the ability to enjoy conversations.",
+          "Daily proximity is no longer built automatically into schedules.",
+          "Grand reunions are legally prohibited in most cities.",
+          "Shared hobbies disappear completely after graduation."
+        ],
+        "a": 1,
+        "why": "학교에서는 일과표가 자연스러운 만남을 만들지만 성인이 되면 의도적인 노력이 필요하다고 설명합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Modern hustle culture often pressures people to monetize every enjoyable pastime, turning weekend baking or casual illustration into side businesses obsessed with metrics. Yet treating hobbies strictly as productivity engines quietly strips away their restorative power. Protecting a few pursuits practiced purely for play—with zero obligation to impress an audience—preserves psychological breathing room and genuine creative joy.",
+    "qs": [
+      {
+        "s": "What negative effect of monetizing hobbies does the author highlight?",
+        "c": [
+          "It makes baking ingredients impossible to purchase.",
+          "It removes the restorative joy and freedom of doing something purely for play.",
+          "It guarantees immediate financial loss for every participant.",
+          "It prevents artists from owning digital tablets."
+        ],
+        "a": 1,
+        "why": "'treating hobbies strictly as productivity engines quietly strips away their restorative power.'가 핵심 비판입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Urban heat islands occur when dense asphalt roads, concrete facades, and waste heat from air conditioners trap thermal energy inside metropolitan centers. During prolonged summer heatwaves, downtown neighborhoods frequently remain several degrees warmer than surrounding rural valleys even long after sunset. Expanding reflective cool roofs and leafy tree canopies mitigates nighttime heat stress substantially.",
+    "qs": [
+      {
+        "s": "Why do downtown areas stay warmer than rural areas after sunset during heatwaves?",
+        "c": [
+          "Rural valleys lack any exposure to afternoon sunlight.",
+          "Asphalt, concrete, and waste heat trap thermal energy in city centers.",
+          "Cool roofs absorb more heat than dark pavement.",
+          "Wind speeds double inside concrete alleys."
+        ],
+        "a": 1,
+        "why": "아스팔트, 콘크리트, 에어컨 폐열이 열에너지를 가두기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Gallery Curatorial Note: 'Negative Space in Contemporary Ink.' Rather than treating blank paper as unfinished emptiness, participating artists employ unpainted margins as active structural elements that pace the viewer's gaze. Visitors are encouraged to step slowly between scrolls, observing how restraint and deliberate silence amplify the emotional weight of a single brush stroke.",
+    "qs": [
+      {
+        "s": "How do the exhibited artists treat blank paper in their works?",
+        "c": [
+          "As wasted material to be trimmed away later",
+          "As an active element that guides viewing and amplifies each stroke",
+          "As a sign of incomplete sketching due to limited ink",
+          "As a surface intended only for written signatures"
+        ],
+        "a": 1,
+        "why": "빈 여백을 관람객의 시선을 조절하고 붓질의 감정적 무게를 키우는 능동적 구조 요소로 활용합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "The '15-minute city' concept envisions urban neighborhoods where residents can satisfy daily needs—groceries, primary healthcare, schooling, and green leisure—within a brief walk or bicycle ride from home. Proponents argue that decentralizing everyday amenities eases commuter congestion, lowers transport emissions, and revitalizes small neighborhood storefronts left vulnerable by sprawling car-centric suburbs.",
+    "qs": [
+      {
+        "s": "What is a core goal of the '15-minute city' concept?",
+        "c": [
+          "Replacing every neighborhood park with parking garages",
+          "Enabling residents to reach daily essentials within a short walk or bike ride",
+          "Restricting all citizens to driving no faster than 15 mph on highways",
+          "Concentrating all schools and clinics inside one central tower"
+        ],
+        "a": 1,
+        "why": "집에서 도보나 자전거 15분 내에 일상 필수 시설에 접근할 수 있도록 분산 배치하는 개념입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Beneath healthy forest floors lies an intricate underground web of fungal threads called mycorrhizal networks. Linking the roots of neighboring trees—even across distinct species—these microscopic filaments exchange water, phosphorus, and nitrogen in return for photosynthetic sugars produced high in the sunlit canopy. Ecological studies show forests often function less as isolated competitors than as interdependent communities.",
+    "qs": [
+      {
+        "s": "What do trees provide to fungi inside mycorrhizal networks?",
+        "c": [
+          "Photosynthetic sugars",
+          "Fallen wooden branches",
+          "Cold rainwater droplets",
+          "Mineral salt crystals"
+        ],
+        "a": 0,
+        "why": "수분·인·질소를 받는 대가로 나무가 광합성으로 만든 당(photosynthetic sugars)을 제공합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Double-blind clinical trials guard against two subtle distortions that compromise human research: participant expectation and investigator bias. When neither volunteers nor administering doctors know who receives the active compound versus an inert placebo, unconscious cues cannot skew symptom reporting or data interpretation. Rigorous blinding ensures observed improvements genuinely reflect biological efficacy rather than hopeful guesswork.",
+    "qs": [
+      {
+        "s": "Why are neither doctors nor participants told who receives the placebo in double-blind trials?",
+        "c": [
+          "To lower manufacturing costs of laboratory syringes",
+          "To prevent expectations and unconscious bias from distorting results",
+          "To shorten the duration of medical schooling",
+          "To allow patients to choose their own dosage daily"
+        ],
+        "a": 1,
+        "why": "피험자의 기대와 연구자의 무의식적 편향이 결과 해석을 왜곡하지 않도록 막기 위해서입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Deep reading demands cognitive endurance that fragmented screen skimming quietly erodes. When readers dart rapidly between hyperlinks, alerts, and summary snippets, working memory grows accustomed to novelty over sustained argument. Reclaiming thirty uninterrupted minutes daily with a long-form book rebuilds mental patience, allowing complex nuance and unfamiliar perspectives to settle deeply rather than glance off the surface.",
+    "qs": [
+      {
+        "s": "What cognitive effect does frequent screen skimming have according to the passage?",
+        "c": [
+          "It strengthens memory for complex multi-chapter arguments.",
+          "It conditions the mind to favor quick novelty over sustained reading.",
+          "It doubles reading comprehension on long-form novels.",
+          "It eliminates the need for uninterrupted quiet time."
+        ],
+        "a": 1,
+        "why": "'working memory grows accustomed to novelty over sustained argument.'라고 지적합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "The sunk cost fallacy traps individuals into throwing additional time, money, or effort after failing projects simply because past investments cannot be recovered. Rational decision-making treats prior spending as unchangeable history and evaluates choices strictly by expected future costs versus benefits. Abandoning a stagnant venture early often signals disciplined judgment rather than personal defeat.",
+    "qs": [
+      {
+        "s": "How should a rational decision-maker evaluate a struggling project?",
+        "c": [
+          "By doubling investment solely to justify past spending",
+          "By weighing expected future costs against future benefits",
+          "By ignoring future risks until funds run completely dry",
+          "By blaming past advisors for every mistake"
+        ],
+        "a": 1,
+        "why": "'evaluates choices strictly by expected future costs versus benefits.'라고 제시했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Coordinator: Thank you for offering to donate winter blankets, though we actually have a full storage room already.\nVolunteer: Oh, I assumed blankets were always the top priority.\nCoordinator: Right now, dry socks and transit cards help far more. Asking communities what they genuinely need prevents well-meaning aid from becoming wasted clutter.",
+    "qs": [
+      {
+        "s": "What lesson does the coordinator emphasize about effective aid?",
+        "c": [
+          "Blankets should never be accepted by shelters.",
+          "Checking actual community needs prevents well-intentioned aid from going to waste.",
+          "Volunteers should donate without speaking to coordinators.",
+          "Storage rooms should stay completely empty during winter."
+        ],
+        "a": 1,
+        "why": "지역사회가 실제로 무엇을 필요로 하는지 먼저 확인해야 선의의 기부가 낭비되지 않는다는 점입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "The history of innovation often rewards incremental synthesis more than sudden lone genius. When inventors combine existing tools—pairing portable batteries with efficient light-emitting diodes or pairing wireless radios with compact sensors—entirely new capabilities emerge. Breakthroughs frequently appear miraculous in hindsight precisely because the gradual layers of prior engineering fade quietly into the background.",
+    "qs": [
+      {
+        "s": "What does the passage suggest often drives major technological breakthroughs?",
+        "c": [
+          "Complete rejection of all earlier engineering",
+          "Gradual combination of existing tools into new capabilities",
+          "Accidental discoveries made without any prior tools",
+          "Strict secrecy preventing scientists from reading past work"
+        ],
+        "a": 1,
+        "why": "기존 기술과 도구를 점진적으로 결합·종합하는 과정이 새로운 혁신을 낳는다고 설명합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Migratory birds navigating thousands of kilometers at night rely not on a single compass, but on redundant sensory cues. Depending on visibility and latitude, birds integrate star patterns, polarized twilight cues, familiar coastal landmarks, and even Earth's magnetic field. Having overlapping backup systems ensures flocks stay accurately oriented when thick cloud cover abruptly masks the sky.",
+    "qs": [
+      {
+        "s": "Why is having multiple navigation cues valuable for migratory birds?",
+        "c": [
+          "It keeps birds oriented even when clouds block one set of cues.",
+          "It allows birds to fly faster than commercial airplanes.",
+          "It eliminates the need to rest along coastal landmarks.",
+          "It changes Earth's magnetic field during autumn."
+        ],
+        "a": 0,
+        "why": "두꺼운 구름이 하늘을 가려도 다른 감각 신호가 백업 역할을 해 정확한 방향을 유지하게 합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Orbital debris—ranging from defunct satellites to paint flecks moving at several kilometers per second—poses a growing hazard to space infrastructure. At hypervelocity speeds, even a bolt fragment smaller than a coin carries kinetic energy capable of puncturing spacecraft hulls. International guidelines now urge operators to lower retired satellites safely into Earth's atmosphere to burn up harmlessly.",
+    "qs": [
+      {
+        "s": "Why can even a tiny piece of orbital debris seriously damage a spacecraft?",
+        "c": [
+          "Its extreme speed gives it tremendous kinetic energy.",
+          "It dissolves metal hulls chemically on contact.",
+          "It blocks sunlight from reaching Earth permanently.",
+          "It weighs more than an active weather satellite."
+        ],
+        "a": 0,
+        "why": "초고속으로 이동하기 때문에 동전보다 작은 조각도 선체를 뚫을 만큼 큰 운동 에너지를 지닙니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Food preservation shapes culinary identity far more deeply than modern supermarket shoppers realize. Salting cod in the North Atlantic, sun-drying chilies in arid plateaus, and fermenting soybeans in humid monsoon valleys all emerged as ingenious answers to seasonal scarcity. Even today, beloved national dishes preserve the climatic fingerprints of the regions where ancestors learned to survive.",
+    "qs": [
+      {
+        "s": "What originally motivated distinct regional preservation methods like salting and fermenting?",
+        "c": [
+          "Adapting to local climates and seasonal food scarcity",
+          "Imitating luxury restaurant menus from foreign capitals",
+          "Eliminating all salt and spices from daily diets",
+          "Making grocery stores larger during winter"
+        ],
+        "a": 0,
+        "why": "계절별 식량 부족과 각 지역의 기후 조건에 적응하려는 지혜에서 비롯되었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Pressure in competitive sports rarely destroys skill directly; instead, it hijacks attention. Athletes who normally execute fluid routines effortlessly begin consciously monitoring every wrist angle and footstep when championships hang in the balance. This over-analysis disrupts automatic muscle memory honed through years of repetition. Seasoned competitors regain composure by anchoring focus on simple external targets rather than internal mechanics.",
+    "qs": [
+      {
+        "s": "How can high-stakes pressure disrupt an athlete's performance?",
+        "c": [
+          "By encouraging excessive conscious control that breaks automatic muscle memory",
+          "By making athletes forget the rules of their sport",
+          "By slowing down stadium clocks artificially",
+          "By permanently reducing leg strength after one game"
+        ],
+        "a": 0,
+        "why": "동작 하나하나를 의식적으로 과도하게 분석하면서 숙련된 자동 근육 기억이 깨지기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Music evokes vivid autobiographical memories more effortlessly than almost any other sensory cue because auditory pathways link directly to emotional and memory hubs in the brain. Hearing a forgotten song from adolescence can instantly resurrect the scent of a summer hallway or a friend's exact laugh. In this sense, playlists act as invisible time capsules preserving who we once were.",
+    "qs": [
+      {
+        "s": "Why does the writer compare playlists to invisible time capsules?",
+        "c": [
+          "Digital files automatically delete old songs every decade.",
+          "Songs vividly preserve and trigger memories of past periods in life.",
+          "Music players require metal cases buried underground.",
+          "Listeners always memorize lyrics faster than faces."
+        ],
+        "a": 1,
+        "why": "과거의 특정 시절, 감정, 기억을 생생하게 보존하고 되살려 주기 때문에 타임캡슐에 비유했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Circular economy models challenge the traditional 'take-make-dispose' industrial pathway by designing products from the outset for repair, modular upgrades, and material recovery. Rather than viewing discarded electronics merely as landfill waste, manufacturers recover scarce metals like copper and cobalt for reuse. Extending product lifespans simultaneously reduces raw mining pressure and cuts embodied manufacturing emissions.",
+    "qs": [
+      {
+        "s": "How does a circular economy differ from the traditional 'take-make-dispose' model?",
+        "c": [
+          "It encourages buyers to discard electronics every six months.",
+          "It designs products for repair, reuse, and material recovery to extend lifespans.",
+          "It eliminates copper and cobalt from all global industries.",
+          "It increases reliance on open landfills near cities."
+        ],
+        "a": 1,
+        "why": "수리·모듈 업그레이드·자원 회수를 처음부터 설계해 제품 수명을 늘리고 폐기를 줄이는 모델입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Automation seldom erases entire professions overnight; more commonly, it reorganizes tasks within them. As software absorbs repetitive formatting, sorting, and preliminary drafting, human professionals shift upward toward judgment, ethics, cross-domain synthesis, and empathetic negotiation. Preparing students for an AI-assisted workplace therefore demands less rote memorization and far stronger capacity to question outputs critically.",
+    "qs": [
+      {
+        "s": "What skill becomes more essential for students in an AI-assisted workplace?",
+        "c": [
+          "Memorizing static tables faster than computers",
+          "Exercising judgment, synthesis, and critical evaluation of outputs",
+          "Performing repetitive document formatting exclusively by hand",
+          "Avoiding all software tools during professional work"
+        ],
+        "a": 1,
+        "why": "단순 반복 작업은 소프트웨어가 맡으므로 인간에게는 판단력, 융합 능력, 비판적 검증력이 더욱 중요해집니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "When modern travelers admire the stone ruins of ancient roads, they tend to picture grand paved highways built exclusively for conquering armies. Yet archaeological records reveal that early trade corridors—stretching across deserts, mountain passes, and river valleys—served a far subtler historical function as engines of cultural translation. Long before digital networks connected distant capitals, caravans carried not only silk, glass, tea, and spices, but also musical scales, astronomical calculations, crop varieties, and papermaking techniques. Because journeys across harsh terrain took months or even years, merchants rarely completed entire routes alone; instead, goods passed through relay networks of oasis towns where diverse languages, legal customs, and artistic traditions constantly mingled. Scholars working in bustling border markets copied medical treatises across scripts, adapting remedies to local herbs and climates. ( ① ) Even humble technologies transformed far from their birthplaces once traders demonstrated their practical value. ( ② ) Paper, for instance, traveled westward across Central Asia, replacing brittle parchment and heavy clay tablets while sharply lowering the cost of keeping public records. ( ③ ) Inevitably, these interconnected corridors also carried vulnerabilities, as pandemics and military rivalries spread rapidly along the exact same arteries that enriched cities. ( ④ ) Still, studying ancient routes reminds us that civilizations have rarely evolved inside sealed bubbles. Progress consistently emerged at the crossroads—where unfamiliar neighbors negotiated practical exchanges, borrowed useful ideas, and reshaped inherited knowledge into something altogether new. What looks like a solitary ruin in the desert today was once a vibrant bridge linking distant human worlds.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Why Ancient Armies Avoided Mountain Passes",
+          "Trade Corridors: Ancient Engines of Cultural Exchange",
+          "The High Cost of Modern Desert Tourism",
+          "How Clay Tablets Replaced Paper in Europe"
+        ],
+        "a": 1,
+        "why": "고대 교역로가 단순한 물자 이동 경로를 넘어 언어·지식·기술이 교류하고 융합되는 문화 번역의 엔진이었음을 설명합니다."
+      },
+      {
+        "s": "Where would the following sentence best fit? 'That dual legacy—prosperity entangled with risk—remains strikingly familiar in today's globalized world.'",
+        "c": [
+          "( ① )",
+          "( ② )",
+          "( ③ )",
+          "( ④ )"
+        ],
+        "a": 3,
+        "why": "( ③ ) 뒤 문장에서 교역로가 도시를 부유하게 만든 동시에 전염병과 갈등도 빠르게 전파했다는 이중성을 설명하므로, 'That dual legacy...'는 ( ④ )에 들어가야 합니다."
+      },
+      {
+        "s": "Why did merchants rarely complete entire ancient trade routes alone?",
+        "c": [
+          "Governments prohibited traders from carrying silk beyond one city.",
+          "Journeys across harsh terrain took months or years, favoring relay networks.",
+          "Oasis towns refused to trade with travelers speaking foreign languages.",
+          "Maps were forbidden inside border markets."
+        ],
+        "a": 1,
+        "why": "험한 지형을 건너는 여정이 수개월에서 수년씩 걸렸기 때문에 오아시스 도시를 잇는 중계 네트워크(relay networks)를 거쳤습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "For generations, career advice rested on a tidy three-stage blueprint: spend youth acquiring one fixed credential, climb steadily within a single industry during midlife, and step quietly into retirement. That script worked remarkably well when technologies evolved slowly and core job skills remained durable for decades. Today, however, rapid shifts in automation, climate policy, and global collaboration compress the shelf life of static expertise dramatically. A software engineer, journalist, or healthcare specialist entering the workforce this year will likely reinvent their toolkit multiple times before leaving it. Rather than chasing a permanent final title, resilient professionals cultivate what educators call _______—treating adaptability, self-directed learning, and cross-disciplinary curiosity as enduring assets. Consider the rising value of translators who bridge technical specialists and everyday communities: a nurse fluent in data literacy, an urban planner conversant in public psychology, or a teacher comfortable mentoring students alongside digital tools. None of these roles abandon foundational mastery; rather, they layer fresh perspectives atop deep core competence. Equally vital is psychological comfort with productive uncertainty. People who equate career pivots with failure cling defensively to shrinking niches, whereas lifelong learners view unexpected detours as chances to synthesize previously separate experiences into distinctive strengths. Universities and employers must likewise modernize their expectations, rewarding periodic reskilling rather than penalizing nontraditional paths. In an economy defined by perpetual transition, the safest career anchor is no longer knowing everything about yesterday's standard procedure—it is staying nimble enough to learn tomorrow's craft before it becomes mandatory. Professionals who invest a few hours each season in reading outside their specialty, practicing unfamiliar tools, and welcoming feedback build durable momentum that no single disruption can erase.",
+    "qs": [
+      {
+        "s": "Which phrase best fits in the blank?",
+        "c": [
+          "rigid specialization",
+          "career agility",
+          "early retirement",
+          "brand loyalty"
+        ],
+        "a": 1,
+        "why": "적응력, 자기주도 학습, 학제 간 호기심을 지속적 자산으로 삼아 도구 상자를 거듭 재구성한다는 문맥이므로 'career agility'(경력 민첩성)가 적절합니다."
+      },
+      {
+        "s": "Why did the traditional three-stage career blueprint work well in the past?",
+        "c": [
+          "Technologies evolved slowly and core job skills stayed durable for decades.",
+          "Universities banned students from learning more than one subject.",
+          "Employees changed industries every six months by law.",
+          "Automation eliminated all midlife careers automatically."
+        ],
+        "a": 0,
+        "why": "기술 발전이 완만하고 핵심 직무 기술이 수십 년간 유효했기 때문에 3단계 경력 모델이 잘 작동했습니다."
+      },
+      {
+        "s": "Which statement is NOT consistent with the passage?",
+        "c": [
+          "Static expertise has a shorter shelf life amid rapid technological shifts.",
+          "Layering new perspectives onto core competence creates distinctive strengths.",
+          "Nontraditional career pivots always signal a lack of foundational mastery.",
+          "Staying nimble enough to learn new crafts is a vital career anchor."
+        ],
+        "a": 2,
+        "why": "필자는 비전통적 경력 전환을 실패나 기초 부족으로 보지 않고 새로운 강점을 결합하는 기회로 평가해야 한다고 주장합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Tourism presents coastal villages and historic towns with an unmistakable paradox. On one hand, visiting travelers inject vital revenue into family guesthouses, local ferries, and neighborhood restaurants, sustaining traditions that might otherwise vanish economically. On the other hand, unchecked 'overtourism' quietly hollows out the very authenticity that initially lured guests across oceans. When narrow cobblestone alleys jam with day-trippers snapping identical photographs, rents surge beyond residents' earnings, traditional bakeries yield to generic souvenir franchises, and everyday community life retreats behind closed shutters. A place stops feeling lived-in and starts resembling a fragile outdoor stage set. Fortunately, forward-thinking destinations are moving beyond blunt bans toward thoughtful stewardship. Some historic cities distribute arrival times through timed-entry passes, cap cruise-ship crowds, and redirect promotional funds toward lesser-known rural regions eager to welcome modest visitor numbers. Others invite travelers to slow down—investing in off-season cultural festivals, transparent local-guide wages, and homestay networks where economic benefits remain anchored inside the neighborhood. Travelers themselves carry meaningful agency as well. Choosing longer stays over frantic whistle-stop checklists, patronizing independent artisans, and observing local etiquette transforms tourism from an extractive spectacle into a respectful exchange. Ultimately, sustainable travel asks a simple yet demanding question before every booking: when we return home with our photographs, will the host community feel slightly stronger and more respected than it did before we arrived? When visitors and residents share that quiet commitment to mutual care, historic streets keep both their living memory and their welcoming warmth for generations to come. Travel then becomes a bridge of understanding rather than a fleeting transaction.",
+    "qs": [
+      {
+        "s": "What paradox of tourism does the author describe in the first paragraph?",
+        "c": [
+          "Tourism lowers restaurant prices while raising airplane ticket taxes.",
+          "Tourism sustains local economies yet can destroy the authenticity that attracts visitors.",
+          "Historic towns prefer souvenir franchises over traditional bakeries.",
+          "Day-trippers spend more time sleeping than taking photographs."
+        ],
+        "a": 1,
+        "why": "관광이 지역 경제에 활력을 주는 동시에 과잉 관광(overtourism)이 고유의 진정성을 파괴할 수 있다는 역설을 다룹니다."
+      },
+      {
+        "s": "What did the underlined word 'extractive' most closely mean in the passage?",
+        "c": [
+          "taking value out without giving fair benefit back",
+          "quietly restoring historic stone buildings",
+          "celebrating regional cooking traditions",
+          "promoting off-season train schedules"
+        ],
+        "a": 0,
+        "why": "지역사회에 정당한 존중과 혜택을 남기지 않고 소비만 하는 '착취적·일방적(extractive)' 구경거리로 전락한다는 문맥입니다."
+      },
+      {
+        "s": "Which is NOT mentioned as a strategy for managing overtourism?",
+        "c": [
+          "Using timed-entry passes",
+          "Capping cruise-ship crowds",
+          "Supporting off-season cultural festivals",
+          "Banning all local residents from opening guesthouses"
+        ],
+        "a": 3,
+        "why": "시간 지정 입장권, 크루즈 인원 제한, 비수기 축제 지원은 언급되었지만 지역 주민의 게스트하우스 운영 금지는 나오지 않았습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "At thirty-two, Minho assumed his nagging afternoon fatigue was simply the unavoidable badge of an ambitious career. Every morning began with a rushed double espresso; every evening ended bathed in the pale glare of a laptop screen past midnight. Whenever friends suggested exercise, he brushed them off, insisting he barely had time to answer urgent messages, let alone spend an hour lifting weights at a gym. The turning point arrived not through a dramatic hospital scare, but via a quiet remark from his family physician during an ordinary checkup. 'You treat your calendar like a precision machine,' the doctor observed gently, 'yet you treat your nervous system like an endless battery.' Skeptical but weary, Minho committed to a modest thirty-day experiment with rules small enough that excuses felt silly. He stepped outside for a brisk twenty-minute walk right after lunch without headphones, kept his phone charging in the hallway outside his bedroom, and paused every afternoon to drink water instead of reaching automatically for iced coffee. Nothing miraculous happened during week one; in fact, he felt mildly restless walking without podcasts filling the silence. By week three, however, something subtle shifted. Morning fog lifted earlier, his shoulders stopped aching before dinner, and he noticed tiny details along the park path—blooming cedar needles, neighborhood dogs greeting commuters—that had vanished during years of rushing. Looking back, Minho realized health rarely demands heroic overhauls or punishing perfection. More often, it begins with reclaiming ordinary margins of rest, sunlight, and quiet movement that remind the body it was built for steady rhythms rather than nonstop sprints.",
+    "qs": [
+      {
+        "s": "Why did Minho initially dismiss his friends' suggestions to exercise?",
+        "c": [
+          "He felt he barely had time even to answer urgent messages.",
+          "His doctor strictly banned him from walking outdoors.",
+          "He already spent two hours at the gym every morning.",
+          "He lived in a city without any sidewalks or parks."
+        ],
+        "a": 0,
+        "why": "급한 메시지에 답할 시간도 빠듯하다며(barely had time to answer urgent messages) 운동 권유를 넘겼습니다."
+      },
+      {
+        "s": "How did Minho feel during the first week of his thirty-day experiment?",
+        "c": [
+          "Instantly cured of all tiredness on day one",
+          "Mildly restless walking without podcasts filling the silence",
+          "Angry at his family physician for canceling coffee",
+          "Determined to charge his phone under his pillow"
+        ],
+        "a": 1,
+        "why": "첫 주에는 팟캐스트 없이 조용히 걷는 것이 다소 어색하고 불안정하게(mildly restless) 느껴졌습니다."
+      },
+      {
+        "s": "What insight did Minho gain about health by the end of the passage?",
+        "c": [
+          "Health requires punishing perfection and extreme workouts.",
+          "Lasting health begins with small, steady habits of rest, sunlight, and movement.",
+          "Double espresso cures chronic afternoon fatigue.",
+          "Listening to loud music outdoors improves blood pressure instantly."
+        ],
+        "a": 1,
+        "why": "건강은 거창한 개편이 아니라 휴식, 햇빛, 가벼운 움직임 같은 작고 꾸준한 리듬을 되찾는 데서 시작된다고 깨달았습니다."
+      }
+    ]
+  }
+]
