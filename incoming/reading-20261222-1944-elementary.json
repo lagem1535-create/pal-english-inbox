@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Greenview City has a small blue streetcar. It runs from the train station to the harbor every fifteen minutes. Along the way, it stops near the bakery, the library, and the flower market. People like riding it because it is quiet and does not make dirty smoke. Children under ten can ride for free when they are with an adult. On weekends, many families take the streetcar to watch the boats near the water.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "A big airport in a mountain town",
+          "A small blue streetcar in Greenview City",
+          "A new train that goes under the sea",
+          "A bicycle race near a flower market"
+        ],
+        "a": 1,
+        "why": "첫 문장에서 'Greenview City has a small blue streetcar.'라고 소개하며 이후 노선과 특징을 설명하고 있습니다."
+      },
+      {
+        "s": "How often does the streetcar run?",
+        "c": [
+          "Every five minutes",
+          "Every ten minutes",
+          "Every fifteen minutes",
+          "Every thirty minutes"
+        ],
+        "a": 2,
+        "why": "둘째 문장 'It runs from the train station to the harbor every fifteen minutes.'에 15분마다 운행한다고 나와 있습니다."
+      },
+      {
+        "s": "Which is TRUE about the streetcar?",
+        "c": [
+          "It makes a lot of dark smoke.",
+          "It only runs on weekday mornings.",
+          "Children under ten pay double.",
+          "It stops near the bakery and the library."
+        ],
+        "a": 3,
+        "why": "'Along the way, it stops near the bakery, the library, and the flower market.'라고 적혀 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "After the morning rain, Jiwoo walked into the backyard. She saw a tiny brown snail on a wet gray stone. The snail moved very slowly toward a row of small green plants. Soon, the clouds went away and the warm sun came out. Jiwoo worried that the bright sunlight would make the snail too dry. She picked up a wide leaf from the grass and placed it gently above the snail to give it cool shade.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "A Lost Dog in the Park",
+          "Shade for a Little Snail",
+          "Planting Flowers in Winter",
+          "The Rainy Bus Ride Home"
+        ],
+        "a": 1,
+        "why": "지우가 햇볕이 나오자 작은 달팽이를 위해 큰 잎으로 시원한 그늘을 만들어 주는 이야기입니다."
+      },
+      {
+        "s": "Where did Jiwoo first see the snail?",
+        "c": [
+          "On a wet gray stone",
+          "Inside a kitchen bowl",
+          "Under a wooden bench",
+          "On top of her bicycle"
+        ],
+        "a": 0,
+        "why": "'She saw a tiny brown snail on a wet gray stone.'에 젖은 회색 돌 위에서 보았다고 나와 있습니다."
+      },
+      {
+        "s": "Why did Jiwoo put a wide leaf above the snail?",
+        "c": [
+          "To hide it from a friendly cat",
+          "To keep it safe from bright sunlight",
+          "To carry it into the classroom",
+          "To help it jump across the pond"
+        ],
+        "a": 1,
+        "why": "'Jiwoo worried that the bright sunlight would make the snail too dry.' 때문에 그늘을 만들어 주었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Minho: Look at these two clear cups, Hana. This one has warm water, and the other has cold water.\nHana: Are we adding blue food color to both cups?\nMinho: Yes. Let's put one drop into each cup at the same time.\nHana: Wow! The blue color is spreading really fast in the warm water.\nMinho: You are right. The cold water still looks mostly clear at the bottom. Let's write down what we see in our science notebook.",
+    "qs": [
+      {
+        "s": "What are Minho and Hana doing?",
+        "c": [
+          "Painting pictures for art class",
+          "Testing how food color spreads in water",
+          "Making sweet lemonade for lunch",
+          "Washing their glass cups after dinner"
+        ],
+        "a": 1,
+        "why": "따뜻한 물과 찬물에 파란 식용 색소를 한 방울씩 떨어뜨려 퍼지는 속도를 비교하는 과학 실험을 하고 있습니다."
+      },
+      {
+        "s": "In which cup did the blue color spread faster?",
+        "c": [
+          "The cup with cold water",
+          "The cup with warm water",
+          "Both cups changed at the exact same speed",
+          "Neither cup changed color at all"
+        ],
+        "a": 1,
+        "why": "하나가 'The blue color is spreading really fast in the warm water.'라고 말합니다."
+      },
+      {
+        "s": "What will Minho and Hana do next?",
+        "c": [
+          "Drink the blue water together",
+          "Go home and play soccer",
+          "Write their results in a notebook",
+          "Add yellow paint to the floor"
+        ],
+        "a": 2,
+        "why": "민호의 마지막 말 'Let's write down what we see in our science notebook.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Reading aloud to a younger brother or sister is a wonderful habit. First, it helps the younger child learn many new words in a fun way. Second, hearing a calm story before bedtime helps them relax and fall asleep easily. It is also good for the older reader. When you read out loud, you practice speaking clearly and loudly. Most of all, sharing a good book brings family members closer together every evening.",
+    "qs": [
+      {
+        "s": "What is the main idea of this passage?",
+        "c": [
+          "Older kids should only read comic books.",
+          "Bedtime stories should always be scary.",
+          "Reading aloud to younger siblings helps everyone.",
+          "Buying more books is better than borrowing them."
+        ],
+        "a": 2,
+        "why": "동생에게 소리 내어 책을 읽어 주는 것이 동생과 형·누나, 그리고 가족 모두에게 좋은 습관이라는 내용입니다."
+      },
+      {
+        "s": "How does reading aloud help the older reader?",
+        "c": [
+          "It helps them run faster at school.",
+          "It helps them practice speaking clearly.",
+          "It lets them stay up until midnight.",
+          "It teaches them how to cook dinner."
+        ],
+        "a": 1,
+        "why": "'When you read out loud, you practice speaking clearly and loudly.'라고 명시되어 있습니다."
+      },
+      {
+        "s": "What can a calm story before bedtime do for a younger child?",
+        "c": [
+          "Make them forget their homework",
+          "Help them relax and fall asleep easily",
+          "Keep them wide awake all night",
+          "Teach them how to ride a bike"
+        ],
+        "a": 1,
+        "why": "'hearing a calm story before bedtime helps them relax and fall asleep easily.'에 근거가 있습니다."
+      }
+    ]
+  }
+]
