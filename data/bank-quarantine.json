@@ -303,6 +303,16 @@
   "8a21b4d4d0197572": "will, might, must, would 모두 문법적·문맥상 가능함",
   "2b864be984b0c090": "can, will, should 모두 문법적·문맥상 가능함",
   "056cd3c8c34bc01c": "good, better, best 모두 문맥상 자연스럽게 들어감",
-  "f2a46b4b985a23b8": "총을 쐈다는 뜻의 부자연스럽고 폭력적인 문맥"
+  "f2a46b4b985a23b8": "총을 쐈다는 뜻의 부자연스럽고 폭력적인 문맥",
+  "3e9a29a1577f6cd2": "초등학생 대상 문제의 보기에 부적절한 단어(lesbian) 포함",
+  "385946e9bed956d7": "문맥이 부족해 things, costs, schools가 모두 자연스러움",
+  "21434c203f591a40": "문맥이 부족해 보기 4개가 모두 자연스러움",
+  "95eb1de8591b6a91": "문맥이 부족해 special, national, great가 모두 자연스러움",
+  "6fcb234c64cd3f6c": "문맥이 부족해 will, could, would, can이 모두 자연스러움",
+  "4c731ccbe4912e13": "문맥이 부족해 Should, Could, May가 모두 자연스러움",
+  "d81ad540f0182707": "문맥이 부족해 보기 4개가 모두 자연스러움",
+  "68485ee8f3fb625c": "문맥이 부족해 will, could, must가 모두 자연스러움",
+  "aefe980dc4682b32": "문맥이 부족해 can, may, could, might가 모두 자연스러움",
+  "97be30fbaf6d373a": "문맥이 부족해 might, will, can이 모두 자연스러움"
  }
 }
