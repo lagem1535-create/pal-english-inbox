@@ -288,6 +288,21 @@
   "bd8d3c07343362f8": "문맥이 부족해 will, could, may, might가 모두 자연스러움",
   "9ac7d6099adb6af8": "문맥이 부족해 might, can, would, should가 모두 자연스러움",
   "6d24f1a697ee02ac": "문맥이 부족해 will, might, can, would가 모두 자연스러움",
-  "ee75e3e50fd9f842": "문맥이 부족해 should, will, must가 모두 자연스러움"
+  "ee75e3e50fd9f842": "문맥이 부족해 should, will, must가 모두 자연스러움",
+  "032baa8f5bd51ce3": "중학생에게 부적절한 보기 단어(breast) 포함",
+  "5c3589bd176f876b": "sitting, dancing, recycling 모두 문맥상 자연스러움",
+  "ae772b8fcfc77a4c": "살해 위협 등 폭력적 문맥",
+  "41771ca7bc4847f4": "음주 관련 부적절한 문맥 및 중학생 수준에 어려운 표현",
+  "d8343db8eacd7347": "중학생에게 부적절한 정답 단어(naked)",
+  "19a74b63e23a9a70": "자해·자살 언급으로 매우 부적절한 문맥",
+  "2618ab2dde199c39": "과도한 유혈 묘사로 불쾌·폭력적 문맥",
+  "b34a59c842ffd5c9": "중학생에게 부적절한 흡연 소재",
+  "875ebbafa9ef9853": "중학생에게 부적절한 흡연 소재 및 복수 정답 가능",
+  "340b919b5935d160": "중학생에게 부적절한 주류(beer) 소재",
+  "6f5d3de7f20772b5": "would, might, could 모두 문법적·문맥상 가능함",
+  "8a21b4d4d0197572": "will, might, must, would 모두 문법적·문맥상 가능함",
+  "2b864be984b0c090": "can, will, should 모두 문법적·문맥상 가능함",
+  "056cd3c8c34bc01c": "good, better, best 모두 문맥상 자연스럽게 들어감",
+  "f2a46b4b985a23b8": "총을 쐈다는 뜻의 부자연스럽고 폭력적인 문맥"
  }
 }
