@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Sujin: Look at this white celery stalk, Junho. I am putting it in a glass with red water.\nJunho: Why are you using red water?\nSujin: Because we can watch how water moves up inside the plant. Let's leave it by the window overnight.\nJunho: Okay. Look at it the next morning! The leaves at the top have tiny red lines.\nSujin: Yes! The plant drank the red water from the glass through its stem.",
+    "qs": [
+      {
+        "s": "What are Sujin and Junho trying to see?",
+        "c": [
+          "How fast a glass breaks in the sun",
+          "How water moves up inside a plant",
+          "How to cook warm celery soup",
+          "How many leaves fall in autumn"
+        ],
+        "a": 1,
+        "why": "수진이가 'we can watch how water moves up inside the plant.'라고 실험 목적을 설명합니다."
+      },
+      {
+        "s": "What happened to the celery the next morning?",
+        "c": [
+          "It turned completely yellow.",
+          "Its top leaves had tiny red lines.",
+          "All the water froze into ice.",
+          "The glass fell off the window."
+        ],
+        "a": 1,
+        "why": "준호가 'The leaves at the top have tiny red lines.'라고 관찰 결과를 말합니다."
+      },
+      {
+        "s": "How did the red water reach the leaves?",
+        "c": [
+          "Someone painted the leaves at night.",
+          "It moved up through the plant's stem.",
+          "Rain fell through the open window.",
+          "Junho poured red water on the top."
+        ],
+        "a": 1,
+        "why": "수진이의 마지막 말 'The plant drank the red water from the glass through its stem.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "A small book box on a quiet street is a wonderful idea for every neighborhood. People can put old storybooks inside the box when they finish reading them. Other children can walk by, open the wooden door, and borrow a new book for free. This helps families save money and gives old books a second life. Sharing books in a small box also helps neighbors smile and talk about stories they love.",
+    "qs": [
+      {
+        "s": "What is the main idea of this passage?",
+        "c": [
+          "Book boxes should be locked every night.",
+          "A neighborhood book box is good for everyone.",
+          "New books are always better than old ones.",
+          "Children should never borrow books from friends."
+        ],
+        "a": 1,
+        "why": "동네의 작은 책 상자가 책을 무료로 나누고 돈도 아끼며 이웃과 소통하게 해 주는 좋은 아이디어라는 내용입니다."
+      },
+      {
+        "s": "How much does it cost to borrow a book from the box?",
+        "c": [
+          "One dollar",
+          "Five coins",
+          "It is free",
+          "Ten dollars"
+        ],
+        "a": 2,
+        "why": "'borrow a new book for free.'라고 무료임을 명시하고 있습니다."
+      },
+      {
+        "s": "What can a small book box help neighbors do?",
+        "c": [
+          "Paint their houses bright blue",
+          "Smile and talk about favorite stories",
+          "Drive faster on quiet streets",
+          "Grow tall trees in the box"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'helps neighbors smile and talk about stories they love.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Many kids get a little pocket money each week. If you spend all your coins on candy right away, you will have nothing left later. A smart habit is to use a clear glass jar for saving. Every time you drop a coin inside, you can watch your money grow higher. When the jar is full, you can buy something special you really want, like a nice soccer ball or a fun board game.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "How to make sweet candy at home",
+          "Saving pocket money in a clear jar",
+          "The best soccer team in the world",
+          "How to break a heavy glass jar"
+        ],
+        "a": 1,
+        "why": "용돈을 바로 쓰지 않고 투명한 유리병에 모아 원하는 특별한 물건을 사는 저축 습관을 소개합니다."
+      },
+      {
+        "s": "Why is a clear glass jar helpful for saving?",
+        "c": [
+          "It keeps candy cold all summer.",
+          "You can watch your money grow higher.",
+          "It makes coins turn into paper bills.",
+          "Nobody can carry it into a room."
+        ],
+        "a": 1,
+        "why": "'Every time you drop a coin inside, you can watch your money grow higher.'라고 적혀 있습니다."
+      },
+      {
+        "s": "Which is mentioned as something special to buy later?",
+        "c": [
+          "A warm winter coat",
+          "A nice soccer ball or a board game",
+          "A basket of green apples",
+          "A ticket for a slow train"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'like a nice soccer ball or a fun board game.'에 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "On Saturday morning, Minseo and three friends went to the small park near their school. They wore thick gloves and carried two large green bags. Under the benches and beside the path, they saw empty plastic bottles and paper cups. Working together, the children picked up every piece of trash in less than an hour. When they finished, the grass looked clean and bright again. A smiling woman walking her dog thanked them for helping.",
+    "qs": [
+      {
+        "s": "What is the best title for this story?",
+        "c": [
+          "A Picnic Under the Big Tree",
+          "Cleaning Up the School Park",
+          "Finding a Lost Puppy in Town",
+          "Buying Thick Gloves for Winter"
+        ],
+        "a": 1,
+        "why": "민서와 친구들이 토요일 아침에 학교 근처 공원의 쓰레기를 줍고 깨끗하게 만든 이야기입니다."
+      },
+      {
+        "s": "What did the children wear while working?",
+        "c": [
+          "Funny paper hats",
+          "Thick gloves",
+          "Yellow rain boots",
+          "Warm wool scarves"
+        ],
+        "a": 1,
+        "why": "'They wore thick gloves and carried two large green bags.'에 두꺼운 장갑을 꼈다고 나와 있습니다."
+      },
+      {
+        "s": "Who thanked the children at the end?",
+        "c": [
+          "A school bus driver",
+          "A woman walking her dog",
+          "A baker from the market",
+          "Their music teacher"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'A smiling woman walking her dog thanked them for helping.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
