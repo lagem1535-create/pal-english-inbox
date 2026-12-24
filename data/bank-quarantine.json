@@ -313,6 +313,21 @@
   "d81ad540f0182707": "문맥이 부족해 보기 4개가 모두 자연스러움",
   "68485ee8f3fb625c": "문맥이 부족해 will, could, must가 모두 자연스러움",
   "aefe980dc4682b32": "문맥이 부족해 can, may, could, might가 모두 자연스러움",
-  "97be30fbaf6d373a": "문맥이 부족해 might, will, can이 모두 자연스러움"
+  "97be30fbaf6d373a": "문맥이 부족해 might, will, can이 모두 자연스러움",
+  "fa167db5682fa510": "good, better, best 모두 문맥상 가능",
+  "5af6180681af3991": "'as best quality as possible'은 비문이며 as ~ as 사이에는 원급(good)이 와야 함",
+  "f0ea92ab73cebae5": "음주 문맥과 부적절한 보기(Breast)가 중학생 수준에 맞지 않음",
+  "7de60e2caa61642b": "보기에 부적절한 전문 DB 명칭(uniprotkb)이 포함됨",
+  "1fe05fd65d97aa08": "보기에 부적절한 전문 DB 명칭(pubmed)이 포함됨",
+  "79afcdc565f92a27": "dictionary, paperback, furniture 모두 문맥상 자연스러움",
+  "21218fbfe7d020e0": "총기 구매 문맥으로 중학생 수준에 부적절함",
+  "e78c05176d399ad3": "sponsored, expected, considered, proposed 모두 문맥상 가능",
+  "69e2876af0680472": "ones, titles, sets 모두 문맥상 자연스러움",
+  "f7b78fd1e33b15d8": "문장 뒷부분(but it not such)이 비문임",
+  "713242a1989272cd": "보기에 부적절한 외래 비속어(nutten)가 포함됨",
+  "ed27afc941f89881": "총기 소지 문맥으로 중학생 수준에 부적절함",
+  "0593aa18054e72a5": "could, should, may, must 모두 문맥상 가능",
+  "c9672a85e32fbc1a": "문장에 오타(keep your here -> keep you here)가 있음",
+  "bc72e67d8c8fcd32": "might, may, must, would 모두 문맥상 가능"
  }
 }
