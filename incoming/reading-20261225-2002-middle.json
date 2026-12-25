@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Every time you choose how to spend your money or free time, you give up another option. Economists call the value of the best alternative you give up the 'opportunity cost.' Suppose a middle school student has saved thirty thousand won. She really wants both a ticket to a weekend music concert and a pair of running shoes she needs for gym class. Because she only has enough money for one, buying the concert ticket means her opportunity cost is the running shoes she cannot purchase right now. Opportunity cost is not only about cash, either. Spending two hours watching a movie means giving up two hours you could have spent practicing piano or finishing a science project. Understanding this simple idea helps people pause and compare what they gain against what they leave behind.",
+    "qs": [
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "Why music concerts are better than gym class",
+          "The meaning of opportunity cost in everyday choices",
+          "How to save thirty thousand won in one week",
+          "Tips for practicing piano faster before a test"
+        ],
+        "a": 1,
+        "why": "무언가를 선택할 때 포기해야 하는 가장 좋은 대안의 가치인 '기회비용(opportunity cost)'을 돈과 시간의 예로 설명합니다."
+      },
+      {
+        "s": "If the student buys the concert ticket, what is her opportunity cost?",
+        "c": [
+          "The price of the bus ride to the stadium",
+          "The running shoes she cannot buy right now",
+          "The extra tickets her friends decided to buy",
+          "Two hours spent watching a movie at home"
+        ],
+        "a": 1,
+        "why": "'buying the concert ticket means her opportunity cost is the running shoes she cannot purchase right now.'에 그대로 나옵니다."
+      },
+      {
+        "s": "What can be inferred about opportunity cost?",
+        "c": [
+          "It applies only to large businesses and banks.",
+          "It involves time and choices, not just money.",
+          "It disappears completely when items are on sale.",
+          "It forces students to buy everything at once."
+        ],
+        "a": 1,
+        "why": "'Opportunity cost is not only about cash, either. Spending two hours watching a movie...'에서 돈뿐 아니라 시간 선택에도 적용됨을 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During last winter break, Haneul joined a small baking group at her local youth center. Every Saturday dawn, while the street outside was still dark and freezing, six teenagers measured flour, kneaded soft dough, and baked trays of warm whole-wheat rolls. At first, Haneul felt sleepy waking up before six o'clock. However, once the sweet smell of fresh bread filled the kitchen, her energy returned quickly. By seven o'clock, the group packed the rolls into neat paper bags with short handwritten thank-you notes. They then walked to the nearby bus depot to deliver the warm breakfast to early-morning drivers and street cleaners finishing their cold night shifts. Seeing a tired driver hold a warm bag with a bright smile made Haneul realize that even a small, early effort can brighten someone else's entire morning.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Opening a Famous Bakery Downtown",
+          "Warm Bread for a Cold Dawn",
+          "How to Sleep Through Winter Break",
+          "A Bus Trip Across the Mountains"
+        ],
+        "a": 1,
+        "why": "추운 겨울 새벽에 청소년들이 직접 빵을 구워 이른 아침 일하는 기사님들과 환경미화원께 전한 따뜻한 봉사 이야기입니다."
+      },
+      {
+        "s": "What did the teenagers include inside the paper bags?",
+        "c": [
+          "Warm whole-wheat rolls and handwritten thank-you notes",
+          "Cold juice boxes and plastic forks",
+          "Winter gloves and knitting needles",
+          "New bus tickets and city maps"
+        ],
+        "a": 0,
+        "why": "'packed the rolls into neat paper bags with short handwritten thank-you notes.'에 나와 있습니다."
+      },
+      {
+        "s": "When did Haneul's sleepiness disappear?",
+        "c": [
+          "After she went back home to take a nap",
+          "Once the smell of fresh bread filled the kitchen",
+          "Before she woke up on Saturday morning",
+          "While waiting for a late bus after lunch"
+        ],
+        "a": 1,
+        "why": "'once the sweet smell of fresh bread filled the kitchen, her energy returned quickly.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minho: Haeun, look at this flexible water bottle I saw at the outdoor fair yesterday. When it's empty, you can roll it up like a tiny scroll!\nHaeun: No way! What is it made of? Does it leak inside your backpack?\nMinho: It's made of thick, food-safe silicone, and the lid screws on tightly. Best of all, it clips onto a belt loop or bag strap.\nHaeun: That would be super helpful on school field trips. Carrying a bulky empty bottle all afternoon is always annoying.\nMinho: Exactly! And because it is reusable, students wouldn't have to buy disposable plastic bottles during long hikes or sports days.\nHaeun: Sounds like a really thoughtful invention—simple, lightweight, and good for the planet too.",
+    "qs": [
+      {
+        "s": "What makes the water bottle Minho saw special?",
+        "c": [
+          "It keeps hot soup boiling for twelve hours.",
+          "It can be rolled up into a tiny scroll when empty.",
+          "It changes color every time you drink water.",
+          "It makes loud music when placed in a bag."
+        ],
+        "a": 1,
+        "why": "민호가 'When it's empty, you can roll it up like a tiny scroll!'이라고 특징을 설명합니다."
+      },
+      {
+        "s": "What material is the bottle made of?",
+        "c": [
+          "Thin glass",
+          "Thick, food-safe silicone",
+          "Hard cardboard",
+          "Heavy iron"
+        ],
+        "a": 1,
+        "why": "'It's made of thick, food-safe silicone'라고 명시되어 있습니다."
+      },
+      {
+        "s": "Why does Haeun think it would be good for the planet?",
+        "c": [
+          "It is reusable, so students buy fewer disposable plastic bottles.",
+          "It automatically picks up trash on hiking trails.",
+          "It is made completely from tree leaves.",
+          "It stops people from going on school field trips."
+        ],
+        "a": 0,
+        "why": "민호가 재사용 가능해 일회용 플라스틱 병을 살 필요가 없다고 말했고, 해운이 이에 동의하며 환경에도 좋다고 평가합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "When children spot a baby squirrel or a small wild turtle in a park, their first wish is often to bring it home as a pet. It is easy to understand why—wild animals look cute, interesting, and full of mystery. However, wild creatures have very different needs from dogs or cats that have lived beside humans for thousands of years. They require exact temperatures, natural sunlight, wide spaces to roam, and special diets that are nearly impossible to copy inside a small bedroom. Taking a wild animal away from its habitat can cause serious stress and shorten its life. Instead of keeping wild creatures in cages, the kindest way to admire them is to observe them quietly from a safe distance and protect the parks, ponds, and forests they call home.",
+    "qs": [
+      {
+        "s": "What is the author's main message?",
+        "c": [
+          "Wild turtles make quieter pets than dogs and cats.",
+          "Wild animals belong in nature rather than in human homes.",
+          "Children should never visit parks with ponds or forests.",
+          "Small bedrooms are ideal habitats for baby squirrels."
+        ],
+        "a": 1,
+        "why": "야생 동물은 반려동물과 달리 자연 환경에 맞는 특별한 조건이 필요하므로, 집으로 데려오지 말고 안전한 거리에서 관찰하며 서식지를 보호해야 한다는 주장입니다."
+      },
+      {
+        "s": "Why are wild animals difficult to raise inside a bedroom?",
+        "c": [
+          "They need special diets, space, and exact conditions hard to copy indoors.",
+          "They prefer sleeping inside noisy cardboard boxes all day.",
+          "They always refuse to drink clean water in cities.",
+          "They can only survive inside crowded apartment hallways."
+        ],
+        "a": 0,
+        "why": "'They require exact temperatures, natural sunlight, wide spaces to roam, and special diets that are nearly impossible to copy inside a small bedroom.'에 근거가 있습니다."
+      },
+      {
+        "s": "According to the writer, what is the kindest way to admire wild creatures?",
+        "c": [
+          "Feed them sweet snacks near the bench",
+          "Observe them quietly from a safe distance",
+          "Take photographs while holding them gently",
+          "Bring them indoors during rainy afternoons"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'observe them quietly from a safe distance and protect the parks, ponds, and forests they call home.'에 나와 있습니다."
+      }
+    ]
+  }
+]
