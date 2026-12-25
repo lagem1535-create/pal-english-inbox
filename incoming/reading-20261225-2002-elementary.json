@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "A bank is a safe place to keep extra money. When you put your coins and bills into a bank account, you do not have to worry about losing them at home. Each bank account can come with a small notebook called a passbook. It shows the exact date and how much money you put in or take out. Some banks even add a little extra money each month as a thank-you for saving.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "How to draw pictures inside a school notebook",
+          "Keeping money safe in a bank account",
+          "Why children should hide coins under a bed",
+          "How banks print colorful comic books"
+        ],
+        "a": 1,
+        "why": "은행 계좌에 돈을 안전하게 보관하는 방법과 통장의 역할, 이자의 개념을 쉽게 설명하고 있습니다."
+      },
+      {
+        "s": "What does a passbook show?",
+        "c": [
+          "Your favorite food and sports team",
+          "The date and how much money you put in or take out",
+          "The names of all banks in the city",
+          "How many toys are inside your bedroom"
+        ],
+        "a": 1,
+        "why": "'It shows the exact date and how much money you put in or take out.'에 그대로 나와 있습니다."
+      },
+      {
+        "s": "Why do some banks add a little extra money each month?",
+        "c": [
+          "As a thank-you for saving",
+          "Because you lost your passbook",
+          "To pay for a new bicycle",
+          "To buy lunch for your teacher"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'Some banks even add a little extra money each month as a thank-you for saving.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Tuesday evening, Taemin and his mom visit their older neighbor, Mrs. Lee. She lives alone on the third floor and has trouble carrying heavy bags downstairs. Taemin carries her box of clean glass bottles and metal cans down to the recycling bins behind the building. He carefully puts each item into the right basket. When they walk back up, Mrs. Lee smiles warmly and hands Taemin two sweet tangerines to thank him for his help.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Buying Tangerines at the Market",
+          "Helping a Neighbor Recycle",
+          "Moving to the Third Floor",
+          "Painting Glass Bottles Blue"
+        ],
+        "a": 1,
+        "why": "태민이가 무거운 가방을 들고 내려가기 힘든 이웃 이 할머니를 도와 재활용 쓰레기를 분리 배출해 주는 이야기입니다."
+      },
+      {
+        "s": "Why does Taemin help Mrs. Lee with her recycling?",
+        "c": [
+          "She lives alone and has trouble carrying heavy bags.",
+          "She promised to buy him a new computer.",
+          "The recycling bins are inside his classroom.",
+          "He wants to collect metal cans for a race."
+        ],
+        "a": 0,
+        "why": "'She lives alone on the third floor and has trouble carrying heavy bags downstairs.'에 이유가 나와 있습니다."
+      },
+      {
+        "s": "What does Mrs. Lee give Taemin to thank him?",
+        "c": [
+          "A big glass bottle",
+          "Two sweet tangerines",
+          "A warm winter hat",
+          "A small wooden box"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'hands Taemin two sweet tangerines to thank him for his help.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Sora: Look, Ben! I made a new bookmark for our library books.\nBen: Oh, it looks like a tiny paper folded in half. Does it really stay inside?\nSora: Yes! There are two little magnets taped inside the paper. You clip it over the top of a page.\nBen: That is so smart! Normal paper bookmarks always slip out when I put a book in my bag.\nSora: Right! Now you will never lose your page again.",
+    "qs": [
+      {
+        "s": "What did Sora make?",
+        "c": [
+          "A paper airplane for the park",
+          "A magnetic bookmark for books",
+          "A large box for colored pencils",
+          "A birthday card for her teacher"
+        ],
+        "a": 1,
+        "why": "소라가 안에 작은 자석을 붙인 책갈피를 만들었다고 말합니다."
+      },
+      {
+        "s": "How does Sora's bookmark stay on the page?",
+        "c": [
+          "With wet glue on the bottom",
+          "With two little magnets clipped over the top",
+          "With a long string tied to the desk",
+          "With heavy tape around the whole book"
+        ],
+        "a": 1,
+        "why": "'There are two little magnets taped inside the paper. You clip it over the top of a page.'에 설명되어 있습니다."
+      },
+      {
+        "s": "What problem did Ben have with normal paper bookmarks?",
+        "c": [
+          "They were too heavy to carry.",
+          "They always slipped out inside his bag.",
+          "They cost too much money at the store.",
+          "They were too small to see in the dark."
+        ],
+        "a": 1,
+        "why": "벤이 'Normal paper bookmarks always slip out when I put a book in my bag.'라고 말합니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Animals cannot speak with human words, but they still tell us how they feel every day. A happy dog may wag its tail fast and jump up near the door. A scared cat often pulls its ears back and hides under the sofa. Learning to watch these small body signs helps people care for pets gently. When we listen with our eyes, animals feel much safer and happier around us.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Pets should learn to speak human words loudly.",
+          "Watching animal body signs helps us care for them.",
+          "Cats never hide under furniture when they are scared.",
+          "Dogs only wag their tails when they are hungry."
+        ],
+        "a": 1,
+        "why": "동물이 몸짓으로 감정을 표현하므로 이를 잘 관찰하면 반려동물을 더 따뜻하게 돌볼 수 있다는 내용입니다."
+      },
+      {
+        "s": "What does a scared cat often do?",
+        "c": [
+          "Jump up near the front door",
+          "Pull its ears back and hide under the sofa",
+          "Bark loudly at passing cars",
+          "Chase tiny balls across the yard"
+        ],
+        "a": 1,
+        "why": "'A scared cat often pulls its ears back and hides under the sofa.'에 명시되어 있습니다."
+      },
+      {
+        "s": "What happens when people pay attention to animal body signs?",
+        "c": [
+          "Animals feel safer and happier.",
+          "Pets forget how to sleep at night.",
+          "Cats stop eating warm fish.",
+          "Dogs grow longer ears quickly."
+        ],
+        "a": 0,
+        "why": "마지막 문장 'When we listen with our eyes, animals feel much safer and happier around us.'에서 확인할 수 있습니다."
+      }
+    ]
+  }
+]
