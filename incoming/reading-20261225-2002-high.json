@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Rational economic theory instructs decision-makers to evaluate choices by looking strictly forward: compare the expected future benefit of continuing a project against the additional cost required from today onward. In actual human behavior, however, past expenses exert a stubborn psychological pull long after the money has vanished. Behavioral economists call this trap the sunk cost fallacy. Imagine purchasing a nonrefundable ticket to an outdoor theater performance for sixty dollars. On the evening of the show, a freezing rainstorm sweeps across the city, and you also catch a mild fever. Staying warm in bed with hot tea is clearly preferable to shivering in soaked clothes for two hours. Yet many people force themselves out the door simply because they refuse to 'waste' the sixty dollars—even though that money is already gone whether they attend the performance or remain comfortably at home. The exact same distortion scales up to larger settings, from individuals clinging to broken older cars because they recently paid for costly repairs, to companies pouring fresh budgets into failing software initiatives solely to justify earlier investments. Recognizing a sunk cost does not mean ignoring accountability or abandoning commitments at the first sign of friction. Rather, it demands separating emotional regret over unrecoverable history from clear-eyed judgment about the future. Asking a single disciplined question—'If I had not already spent a cent on this, would I still choose to enter it today?'—often clarifies whether continuing reflects genuine promise or merely a reluctance to admit that an earlier wager did not pan out.",
+    "qs": [
+      {
+        "s": "Which of the following is the best title for the passage?",
+        "c": [
+          "How to Request Refunds for Outdoor Theater Tickets",
+          "The Sunk Cost Fallacy: Letting Past Spending Cloud Future Choices",
+          "Why Classic Car Repairs Always Increase Resale Value",
+          "Budgeting Strategies for Software Engineering Teams"
+        ],
+        "a": 1,
+        "why": "이미 지출되어 회수할 수 없는 매몰 비용(sunk cost)에 대한 미련이 미래의 합리적 판단을 흐리는 심리적 오류와 극복 질문을 설명합니다."
+      },
+      {
+        "s": "Which statement does NOT match the contents of the passage?",
+        "c": [
+          "The sixty-dollar ticket price is gone whether or not you attend the show.",
+          "Companies sometimes keep funding failing projects to justify past spending.",
+          "Rational forward-looking choices ignore additional future costs entirely.",
+          "Separating regret from judgment helps evaluate future options more clearly."
+        ],
+        "a": 2,
+        "why": "첫 문장에서 합리적 의사결정은 기대되는 미래 이익과 오늘 이후 추가로 드는 비용('the additional cost required from today onward')을 비교한다고 했으므로 3번이 불일치합니다."
+      },
+      {
+        "s": "What question does the author recommend to escape the sunk cost fallacy?",
+        "c": [
+          "Would I still enter this choice today if I had spent nothing so far?",
+          "How much money did my competitors spend on a similar project?",
+          "Can I borrow enough cash to double my original ticket purchase?",
+          "Why did the weather forecast fail to predict the rainstorm?"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'If I had not already spent a cent on this, would I still choose to enter it today?'에 그대로 제시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "During his first semester volunteering at a neighborhood after-school center, college student Daehyun thought a good tutor was measured by how many worksheets a group completed before dusk. Whenever a middle-school student hesitated over a fraction or a paragraph, Daehyun leaned across the table, pointed smoothly to the correct line, and narrated the answer before the silence could grow uncomfortable. Parents praised how neat the finished pages looked, yet Daehyun quietly noticed a troubling pattern every Thursday: the very same students froze whenever a new problem looked slightly different from Tuesday's example. One evening, the center coordinator observed his table and pulled him aside gently after the bell. 'When you rescue a student from every pause,' she said, 'you accidentally borrow the exact moment where thinking actually begins.' The very next week, Daehyun made a conscious decision to resist his strong habit of filling every uncomfortable quiet pause with instant explanations. When a quiet eighth-grader named Minsung stared blankly at a word problem, Daehyun folded his hands, counted silently to ten, and asked only one question: 'Which piece of this sentence feels clearest to you right now?' At first, Minsung shrugged, uneasy without a quick hint. A few tense seconds later, though, he slowly underlined two key numbers on his own and sketched a small labeled diagram along the narrow white margin. They finished only half as many worksheets that afternoon, yet for the first time in months, Minsung packed up his notebook grinning—because the solution actually belonged to him.",
+    "qs": [
+      {
+        "s": "What shift occurred in Daehyun's tutoring approach?",
+        "c": [
+          "He stopped using worksheets and switched strictly to video lectures.",
+          "He moved from giving quick answers to leaving space for students to think.",
+          "He asked parents to solve the fraction problems at home first.",
+          "He assigned twice as many pages to complete before dusk."
+        ],
+        "a": 1,
+        "why": "대현이는 정답을 빠르게 알려 주며 학습지 장수를 채우던 방식에서, 잠시 기다리고 질문을 던져 학생이 스스로 생각하게 돕는 방식으로 바뀌었습니다."
+      },
+      {
+        "s": "Why was Daehyun troubled by the pattern he noticed every Thursday?",
+        "c": [
+          "Students lost their notebooks before returning to the center.",
+          "Students still struggled whenever a new problem differed slightly from earlier examples.",
+          "The coordinator canceled all Thursday tutoring sessions permanently.",
+          "Parents complained that the finished worksheets looked too messy."
+        ],
+        "a": 1,
+        "why": "'the very same students froze whenever a new problem looked slightly different from Tuesday's example.'에 이유가 나와 있습니다."
+      },
+      {
+        "s": "What does 'you accidentally borrow the exact moment where thinking actually begins' mean?",
+        "c": [
+          "Interrupting a student's pause prematurely prevents independent reasoning.",
+          "Tutors should borrow textbooks from middle-school libraries before class.",
+          "Silence during tutoring always indicates that the room is too cold.",
+          "Answering questions rapidly helps students memorize diagrams faster."
+        ],
+        "a": 0,
+        "why": "학생이 고민하며 멈칫하는 순간을 참지 못하고 곧바로 정답을 알려 주면, 스스로 사고하는 결정적인 기회를 빼앗게 된다는 의미입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Elena: Before we approve the production batch for our automated balcony planter, Marcus, let's look honestly at our field notes from the ten-week home trial. The app-connected solenoid valve worked wonderfully for eight households, but two units clogged with mineral scale from hard tap water and stopped watering right during a heatwave.\nMarcus: That's frustrating, especially since we spent three months tuning the moisture probe firmware. Can we just add a finer mesh filter and push a reminder alert asking owners to descale the valve every month?\nElena: We could, though ask yourself how many busy renters will actually disassemble a plastic valve every thirty days. Meanwhile, remember the simple terracotta-and-cotton wick pot we tested as our low-tech baseline?\nMarcus: Wait—you mean the passive reservoir that didn't use a single circuit board or battery? Did it really keep the herbs alive during the same heatwave?\nElena: Every single basil plant survived without losing a leaf. Capillary action pulls moisture upward naturally as the soil dries, and the owner only tops up the glass tank once a week. Sometimes adding electronics to an age-old physical problem buys convenience on day one while quietly multiplying failure modes over year two.\nMarcus: I hate to admit it after writing so much firmware, yet engineering isn't about maximizing complexity—it's about matching the simplest reliable mechanism to the job.\nElena: Exactly. True inventiveness knows when to stop adding parts. If we pair a clean, refillable reservoir with clear water-level markings, the planter becomes quieter, cheaper, and ________.",
+    "qs": [
+      {
+        "s": "Which phrase best fills in the blank?",
+        "c": [
+          "far harder for renters to forget",
+          "almost impossible to break",
+          "completely dependent on Wi-Fi",
+          "much more expensive to ship"
+        ],
+        "a": 1,
+        "why": "전자 부품과 밸브를 덜어 내고 단순한 모세관 심지 구조로 바꾸면, 더 조용하고 저렴하며 '거의 고장 나지 않는(almost impossible to break)' 신뢰성 높은 제품이 된다는 문맥입니다."
+      },
+      {
+        "s": "Why did two of the automated valve units fail during the home trial?",
+        "c": [
+          "The glass water tanks shattered in freezing winter weather.",
+          "Mineral scale from hard tap water clogged the valves.",
+          "The baseline cotton wick absorbed all the electricity.",
+          "Homeowners refused to install the mobile firmware update."
+        ],
+        "a": 1,
+        "why": "'two units clogged with mineral scale from hard tap water and stopped watering right during a heatwave.'에 원인이 명시되어 있습니다."
+      },
+      {
+        "s": "What lesson does Marcus draw near the end of the dialogue?",
+        "c": [
+          "Good engineering matches the simplest reliable mechanism to the task.",
+          "Adding more circuit boards always prevents mineral buildup.",
+          "Herb planters cannot survive without constant Bluetooth monitoring.",
+          "Field trials are unnecessary when firmware passes lab simulations."
+        ],
+        "a": 0,
+        "why": "마커스의 말 'engineering isn't about maximizing complexity—it's about matching the simplest reliable mechanism to the job.'에 그대로 나타납니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "For decades, scientists tended to measure animal intelligence along a single ladder with human abilities perched firmly at the top. Under that framework, a species earned praise mainly when it solved puzzles that mirrored human schooling: recognizing faces in mirrors, stacking wooden blocks, or pulling strings toward a treat. Such carefully designed experiments certainly revealed remarkable cognitive flexibility in primates, dolphins, and corvids solving unfamiliar puzzle tasks inside quiet, controlled modern laboratory rooms. (1) Yet treating one species' toolkit as the universal ruler inevitably flattens the astonishing variety of minds shaped by evolution. (2) An octopus navigating a rocky crevice distributes much of its sensory processing across eight flexible arms that taste, probe, and adjust independently—a form of decentralized problem-solving completely foreign to vertebrate brains. (3) Similarly, a honeybee returning to a dark hive encodes the direction and distance of distant nectar fields in a rhythmic figure-eight dance calibrated to the shifting angle of the sun. (4) Neither creature would score highly on a written examination designed for people, yet judging them by that standard makes no more sense than rating a fish on how gracefully it climbs an oak tree. Rather than asking whether other animals are 'almost as smart as us,' contemporary biologists increasingly ask what specific survival problems a creature's own complex habitat demands it solve every day. That shift in perspective does not diminish human cognition; it simply widens our appreciation of intelligence from a narrow staircase into a sprawling landscape of distinct, finely tuned ways of knowing the world.",
+    "qs": [
+      {
+        "s": "Which of the following best summarizes the main argument of the passage?",
+        "c": [
+          "Human-centered tests underestimate diverse forms of intelligence adapted to different habitats.",
+          "Octopuses and honeybees are biologically identical in how their brains process information.",
+          "Mirror tests prove that only mammals can solve flexible survival puzzles.",
+          "Evaluating fish by climbing ability is a useful benchmark for modern biology."
+        ],
+        "a": 0,
+        "why": "인간 중심의 단일 잣대로 동물 지능을 평가하면, 각 서식지 문제에 맞춰 진화한 문어·꿀벌 등의 고유한 지능 형태를 놓치게 된다는 논지입니다."
+      },
+      {
+        "s": "Where would the following sentence best fit? \"Each nervous system is an ingenious answer to a particular way of living.\"",
+        "c": [
+          "(1)",
+          "(2)",
+          "(3)",
+          "(4)"
+        ],
+        "a": 1,
+        "why": "특정 종의 도구를 보편적 잣대로 삼는 한계를 지적한 뒤, 각 신경계가 고유한 삶의 방식에 대한 독창적 해답이라고 제시하고 문어와 꿀벌의 예시로 이어지므로 (2) 위치가 가장 자연스럽습니다."
+      },
+      {
+        "s": "How does the author describe the shift in contemporary biology's view of intelligence?",
+        "c": [
+          "From a sprawling landscape back into a single wooden ladder",
+          "From a narrow staircase to a sprawling landscape of distinct ways of knowing",
+          "From studying habitats to measuring only mirror recognition speed",
+          "From field observation to written examinations inside classrooms"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'widens our appreciation of intelligence from a narrow staircase into a sprawling landscape of distinct, finely tuned ways of knowing the world.'에 근거가 있습니다."
+      }
+    ]
+  }
+]
