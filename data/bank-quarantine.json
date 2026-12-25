@@ -328,6 +328,27 @@
   "ed27afc941f89881": "총기 소지 문맥으로 중학생 수준에 부적절함",
   "0593aa18054e72a5": "could, should, may, must 모두 문맥상 가능",
   "c9672a85e32fbc1a": "문장에 오타(keep your here -> keep you here)가 있음",
-  "bc72e67d8c8fcd32": "might, may, must, would 모두 문맥상 가능"
+  "bc72e67d8c8fcd32": "might, may, must, would 모두 문맥상 가능",
+  "f93314e85b019e13": "'comes over my place'는 전치사 to가 빠져 문법적으로 부자연스러움",
+  "b084f83281bf249a": "'did you not found'는 동사원형(find)이 와야 해 문법적으로 틀림",
+  "e7b79be856c162b5": "문맥이 부족해 보기 4개가 모두 자연스러움",
+  "cac77bbbfaa7fee1": "문맥이 부족해 learn, write, open이 모두 자연스러움",
+  "c952db8b2016e82e": "초등학생 대상 문제의 보기에 부적절한 단어(breast) 포함",
+  "1f3e2dc4aabcc336": "문맥이 부족해 보기 4개가 모두 자연스러움",
+  "caf144379ce34fb2": "'for a little long'은 문법적으로 부자연스러움",
+  "035ecd4b01bcf14e": "'on the down-low' 속어가 초등 수준에 너무 어려움",
+  "a7769a2f6c7e9330": "'give me a light'는 초등학생 수준에 부적절한 표현",
+  "35a85b1816aee157": "'comes over my place'는 전치사 to가 빠져 문법적으로 부자연스러움",
+  "df96cd311758c8d8": "문맥이 부족해 can, should, may, will이 모두 자연스러움",
+  "062bb9c8f270f064": "문맥이 부족해 보기 4개가 모두 자연스러움",
+  "1f29b9a35f95caa2": "문맥이 부족해 Can, Could, Would가 모두 자연스러움",
+  "52744a4b0cab3318": "문맥이 부족해 would, might, should가 모두 자연스러움",
+  "1818adc74c381f36": "'did you not found'는 동사원형(find)이 와야 해 문법적으로 틀림",
+  "d636f53b048b94ad": "'did you not found'는 동사원형(find)이 와야 해 문법적으로 틀림",
+  "ec5057829537f36a": "'comes over my place'는 전치사 to가 빠져 문법적으로 부자연스러움",
+  "7d68859e0395927f": "문맥이 부족해 Could, Would, Will이 모두 자연스러움",
+  "1bd217c251bb8f67": "문맥이 부족해 can, should, might가 모두 자연스러움",
+  "f91bbc18ae45163f": "문맥이 부족해 would, should, could가 모두 자연스러움",
+  "7ae01ad76dec8672": "'for a little long'은 문법적으로 부자연스러움"
  }
 }
