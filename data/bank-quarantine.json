@@ -349,6 +349,23 @@
   "7d68859e0395927f": "문맥이 부족해 Could, Would, Will이 모두 자연스러움",
   "1bd217c251bb8f67": "문맥이 부족해 can, should, might가 모두 자연스러움",
   "f91bbc18ae45163f": "문맥이 부족해 would, should, could가 모두 자연스러움",
-  "7ae01ad76dec8672": "'for a little long'은 문법적으로 부자연스러움"
+  "7ae01ad76dec8672": "'for a little long'은 문법적으로 부자연스러움",
+  "4825cf215f0842a2": "보기에 부적절한 전문 DB 명칭(pubmed)이 포함됨",
+  "7e6f2885e5153956": "보기에 부적절한 단어(breast)가 포함됨",
+  "4f9e759b30d18285": "보기에 부적절한 단어(naked)가 포함됨",
+  "171b5c3327231645": "'no faith in faith'는 뜻이 불분명하고 어색한 문장임",
+  "0774aee50a89502f": "폭력적 표현('I wish you were dead!')으로 중학생 수준에 부적절함",
+  "7f3a62ae649471c2": "음주 문맥(drinking beer)으로 중학생 수준에 부적절함",
+  "22c3c7072ee6f2b3": "약물/마약 복용 문맥(taking drugs)으로 중학생 수준에 부적절함",
+  "2f3d0054321278fe": "trip, move, choice 모두 문맥상 자연스러움",
+  "707a1f594dc70182": "음주 문맥(beer)으로 중학생 수준에 부적절함",
+  "7d82e4480e55c2c9": "can, may, must 모두 문맥상 자연스러움",
+  "cf60591edf88a755": "Should, Can, Could 모두 문맥상 자연스러움",
+  "9f5f270628de8c74": "Would, Will, Could, Can 모두 문맥상 자연스러움",
+  "23d084205e6ca274": "would, might, could 모두 문맥상 자연스러움",
+  "65a5e36e6d1bf25c": "문장 부호 오류 또는 어색한 기원문 문장임",
+  "4387dddd4c89dc2c": "would, could, might 모두 문맥상 자연스러움",
+  "adef6006b8f892a5": "will, could, can 모두 문맥상 자연스러움",
+  "f9b59d99b3f84921": "폭력적 문맥(killed your dog)으로 중학생 수준에 부적절함"
  }
 }
