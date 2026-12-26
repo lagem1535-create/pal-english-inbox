@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Friday afternoon, Dohyun and his classmates walk to the small daycare center next door. In the sunny yard, there are four wooden boxes filled with young lettuce and red cherry tomatoes. The little children love looking at the plants, so Dohyun's class helps take care of them. Dohyun fills a blue watering can and waters the dry soil gently. When the vegetables grow big, the daycare kids will pick them for a fresh salad.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Selling Tomatoes at the Market",
+          "Helping a Daycare Garden Grow",
+          "Building a Blue Watering Can",
+          "Painting Wooden Boxes on Monday"
+        ],
+        "a": 1,
+        "why": "도현이와 반 친구들이 매주 금요일 오후 어린이집 작은 텃밭에 물을 주며 돌보는 봉사 이야기입니다."
+      },
+      {
+        "s": "What grows inside the four wooden boxes?",
+        "c": [
+          "Apples and sweet pears",
+          "Lettuce and cherry tomatoes",
+          "Sunflowers and tall grass",
+          "Yellow corn and green beans"
+        ],
+        "a": 1,
+        "why": "'there are four wooden boxes filled with young lettuce and red cherry tomatoes.'에 나와 있습니다."
+      },
+      {
+        "s": "What will the daycare kids do when the vegetables grow big?",
+        "c": [
+          "Sell them to a big bakery",
+          "Pick them for a fresh salad",
+          "Give them to passing buses",
+          "Plant them inside their desks"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'the daycare kids will pick them for a fresh salad.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Jiyeon: Leo, look at the wet floor by our classroom door on rainy days.\nLeo: Yes, wet shoes leave big puddles everywhere. Someone might slip!\nJiyeon: I have a simple idea. What if we put a flat plastic tray under our shoe rack?\nLeo: Oh, then all the muddy water will drip into the tray instead of the floor.\nJiyeon: Right! After school, we can empty the tray easily and wipe it clean with a towel.",
+    "qs": [
+      {
+        "s": "What problem are Jiyeon and Leo talking about?",
+        "c": [
+          "Broken windows in the art room",
+          "Wet shoes making puddles on the floor",
+          "Cold wind blowing through the bus",
+          "Lost notebooks under the desks"
+        ],
+        "a": 1,
+        "why": "비 오는 날 젖은 신발 때문에 교실 문 앞 바닥에 물웅덩이가 생겨 미끄러울 수 있는 문제를 이야기하고 있습니다."
+      },
+      {
+        "s": "Where does Jiyeon suggest putting the flat plastic tray?",
+        "c": [
+          "On top of the teacher's desk",
+          "Under the shoe rack",
+          "Outside in the school yard",
+          "Inside her backpack"
+        ],
+        "a": 1,
+        "why": "'What if we put a flat plastic tray under our shoe rack?'라고 제안합니다."
+      },
+      {
+        "s": "What can they do with the tray after school?",
+        "c": [
+          "Fill it with warm soup",
+          "Empty it and wipe it clean",
+          "Hide it behind the piano",
+          "Use it to carry heavy books"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'we can empty the tray easily and wipe it clean with a towel.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Sea otters are some of the cutest animals living in the cold ocean. They spend almost their whole lives floating on their backs in the water. When it is time to sleep, strong waves can easily push a sleeping otter far away from its family. To stay safe, two sea otters often hold hands while they nap. This clever habit keeps them floating side by side until they wake up in the morning.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Sea otters sleep inside deep sandy caves.",
+          "Sea otters hold hands so they stay together while sleeping.",
+          "Strong waves keep sea otters warm during winter.",
+          "Ocean fish always wake sea otters up early."
+        ],
+        "a": 1,
+        "why": "해달이 잠잘 때 파도에 떠밀려 떨어지지 않기 위해 서로 손을 잡고 잔다는 내용입니다."
+      },
+      {
+        "s": "How do sea otters usually float in the water?",
+        "c": [
+          "On their backs",
+          "Standing straight up",
+          "Holding onto passing boats",
+          "Hiding under flat rocks"
+        ],
+        "a": 0,
+        "why": "'They spend almost their whole lives floating on their backs in the water.'라고 적혀 있습니다."
+      },
+      {
+        "s": "What could happen if sea otters did not hold hands when sleeping?",
+        "c": [
+          "They would forget how to swim fast.",
+          "Strong waves could push them away from their family.",
+          "Their soft fur would turn bright green.",
+          "They would fall asleep on the dry beach."
+        ],
+        "a": 1,
+        "why": "'strong waves can easily push a sleeping otter far away from its family.'에 이유가 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "When you look up at the night sky, the Moon seems to change its shape every week. Sometimes it looks like a bright round circle. Other times it looks like a thin banana or half a pie. In truth, the Moon is always round like a ball. It does not make its own light. We see it because sunlight shines on it. As the Moon travels around Earth, we see different bright parts each night.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "How astronauts build houses on the Moon",
+          "Why the Moon looks like it changes shape",
+          "The names of the brightest stars in summer",
+          "Why sunlight never reaches Earth at night"
+        ],
+        "a": 1,
+        "why": "달의 실제 모양은 둥글지만, 태양 빛을 받아 반사하는 부분이 지구에서 다르게 보여 모양이 바뀌는 것처럼 보인다는 설명입니다."
+      },
+      {
+        "s": "What is the real shape of the Moon?",
+        "c": [
+          "Flat like a thin banana",
+          "Square like a cardboard box",
+          "Round like a ball",
+          "Shaped like half a pie"
+        ],
+        "a": 2,
+        "why": "'In truth, the Moon is always round like a ball.'에 명시되어 있습니다."
+      },
+      {
+        "s": "Why are we able to see the Moon shining in the sky?",
+        "c": [
+          "It has thousands of electric lamps inside.",
+          "Sunlight shines on it.",
+          "City streetlights reach up to space.",
+          "Earth pushes bright clouds around it."
+        ],
+        "a": 1,
+        "why": "'It does not make its own light. We see it because sunlight shines on it.'에 근거가 있습니다."
+      }
+    ]
+  }
+]
