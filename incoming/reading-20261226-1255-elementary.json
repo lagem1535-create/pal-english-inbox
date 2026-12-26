@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Sunday afternoon, I collect colorful fallen leaves from the park behind my house and press them carefully inside a thick old dictionary. After two weeks, the leaves turn flat and crisp like delicate paper art. Last week, I glued a bright golden ginkgo leaf onto a blank card and gave it to my grandma for her birthday!",
+    "qs": [
+      {
+        "s": "Where does the writer press the colorful fallen leaves?",
+        "c": [
+          "Inside a thick old dictionary",
+          "Under the kitchen table",
+          "Inside a cold freezer",
+          "On top of the school desk"
+        ],
+        "a": 0,
+        "why": "첫 문장에서 두꺼운 오래된 사전 안에 나뭇잎을 넣어 눌러 둔다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Windy Weekend Warning! Strong cool breezes will blow across our town starting Saturday morning at 9:00 a.m. Please bring lightweight flower pots and empty watering cans inside from balconies so they do not tip over. If you walk outside to buy groceries, zip up your warm jacket, tie back long hair, and hold onto your hat tightly!",
+    "qs": [
+      {
+        "s": "What should families bring inside from balconies on Saturday?",
+        "c": [
+          "Heavy wooden beds",
+          "Lightweight flower pots and watering cans",
+          "Winter bicycles",
+          "Large cardboard boxes of books"
+        ],
+        "a": 1,
+        "why": "가벼운 화분과 빈 물뿌리개가 넘어지지 않게 발코니 안으로 들여놓으라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Yuna: Wow, your wooden birdhouse looks like a tiny yellow cottage!\nDoyun: Thanks! I painted tiny red flowers right above the round doorway.\nYuna: Did you use regular watercolors on the wood?\nDoyun: No, my dad helped me pick thick acrylic paint so the colors stay bright even when it rains outside.",
+    "qs": [
+      {
+        "s": "Why did Doyun choose thick acrylic paint for the birdhouse?",
+        "c": [
+          "Because it smells like sweet strawberries",
+          "So the colors stay bright even in the rain",
+          "Because watercolors are banned at home",
+          "So squirrels can eat the roof"
+        ],
+        "a": 1,
+        "why": "도윤이가 비가 와도 색이 선명하게 유지되도록 두꺼운 아크릴 물감을 골랐다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "New Pocket Park Opening! Our town turned a dusty empty corner beside Maple Bakery into a cheerful mini park with three curved wooden benches, a sparkling drinking fountain, and tall evergreen bushes. Come visit this Saturday at 10:00 a.m. for free warm corn soup and a quick ribbon-cutting song performed by our neighborhood elementary choir!",
+    "qs": [
+      {
+        "s": "Where is the new pocket park located?",
+        "c": [
+          "Inside the subway tunnel",
+          "Beside Maple Bakery",
+          "Behind the town airport",
+          "On top of the school roof"
+        ],
+        "a": 1,
+        "why": "메이플 베이커리 옆 빈 터를 작은 공원으로 바꿨다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Cactus plants grow happily inside hot sunny deserts where rain barely falls for many months. Unlike leafy garden roses that lose water quickly through wide petals, a cactus stores cool rainwater inside its thick spongy green stem! Sharp pointy spines cover the outside to shade the skin slightly and keep thirsty desert animals from biting into it.",
+    "qs": [
+      {
+        "s": "Where does a cactus store rainwater in hot dry deserts?",
+        "c": [
+          "Inside thin falling leaves",
+          "Inside its thick spongy green stem",
+          "Underneath small blue flowers",
+          "Inside hollow wooden roots"
+        ],
+        "a": 1,
+        "why": "선인장은 두껍고 스펀지 같은 초록색 줄기 안에 빗물을 저장한다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Floating Paperclip Trick! Fill a small cereal bowl to the brim with cool tap water. If you drop a metal paperclip straight in, it sinks right away because steel is heavier than water. Instead, lay a small square of dry tissue flat on the surface and gently place the clip on top. As the tissue sinks slowly, the dry clip floats magically!",
+    "qs": [
+      {
+        "s": "What helps the metal paperclip stay floating on top of the water?",
+        "c": [
+          "Warm salt added to the bowl",
+          "A small dry tissue placed gently underneath first",
+          "A strong magnet held above the table",
+          "Ten drops of yellow soap"
+        ],
+        "a": 1,
+        "why": "마른 휴지 위에 클립을 조심스레 올려놓으면 휴지가 가라앉은 뒤 클립이 떠 있게 된다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Book Swap Friday! Have you finished reading a fun chapter book or comic sitting dusty on your shelf? Bring up to three clean books to the school courtyard table this Friday during lunch recess. For every book you share, you will receive one green swap ticket to pick a brand-new story brought by a classmate!",
+    "qs": [
+      {
+        "s": "How many clean books can each student bring to Book Swap Friday?",
+        "c": [
+          "Up to three books",
+          "At least ten books",
+          "Only one comic book",
+          "Twenty library books"
+        ],
+        "a": 0,
+        "why": "지문에서 깨끗한 책을 최대 세 권까지(up to three clean books) 가져올 수 있다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Ben: Should I spend my five-dollar birthday bill on a giant lollipop today?\nSomi: Wait—remember you wanted that cool soccer sticker book at the bookstore?\nBen: Oh right! That book costs ten dollars, so if I save today, I will already be halfway there.\nSomi: Good plan! Smart saving feels way better than a snack that disappears fast.",
+    "qs": [
+      {
+        "s": "How much does the soccer sticker book at the bookstore cost?",
+        "c": [
+          "Three dollars",
+          "Five dollars",
+          "Ten dollars",
+          "Fifteen dollars"
+        ],
+        "a": 2,
+        "why": "벤이 그 책은 10달러라서 오늘 모으면 절반을 채우는 셈이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Sunny Seniors Card Making! Brighten a neighbor's chilly winter morning by creating cheerful handwritten greeting cards at the Youth Center art table this Tuesday from 4:00 p.m. to 5:00 p.m. Colorful paper, glitter pens, and animal stickers are ready for everyone. All finished cards will be delivered personally to grandparents living near our town park on Wednesday!",
+    "qs": [
+      {
+        "s": "Who will receive the cheerful greeting cards on Wednesday?",
+        "c": [
+          "Students at a distant college",
+          "Grandparents living near the town park",
+          "Drivers working at the bus station",
+          "Chefs inside the school kitchen"
+        ],
+        "a": 1,
+        "why": "수요일에 동네 공원 근처에 사시는 할머니·할아버지께 직접 전달할 예정이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Over one hundred years ago, driving a car through heavy rain was tricky because glass windshields turned blurry fast. Drivers actually had to stop every few minutes just to wipe raindrops off by hand! An inventor named Mary Anderson noticed streetcar drivers struggling in sleet and designed a clever swinging rubber blade moved from inside. That simple idea became the windshield wiper!",
+    "qs": [
+      {
+        "s": "What problem inspired Mary Anderson to invent the windshield wiper?",
+        "c": [
+          "Drivers struggled to see clearly through wet, blurry windshields.",
+          "Cars needed brighter headlights during sunny noon hours.",
+          "Rainy roads made wooden wheels float upward.",
+          "Streetcars could not carry warm winter coats."
+        ],
+        "a": 0,
+        "why": "비나 진눈깨비가 올 때 앞유리가 흐려져 운전자가 잘 보지 못하는 문제를 보고 와이퍼를 고안했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Honeybees are tiny flying builders that work together inside busy golden hives. Inside each hive, bees shape thousands of neat six-sided wax rooms called hexagons. Scientists discovered that hexagons hold the largest amount of sweet honey while using the smallest amount of beeswax! Those clever shapes make the honeycomb light, strong, and perfectly tidy for baby bees.",
+    "qs": [
+      {
+        "s": "How many sides does each tiny wax room inside a beehive have?",
+        "c": [
+          "Four sides",
+          "Five sides",
+          "Six sides",
+          "Eight sides"
+        ],
+        "a": 2,
+        "why": "지문에서 꿀벌이 육각형(six-sided) 밀랍 방을 만든다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Do you know why Mars is often nicknamed the Red Planet in science books? Thick dusty soil covering the rocky surface of Mars contains huge amounts of iron oxide—the exact same reddish powder found on rusty old bicycles left outside in the rain! When sunlight shines across that rusty desert ground, Mars glows soft orange-red in our night sky.",
+    "qs": [
+      {
+        "s": "What gives Mars its soft orange-red color in the night sky?",
+        "c": [
+          "Fields of bright red strawberries",
+          "Dusty soil rich in iron oxide (rust)",
+          "Giant swimming pools of tomato soup",
+          "Warm lava lamps floating above clouds"
+        ],
+        "a": 1,
+        "why": "화성 표면의 흙에 붉은빛을 띠는 산화철(녹) 성분이 많기 때문이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "On chilly afternoons, nothing warms my hands faster than homemade pumpkin soup cooked by my mom. She steams sweet yellow pumpkin cubes until soft, blends them smoothly with warm milk, and sprinkles a tiny pinch of cinnamon on top. I love dipping crisp toasted garlic bread straight into the bowl until every last golden spoonful disappears!",
+    "qs": [
+      {
+        "s": "What does the writer like dipping into the warm pumpkin soup?",
+        "c": [
+          "Cold apple slices",
+          "Crisp toasted garlic bread",
+          "Sweet vanilla ice cream",
+          "Fresh cucumber sticks"
+        ],
+        "a": 1,
+        "why": "마지막 문장에서 바삭한 마늘빵 토스트를 수프에 찍어 먹는 것을 좋아한다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Saturday Table Tennis Clinic! Want to learn fast serves, neat forehand hits, and friendly rally skills indoors away from winter cold? Coach Park invites beginners in Grades 4 through 6 to Gym B from 10:00 a.m. to 11:30 a.m. Extra wooden paddles and bright orange balls will be ready to borrow. Please wear clean indoor gym shoes!",
+    "qs": [
+      {
+        "s": "Where will the Saturday Table Tennis Clinic take place?",
+        "c": [
+          "On the west soccer field",
+          "In Gym B",
+          "Inside the music room",
+          "At Central Park"
+        ],
+        "a": 1,
+        "why": "지문에서 B 체육관(Gym B)에서 오전 10시부터 열린다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "A xylophone makes bright, joyful musical notes using wooden bars lined neatly from longest to shortest like tiny steps! When a player taps a bar gently with a soft mallet, the wood vibrates quickly back and forth to send sound waves into the air. Long wide bars make deep low notes, while short narrow bars sing crisp high notes!",
+    "qs": [
+      {
+        "s": "Which wooden bars on a xylophone produce crisp high notes?",
+        "c": [
+          "The longest wide bars",
+          "The short narrow bars",
+          "Only the painted plastic stands",
+          "The heavy metal handles"
+        ],
+        "a": 1,
+        "why": "짧고 좁은 나무 막대가 맑고 높은 음을 낸다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Give Paper a Second Life! Before tossing a worksheet into the blue recycling bin, check the back side first! If the back is blank and clean, stack it neatly inside our classroom 'Scratch Paper Tray.' Students can use those extra sheets to draw comic doodles, practice multiplication facts, or fold neat origami airplanes while saving real forest trees!",
+    "qs": [
+      {
+        "s": "Where should students place worksheets that have a blank back side?",
+        "c": [
+          "Inside the trash can",
+          "Inside the Scratch Paper Tray",
+          "Under the hallway sink",
+          "Inside the outdoor mailbox"
+        ],
+        "a": 1,
+        "why": "뒷면이 깨끗하면 교실의 이면지함(Scratch Paper Tray)에 차곡차곡 쌓아 두라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Solar-powered calculators work wonderfully without ever needing disposable batteries swapped from a drawer! If you look closely near the top edge of the calculator, you will spot a dark shiny strip called a solar cell. That clever glass strip catches room light or bright sunshine and turns it straight into tiny electric power to light up the numbers!",
+    "qs": [
+      {
+        "s": "What powers a solar calculator without using disposable batteries?",
+        "c": [
+          "A tiny spinning windmill",
+          "A dark solar cell that catches light",
+          "Cold tap water from a faucet",
+          "Two strong horseshoe magnets"
+        ],
+        "a": 1,
+        "why": "위쪽 가장자리의 태양 전지가 햇빛이나 실내 조명을 받아 전기로 바꾼다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Thousands of years ago in ancient Egypt, kids and adults did not have smooth white notebooks made from wood pulp. Instead, clever makers sliced tall green river plants called papyrus into thin flat strips. They laid the strips crisscross, pressed them flat under heavy stones in warm sunlight, and dried them into sturdy tan scrolls ready for brushing ink!",
+    "qs": [
+      {
+        "s": "What plant did ancient Egyptians use to make writing scrolls?",
+        "c": [
+          "Tall green papyrus plants",
+          "Sweet yellow corn stalks",
+          "Tiny desert cactus flowers",
+          "Soft red maple leaves"
+        ],
+        "a": 0,
+        "why": "강가의 파피루스 식물을 얇게 썰어 겹치고 눌러 말려 두루마리 종이를 만들었다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Bakers wake up long before bright morning sunlight even touches neighborhood sidewalks! Inside warm kitchens smelling of sweet butter and toasted flour, bakers mix giant bowls of soft dough, shape crusty round loaves, and slide golden trays carefully into glowing ovens. By seven o'clock, fresh warm bread waits neatly on wooden shelves for families heading off to school and work.",
+    "qs": [
+      {
+        "s": "What time is fresh warm bread ready on wooden shelves?",
+        "c": [
+          "By seven o'clock in the morning",
+          "At two o'clock in the afternoon",
+          "At midnight every Sunday",
+          "Only during summer holidays"
+        ],
+        "a": 0,
+        "why": "오전 7시쯤이면 신선하고 따뜻한 빵이 나무 선반에 준비된다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Last summer, our family rode a bright orange ferry boat out to a tiny peaceful island famous for white seashells. Standing beside the railing, I felt salty sea wind brush across my forehead while frothy white waves splashed below. We packed cold rice balls in a blue cooler and ate lunch happily beneath a shady stone lighthouse overlooking the sparkling bay!",
+    "qs": [
+      {
+        "s": "Where did the family eat their cold rice ball lunch?",
+        "c": [
+          "Inside the ferry engine room",
+          "Beneath a shady stone lighthouse",
+          "At a noisy bus terminal",
+          "Inside a tall department store"
+        ],
+        "a": 1,
+        "why": "마지막 문장에서 시원한 그늘이 진 돌 등대 아래에서 점심을 먹었다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Eating a bright colorful breakfast gives your body the morning fuel it needs to run, think, and smile at school. When you skip breakfast and rush out the door with an empty stomach, your energy drops fast before second period even begins! Try building a rainbow plate with simple foods from home: sliced yellow banana, crunchy toasted whole-grain bread, a warm boiled egg, and a cool glass of milk. Those healthy ingredients work together quietly like tiny power batteries inside your tummy. Kids who eat a calm breakfast feel steadier during gym class and remember fun science facts much better all morning long!",
+    "qs": [
+      {
+        "s": "What happens when you skip breakfast and leave with an empty stomach?",
+        "c": [
+          "Your energy drops fast before second period.",
+          "Your backpack suddenly feels lighter.",
+          "Math homework finishes itself.",
+          "You run twice as fast during gym class."
+        ],
+        "a": 0,
+        "why": "아침을 거르면 2교시가 시작되기도 전에 에너지가 빨리 떨어진다고 했습니다."
+      },
+      {
+        "s": "Which food is mentioned as part of the rainbow breakfast plate?",
+        "c": [
+          "Sliced yellow banana and a boiled egg",
+          "Giant chocolate donuts",
+          "Spicy potato chips",
+          "Cold fizzy soda"
+        ],
+        "a": 0,
+        "why": "바나나, 통곡물 토스트, 삶은 달걀, 우유를 예로 들었습니다."
+      },
+      {
+        "s": "How do kids who eat a calm breakfast feel at school?",
+        "c": [
+          "Steadier in gym class and better at remembering facts",
+          "Sleepier than kids who stayed up late",
+          "Hungrier right before first period",
+          "Too busy to smile at friends"
+        ],
+        "a": 0,
+        "why": "체육 시간에 더 든든하고 과학 사실도 훨씬 잘 기억한다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every Wednesday afternoon, our school opens a cozy 'Quiet Puzzle Corner' inside the library annex for students who enjoy peaceful breaks. Instead of shouting on the soccer field, my classmates and I gather around a round wooden table to solve colorful map puzzles and animal brainteasers. Last week, we worked as a team of four to finish a huge five-hundred-piece ocean puzzle showing glowing whales and coral reefs! Whenever someone snapped a tricky blue corner piece into place, we all cheered softly with quiet jazz hands. Working together calmly helped me make two wonderful new friends from different homerooms!",
+    "qs": [
+      {
+        "s": "When does the school open the Quiet Puzzle Corner?",
+        "c": [
+          "Every Monday morning",
+          "Every Wednesday afternoon",
+          "Every Saturday night",
+          "Only on snowy holidays"
+        ],
+        "a": 1,
+        "why": "첫 문장에서 매주 수요일 오후마다 도서관 별관에 문을 연다고 했습니다."
+      },
+      {
+        "s": "How many pieces did the big ocean puzzle have?",
+        "c": [
+          "One hundred pieces",
+          "Two hundred pieces",
+          "Five hundred pieces",
+          "One thousand pieces"
+        ],
+        "a": 2,
+        "why": "500조각짜리 커다란 바다 퍼즐을 함께 완성했다고 했습니다."
+      },
+      {
+        "s": "How did the students cheer softly inside the library annex?",
+        "c": [
+          "By blowing loud brass whistles",
+          "With quiet jazz hands",
+          "By jumping on wooden tables",
+          "By ringing the classroom bell"
+        ],
+        "a": 1,
+        "why": "도서관 안이므로 조용히 손을 흔드는(quiet jazz hands) 동작으로 응원했다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Last Saturday, our whole family spent a sunny morning reorganizing our tiny balcony garden for winter. My dad brushed dry soil from the wooden planter boxes, while my mom tucked cozy burlap covers around our sleepy rosemary bush. My job was sweeping up stray pebbles and labeling three fresh pots of green lettuce with colorful popsicle sticks! After working together for nearly two hours, the clean balcony sparkled brightly in the cool noon sunshine. To celebrate our teamwork, my mom warmed four bowls of sweet red bean porridge at the kitchen table. Even simple chores feel joyful when everyone lends a helping hand!",
+    "qs": [
+      {
+        "s": "What did the writer use to label the three fresh pots of lettuce?",
+        "c": [
+          "Shiny silver spoons",
+          "Colorful popsicle sticks",
+          "Old newspaper strips",
+          "Plastic bottle caps"
+        ],
+        "a": 1,
+        "why": "알록달록한 아이스크림 막대(popsicle sticks)로 상추 화분 이름표를 만들었다고 했습니다."
+      },
+      {
+        "s": "How long did the family work together on the balcony?",
+        "c": [
+          "Ten minutes",
+          "Thirty minutes",
+          "Nearly two hours",
+          "One full weekend"
+        ],
+        "a": 2,
+        "why": "거의 2시간 동안 함께 정리했다고 했습니다."
+      },
+      {
+        "s": "What warm treat did Mom serve to celebrate their teamwork?",
+        "c": [
+          "Sweet red bean porridge",
+          "Cold blueberry smoothies",
+          "Crispy French fries",
+          "Spicy cheese noodles"
+        ],
+        "a": 0,
+        "why": "달콤한 팥죽 네 그릇을 따뜻하게 데워 나누어 먹었다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Yesterday afternoon, I accidentally tripped near the front bicycle rack and spilled my whole stack of neatly drawn comic pages onto the damp sidewalk. Before I could even gather my scattered papers, my classmate Minji ran over and helped scoop up every single sheet before the wind blew them away. She even noticed my favorite rocket drawing had a tiny muddy spot and lent me her clean white eraser from her pencil pouch. Afterward, we walked toward the bus stop chatting happily about space heroes. A small act of kindness from a friend can turn a clumsy afternoon into a bright memory!",
+    "qs": [
+      {
+        "s": "What did the writer accidentally drop onto the damp sidewalk?",
+        "c": [
+          "A box of warm muffins",
+          "A stack of neatly drawn comic pages",
+          "Two shiny soccer balls",
+          "A glass jar of blue paint"
+        ],
+        "a": 1,
+        "why": "직접 그린 만화 페이지 묶음을 바닥에 떨어뜨렸다고 했습니다."
+      },
+      {
+        "s": "What did Minji lend the writer to clean the muddy spot?",
+        "c": [
+          "A clean white eraser",
+          "A pair of green scissors",
+          "A wet yellow towel",
+          "A new silver ruler"
+        ],
+        "a": 0,
+        "why": "필통에서 깨끗한 흰색 지우개를 빌려주었다고 했습니다."
+      },
+      {
+        "s": "What did the writer and Minji chat about while walking to the bus stop?",
+        "c": [
+          "Space heroes",
+          "Math homework",
+          "Winter vegetables",
+          "Piano exams"
+        ],
+        "a": 0,
+        "why": "버스 정류장으로 걸어가며 우주 영웅들 이야기를 즐겁게 나누었다고 했습니다."
+      }
+    ]
+  }
+]
