@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "When a heavy snowstorm covered the neighborhood overnight, most students stayed under warm blankets watching cartoons. However, Junho and three friends from his school volunteer club put on waterproof boots, grabbed wide plastic shovels, and met outside at eight o'clock. They knew that many elderly residents walked from the corner bus stop to the small neighborhood clinic every morning. Ice hidden under fresh snow made that narrow sidewalk dangerous. Working in pairs, the students cleared a smooth path down the entire block and sprinkled a thin layer of sand on the slippery slope near the entrance. By the time the clinic opened its doors, an older woman holding a cane walked slowly up the clean path without slipping once. Her grateful wave warmed the boys far more than any mug of hot cocoa.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Watching Cartoons During a Snowstorm",
+          "Clearing a Safe Path for Neighbors",
+          "How to Buy Waterproof Winter Boots",
+          "Waiting at a Late Corner Bus Stop"
+        ],
+        "a": 1,
+        "why": "눈이 많이 온 아침, 준호와 친구들이 어르신들이 안전하게 동네 의원에 갈 수 있도록 눈을 치우고 모래를 뿌린 봉사 이야기입니다."
+      },
+      {
+        "s": "Why did the students sprinkle sand near the clinic entrance?",
+        "c": [
+          "To decorate the front yard for spring",
+          "To make the slippery slope safer to walk on",
+          "To hide the plastic shovels from the wind",
+          "To measure how deep the fresh snow was"
+        ],
+        "a": 1,
+        "why": "'sprinkled a thin layer of sand on the slippery slope near the entrance.'가 미끄러움을 방지하기 위한 행동임을 알 수 있습니다."
+      },
+      {
+        "s": "Who walked safely up the cleared path when the clinic opened?",
+        "c": [
+          "A young doctor carrying heavy boxes",
+          "An older woman holding a cane",
+          "A bus driver looking for breakfast",
+          "A child riding a bright red bicycle"
+        ],
+        "a": 1,
+        "why": "'an older woman holding a cane walked slowly up the clean path without slipping once.'에 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minseo: Taewoo, my desk always looks messy because my phone charger and laptop cables get tangled together.\nTaewoo: I had the exact same problem last month until I made a simple cable holder from an empty paper towel roll.\nMinseo: A paper towel roll? How does a cardboard tube keep cables neat?\nTaewoo: You cut the tube in half, cover the outside with patterned paper so it looks nice, and glue it upright inside a small box lid. Then you coil each extra cable and slip it into its own tube.\nMinseo: Wait—that means they never knot together, and you can label the front of each tube with the charger's name!\nTaewoo: Right! Best of all, it costs practically nothing and keeps thick cardboard out of the trash.\nMinseo: I'm definitely trying that this weekend.",
+    "qs": [
+      {
+        "s": "What problem did Minseo have on her desk?",
+        "c": [
+          "Her desk lamp was too bright for reading.",
+          "Her charger and laptop cables kept getting tangled.",
+          "She lost all her patterned wrapping paper.",
+          "Her box lid broke during art class."
+        ],
+        "a": 1,
+        "why": "민서가 첫 문장에서 'my phone charger and laptop cables get tangled together.'라고 고민을 말합니다."
+      },
+      {
+        "s": "How did Taewoo make his simple cable holder?",
+        "c": [
+          "By gluing cut paper towel tubes upright inside a small box lid",
+          "By tying all the cables together with thick rubber bands",
+          "By buying a heavy metal stand from a computer shop",
+          "By hiding loose cords inside an empty plastic bottle"
+        ],
+        "a": 0,
+        "why": "'You cut the tube in half, cover the outside with patterned paper... and glue it upright inside a small box lid.'라고 설명합니다."
+      },
+      {
+        "s": "Which benefit of the organizer is NOT mentioned?",
+        "c": [
+          "It keeps cables from knotting together.",
+          "It costs practically nothing to make.",
+          "It keeps cardboard out of the trash.",
+          "It charges phone batteries twice as fast."
+        ],
+        "a": 3,
+        "why": "휴대폰 배터리 충전 속도가 빨라진다는 내용은 대화 어디에도 나오지 않습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Every spring and autumn, millions of songbirds travel thousands of kilometers at night to reach warmer homes. For centuries, they navigated safely by reading the faint light of the stars and the Moon. Today, however, bright office towers and billboards flood the night sky with artificial glare. Confused by the glowing glass, many tired birds fly in circles around tall buildings or crash into windows they cannot see. Fortunately, solving this problem does not require turning cities completely dark. Simply switching off empty office lights after midnight during peak migration weeks—and pointing outdoor streetlamps downward instead of up into the clouds—saves countless birds while also lowering wasted electricity. Protecting wildlife does not always demand huge sacrifices; sometimes, flipping a switch at the right time makes all the difference.",
+    "qs": [
+      {
+        "s": "What is the author's main argument?",
+        "c": [
+          "Songbirds should stop migrating during spring and autumn.",
+          "Simple lighting changes at night can protect migrating birds and save energy.",
+          "All tall office towers must be torn down to help wildlife.",
+          "Artificial glare helps birds locate warmer homes faster."
+        ],
+        "a": 1,
+        "why": "이동 시기에 빈 사무실 불을 끄고 가로등을 아래로 향하게 하는 간단한 조명 개선으로 철새를 보호하고 전기도 절약할 수 있다는 주장입니다."
+      },
+      {
+        "s": "How did songbirds traditionally navigate during their night journeys?",
+        "c": [
+          "By following bright neon billboards",
+          "By reading the faint light of the stars and the Moon",
+          "By listening to noisy highway traffic",
+          "By watching the reflections on glass towers"
+        ],
+        "a": 1,
+        "why": "'they navigated safely by reading the faint light of the stars and the Moon.'에 근거가 있습니다."
+      },
+      {
+        "s": "What lighting adjustment is recommended for outdoor streetlamps?",
+        "c": [
+          "Pointing them downward instead of up into the sky",
+          "Replacing them with brighter upward spotlights",
+          "Keeping them flashing rapidly until sunrise",
+          "Painting the glass bulbs bright red"
+        ],
+        "a": 0,
+        "why": "'pointing outdoor streetlamps downward instead of up into the clouds'라고 제안합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Floating effortlessly inside a space station might look like an easy vacation from gravity, yet it poses a surprising challenge for the human body. On Earth, walking, climbing stairs, and even standing quietly force your leg muscles and bones to work constantly against gravity. In microgravity, those daily loads disappear almost completely. Without regular resistance, astronauts can lose noticeable muscle strength and bone density within just a few weeks. To stay healthy for their eventual return to Earth, space station crews exercise for roughly two hours every single day. They strap themselves onto a special treadmill with elastic cords so they do not float away, pedal stationary bikes, and lift loads created by vacuum cylinders rather than heavy iron weights. Daily workouts in orbit are just as important as conducting science experiments.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How astronauts cook meals while floating in orbit",
+          "Why and how astronauts exercise in microgravity",
+          "The cost of shipping heavy iron weights to space",
+          "How to build elastic cords for mountain climbing"
+        ],
+        "a": 1,
+        "why": "미세 중력에서 근육과 뼈가 약해지는 이유와, 우주비행사들이 이를 막기 위해 매일 2시간씩 어떻게 운동하는지 설명합니다."
+      },
+      {
+        "s": "Why do astronauts strap themselves to the treadmill with elastic cords?",
+        "c": [
+          "To make their running shoes look brighter",
+          "So they do not float away while running",
+          "To slow down the speed of the space station",
+          "To charge the treadmill battery faster"
+        ],
+        "a": 1,
+        "why": "'They strap themselves onto a special treadmill with elastic cords so they do not float away'에 이유가 명시되어 있습니다."
+      },
+      {
+        "s": "What happens if astronauts skip regular resistance exercise in space?",
+        "c": [
+          "They lose muscle strength and bone density.",
+          "They grow twice as tall within one afternoon.",
+          "They forget how to ride stationary bikes on Earth.",
+          "Their vacuum cylinders stop holding air."
+        ],
+        "a": 0,
+        "why": "'Without regular resistance, astronauts can lose noticeable muscle strength and bone density within just a few weeks.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
