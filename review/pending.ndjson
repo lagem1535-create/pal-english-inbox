@@ -1,300 +1,300 @@
-{"id":"5ec31bf75b91a91d","lv":"elementary","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nThey wanted to talk to their _____.","c":["child","childrens","children","childs"],"정답":"children"}
-{"id":"c47b3d6c7a06fbba","lv":"elementary","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI couldn't have done that _____.","c":["better","more good","good","best"],"정답":"better"}
-{"id":"c8beeabc52f49150","lv":"elementary","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI can show you a _____ time.","c":["good","best","better","more good"],"정답":"better"}
-{"id":"3b7f85ff42bdecdf","lv":"elementary","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI got a _____ offer.","c":["best","better","more good","good"],"정답":"better"}
-{"id":"90efbe6c7310a2d6","lv":"elementary","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nIt's _____ to give than to receive.","c":["more good","better","best","good"],"정답":"better"}
-{"id":"984329ad2d7b11a4","lv":"elementary","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nYou understand me _____.","c":["best","better","more good","good"],"정답":"best"}
-{"id":"b47d093281832fa3","lv":"elementary","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nThere's no _____ option.","c":["best","better","good","more good"],"정답":"better"}
-{"id":"88f8dab87c7d30f9","lv":"elementary","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nIt's _____ here than there.","c":["more good","good","best","better"],"정답":"better"}
-{"id":"3532796f4fb6c253","lv":"elementary","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [write]의 품사는?\nI'm going to [write] down the address.","c":["동사","관사","형용사","부사"],"정답":"동사"}
-{"id":"72ff177c4681ed5a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI wish I was more _____.","c":["truth","patient","sleep","essential"],"정답":"patient"}
-{"id":"bc2e4086fed43d93","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom and I have _____ so hard.","c":["adopted","edited","treated","worked"],"정답":"worked"}
-{"id":"2e31653263422dad","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom _____ a lot of hotels.","c":["runs","jokes","courts","dress"],"정답":"runs"}
-{"id":"2c1df8fe43d84813","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nMy friend has a _____.","c":["cast","fish","nature","lake"],"정답":"fish"}
-{"id":"22fd601ad940b78a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nListen to this _____ if you like!","c":["grand","allow","floor","song"],"정답":"song"}
-{"id":"8970ef47b84c4a6a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou have to _____ their trust.","c":["poetry","thirty","ratio","earn"],"정답":"earn"}
-{"id":"c2f804602142208e","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nMary said she's been _____ not do that again.","c":["asked","joined","located","listed"],"정답":"asked"}
-{"id":"b1ad4198dd5336c6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ a bottle of wine to take to the party.","c":["teach","lane","snow","bought"],"정답":"bought"}
-{"id":"c2cf5b301792a9c9","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThey can't _____ reality.","c":["touch","handle","flexible","promote"],"정답":"handle"}
-{"id":"095b338297917cb0","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThis morning, I gave her a _____ into town.","c":["flag","ride","bang","alpha"],"정답":"ride"}
-{"id":"a7d5a48bef29ba33","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe usually _____ to school on foot.","c":["thus","allows","cells","goes"],"정답":"goes"}
-{"id":"dd05e7a59569475a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom could become very _____ soon.","c":["rich","wine","alaska","forgot"],"정답":"rich"}
-{"id":"2dc9571c17f81043","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThank you for your _____.","c":["minneapolis","contributions","newsletters","researchers"],"정답":"contributions"}
-{"id":"7369a39a7aa1fd65","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDid you see the _____?","c":["peter","consider","poster","counter"],"정답":"poster"}
-{"id":"2b6c3b7262c8b1ec","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI like _____ golf.","c":["playing","parking","binding","giving"],"정답":"playing"}
-{"id":"cf4e7396efd52380","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ him was probably a bad idea.","c":["King","Dating","Selling","Growing"],"정답":"Dating"}
-{"id":"a15293ac87b014a9","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI wish I'd never been _____.","c":["born","magic","origin","cold"],"정답":"born"}
-{"id":"43a07088c7508188","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou're a _____ guy, aren't you?","c":["friendly","finally","supply","likely"],"정답":"friendly"}
-{"id":"8a6e58a13df19e70","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI don't have to go to school _____.","c":["governor","confirm","terror","tomorrow"],"정답":"tomorrow"}
-{"id":"6141dca197b48330","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI've been _____ to do that for a long time.","c":["running","trying","driving","funding"],"정답":"trying"}
-{"id":"0f84ac26f9def27c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nShe _____ in the bad part of town.","c":["lives","ratings","virus","cities"],"정답":"lives"}
-{"id":"69e95d13b2b521e9","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThey come here every day towards _____.","c":["financing","eating","evening","booking"],"정답":"evening"}
-{"id":"0e727ad4b05d9274","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIt was _____ for me.","c":["instant","utility","opinion","difficult"],"정답":"difficult"}
-{"id":"b0a03956d7197d99","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom always _____ everything.","c":["wants","sheets","films","allows"],"정답":"wants"}
-{"id":"a7ba40f1a2dcff85","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI could have done this without your _____.","c":["recreation","annotation","integration","permission"],"정답":"permission"}
-{"id":"3dd8505ec92cb418","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe _____ sat on my desk.","c":["writer","designer","matter","teacher"],"정답":"teacher"}
-{"id":"9dd79ec8b3887295","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThey are _____ their work.","c":["tracking","continuing","printing","speaking"],"정답":"continuing"}
-{"id":"af3650bfe77f2c65","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nOnce she _____ talking, its hard to stop her.","c":["errors","powers","lands","starts"],"정답":"starts"}
-{"id":"bf631643c46ff8ef","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom _____ me to do that.","c":["agreed","allowed","obtained","fixed"],"정답":"allowed"}
-{"id":"b4772a2f3052b128","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ animals avoid human population centers.","c":["Lack","Export","Wild","Spirit"],"정답":"Wild"}
-{"id":"304b018fc6b4aefb","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWhere are you _____?","c":["sitting","ranking","acting","diving"],"정답":"sitting"}
-{"id":"298d4b6518842c62","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIt's quite _____ to rain tomorrow.","c":["highly","apply","friendly","likely"],"정답":"likely"}
-{"id":"67804721611f26ee","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDid you _____ in relative peace tonight?","c":["bird","prevent","sleep","spirit"],"정답":"sleep"}
-{"id":"6c300cb13f06b0e3","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom cut himself on some _____ glass.","c":["define","broken","army","internal"],"정답":"broken"}
-{"id":"32ed5819dae6b4e1","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ in now and again.","c":["Gave","Reach","Drop","Normal"],"정답":"Drop"}
-{"id":"24a485783a82fe3f","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYour milk is _____ low, buy more soon.","c":["providing","running","living","regarding"],"정답":"running"}
-{"id":"8d139edcc59c9581","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDoes what I said make _____?","c":["indiana","door","fall","sense"],"정답":"sense"}
-{"id":"d1ebd9a81a339a15","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI'll see you later _____.","c":["tonight","poverty","guidance","train"],"정답":"tonight"}
-{"id":"3c72c44037379a1a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom doesn't pay any _____.","c":["connection","revision","attention","navigation"],"정답":"attention"}
-{"id":"e2b79a18edfab790","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI can't tell whether you don't understand or you don't want to _____.","c":["understand","restaurant","external","activity"],"정답":"understand"}
-{"id":"63c5cc564de78de8","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThat's what I'm _____ about.","c":["playing","waiting","talking","cleaning"],"정답":"talking"}
-{"id":"42a6c44cb0fbeaa2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI am not _____ about myself.","c":["talking","leading","resulting","existing"],"정답":"talking"}
-{"id":"e73e1e064a68d824","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDo good to those who _____ you.","c":["hate","ideal","inkjet","jeff"],"정답":"hate"}
-{"id":"72ad3b0bc671a075","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe _____ believe me.","c":["teachers","serious","opinions","employees"],"정답":"teachers"}
-{"id":"3ffe1394bb2ea3bd","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom was running _____ fast, but we caught him anyway.","c":["shot","pretty","medicine","delete"],"정답":"pretty"}
-{"id":"71a300416d490cd7","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ one eye.","c":["featured","proposed","closed","ended"],"정답":"closed"}
-{"id":"e8482ce9e651707a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nMary looked down, _____ not to make eye contact with anyone.","c":["opening","missing","trading","trying"],"정답":"trying"}
-{"id":"b4847be10a4ab8b4","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom has an _____.","c":["emergency","preview","promote","workshop"],"정답":"emergency"}
-{"id":"699fe086471d1d62","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThey aren't so _____, are they?","c":["graphic","bright","liberty","raise"],"정답":"bright"}
-{"id":"ce050721a389f2e2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ the rain.","c":["kate","crowd","truck","hate"],"정답":"hate"}
-{"id":"6df870b3bf6f7ab5","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ back from a long trip.","c":["agree","stage","came","skin"],"정답":"came"}
-{"id":"64f16e99209b7c7c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ at the map.","c":["looked","returned","planned","raised"],"정답":"looked"}
-{"id":"ac5569c1b4e116a3","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom took me to a nice _____.","c":["multimedia","sequence","difference","restaurant"],"정답":"restaurant"}
-{"id":"a67d11d8779a0f52","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWe sat together on the _____.","c":["train","czech","dean","spyware"],"정답":"train"}
-{"id":"929ab79fbb2f6b1b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom should be able to do that by _____.","c":["assist","eligible","begin","himself"],"정답":"himself"}
-{"id":"b4eea55340d42dfb","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nShe found out that her father was not her _____ father.","c":["philosophy","guestbook","resistance","biological"],"정답":"biological"}
-{"id":"d5cfeb50925ba9d2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom tried to catch the _____.","c":["chicken","dakota","quest","aware"],"정답":"chicken"}
-{"id":"70517a4fe17201a9","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou _____ to the west.","c":["naked","planned","sorted","moved"],"정답":"moved"}
-{"id":"2fb15d55245f1fa5","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ who are they?","c":["closer","writer","deliver","wonder"],"정답":"wonder"}
-{"id":"69b3ec2f1d100391","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHave you _____ to drive a car?","c":["treated","learned","scheduled","armed"],"정답":"learned"}
-{"id":"c668daf358fdbe7a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThread is the basic component of _____.","c":["fabric","muslim","wealth","dicke"],"정답":"fabric"}
-{"id":"9f623499bd10b971","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe water of the lake is very _____.","c":["parent","cold","myself","zero"],"정답":"cold"}
-{"id":"021142b8bd411a5a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI thought you said it was _____.","c":["customs","yours","collins","spaces"],"정답":"yours"}
-{"id":"5df6ac8e6154b18a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDo not give up on _____.","c":["yourself","senate","framework","itself"],"정답":"yourself"}
-{"id":"540d402592f33901","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom _____ the afternoon reading a book.","c":["slide","grey","spent","nick"],"정답":"spent"}
-{"id":"994bbb09a71bb563","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ I can pass the driving test.","c":["hope","lost","tell","impact"],"정답":"hope"}
-{"id":"752c7ee39e8cd22e","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI will get in touch with you again about this _____.","c":["player","father","lower","matter"],"정답":"matter"}
-{"id":"166b73dcce2082aa","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ is waiting for you to help her.","c":["Mary","Deep","Known","Senior"],"정답":"Mary"}
-{"id":"966cfad9ac54b4c4","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWould you like some more _____?","c":["profit","coffee","battery","peace"],"정답":"coffee"}
-{"id":"f4afc483833dce91","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom has a _____-looking face.","c":["held","nice","beauty","stage"],"정답":"nice"}
-{"id":"c5749ee3b4126e9d","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nShe's a _____, isn't she?","c":["mall","mirror","twin","keith"],"정답":"twin"}
-{"id":"edafb77691a9bcdb","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI didn't need to _____ all that long.","c":["touch","deal","steve","wait"],"정답":"wait"}
-{"id":"5248b0a9df69a4a3","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWhen will the show _____?","c":["smith","begin","ohio","despite"],"정답":"begin"}
-{"id":"3142f1b7d3e796ac","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe train leaves at half past two in the _____.","c":["afternoon","measure","boundary","keyboard"],"정답":"afternoon"}
-{"id":"8a281a16f7a17eb4","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nBe _____ and direct in your speech.","c":["brief","vermont","battery","wind"],"정답":"brief"}
-{"id":"99a150640709c9b8","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ said she wasn't so sure.","c":["Equal","Mary","Myself","Wild"],"정답":"Mary"}
-{"id":"113d7eaf053920aa","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom always _____ for school too late.","c":["tags","cables","moments","leaves"],"정답":"leaves"}
-{"id":"6f019801014b7bec","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI just _____ into debt.","c":["frame","brown","went","floor"],"정답":"went"}
-{"id":"bbb60e2f45d2f91a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe's _____ to do that, isn't he?","c":["designated","signed","turned","expected"],"정답":"expected"}
-{"id":"d9151eeb1337b136","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThat won't _____ to you on my watch.","c":["mental","gamma","happen","amateur"],"정답":"happen"}
-{"id":"9ec15cf01fc6376f","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWe plan to play tennis this _____.","c":["raise","weekend","maryland","costa"],"정답":"weekend"}
-{"id":"a631b0fede770711","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom is _____ to reach, isn't he?","c":["difficult","successful","enterprise","african"],"정답":"difficult"}
-{"id":"b6adfa707584c6c0","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom got in _____.","c":["patrick","trouble","garage","mouth"],"정답":"trouble"}
-{"id":"2bd93513b8c27525","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI want to learn as many _____ as possible.","c":["personals","apartments","languages","careers"],"정답":"languages"}
-{"id":"4f97f05f1b11d7ae","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom still works at the pub he _____ at as a student.","c":["issued","worked","raised","removed"],"정답":"worked"}
-{"id":"41ac590e2585caad","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWe're not _____ yet.","c":["disabled","charged","finished","launched"],"정답":"finished"}
-{"id":"da89595cac75a064","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nKeep this window _____.","c":["extended","involved","recorded","closed"],"정답":"closed"}
-{"id":"7232dec3abcc99ea","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThat's not a problem any _____.","c":["officer","longer","minister","leader"],"정답":"longer"}
-{"id":"18b622c6b38b5b1b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI have the best _____ I know of.","c":["sydney","script","marriage","factory"],"정답":"marriage"}
-{"id":"ff70b013271ab474","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWe really _____ you.","c":["missed","prepared","elected","entitled"],"정답":"missed"}
-{"id":"ff59032e3408e8e3","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom isn't very _____.","c":["bright","bowl","junior","pine"],"정답":"bright"}
-{"id":"9e450ba728ab2f21","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWe knew we _____ a response.","c":["needed","called","modified","created"],"정답":"needed"}
-{"id":"ef8b11d6f1631fb9","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDan didn't even _____ down.","c":["rescue","cheese","morgan","slow"],"정답":"slow"}
-{"id":"a433b1a59a07cf70","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI had to _____ to tell you.","c":["rain","farm","wait","irish"],"정답":"wait"}
-{"id":"b257cab78bda3066","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe said that he _____ strong.","c":["maine","slot","dave","felt"],"정답":"felt"}
-{"id":"d3589635734c643a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIt's a good thing that we _____ early.","c":["performed","connected","priced","finished"],"정답":"finished"}
-{"id":"6bda91e4e62e6e1f","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nMary _____ to her room.","c":["rule","went","close","direct"],"정답":"went"}
-{"id":"44a84da5798e6fd2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDon't reply to _____ comments!","c":["negative","finish","literature","ownership"],"정답":"negative"}
-{"id":"e8bde5a7d4ae4e15","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe _____ her a bar of chocolate.","c":["valid","agree","gave","route"],"정답":"gave"}
-{"id":"d4ceba4b89df81e5","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ in color is more expensive than black and white.","c":["Cooking","Becoming","Smoking","Printing"],"정답":"Printing"}
-{"id":"19fd6eff68500842","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ him what little information I had.","c":["charge","smart","wild","gave"],"정답":"gave"}
-{"id":"b8e167863a1297a1","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe company will begin distribution of the new _____ next month.","c":["stage","europe","valley","drug"],"정답":"drug"}
-{"id":"06633d41c00dc270","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe service was pretty _____, but the food made up for that.","c":["radar","raise","slow","fetish"],"정답":"slow"}
-{"id":"8fc3d215304e7721","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWhat should I do _____?","c":["approximately","specifically","effectively","significantly"],"정답":"specifically"}
-{"id":"e32c73404b29dff8","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou will _____ the train, unless you start for the station at once.","c":["miss","suites","boards","adults"],"정답":"miss"}
-{"id":"782cb91a4ede46e1","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThat's not what I _____ either.","c":["maple","meant","regime","spyware"],"정답":"meant"}
-{"id":"e4c366732d11e8e4","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYour mother must have been very _____ when she was young.","c":["academic","contract","beautiful","machine"],"정답":"beautiful"}
-{"id":"fffa85ae067c1148","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDo you want to hear my _____?","c":["sunday","employee","houston","opinion"],"정답":"opinion"}
-{"id":"a4425bb7a4a67887","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ you for showing me so many things.","c":["Among","Thank","Except","Jack"],"정답":"Thank"}
-{"id":"b776a4ef0b2ddeb7","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWe're _____ in half an hour.","c":["leaving","sterling","paying","reporting"],"정답":"leaving"}
-{"id":"5504203f3185c9ac","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe street _____ were still not on.","c":["outcomes","blues","experts","lights"],"정답":"lights"}
-{"id":"068dddff88a16b71","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom just _____ it to be over as soon as possible.","c":["created","wanted","rated","included"],"정답":"wanted"}
-{"id":"ee01cc8e9c3459f3","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe doesn't have the ability to _____ that group.","c":["fine","lead","income","logo"],"정답":"lead"}
-{"id":"f743d4e2c2c2ba8e","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nSomeone _____ the house.","c":["moved","pubmed","fixed","changed"],"정답":"fixed"}
-{"id":"52e2b82b60adb34a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou are not my _____.","c":["cultural","surprise","relative","forecast"],"정답":"relative"}
-{"id":"10920fe4a163e120","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe took the _____ from her.","c":["bass","keys","pounds","beds"],"정답":"keys"}
-{"id":"18753455c0d7ef7b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIn my job I have to _____ with all kinds of people.","c":["fine","visual","deal","modern"],"정답":"deal"}
-{"id":"32ecb55dbf5a29e6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ is also a teacher, isn't she?","c":["Shirt","Pocket","Mary","Fine"],"정답":"Mary"}
-{"id":"420c0f7785d59975","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe _____ is young.","c":["forever","speaker","leather","sister"],"정답":"speaker"}
-{"id":"1e5e6ad7e501a2ef","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIt's so _____ today.","c":["jump","seek","cold","proof"],"정답":"cold"}
-{"id":"1d7bdf7544d297a6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWe are behind _____.","c":["schedule","literature","automotive","respect"],"정답":"schedule"}
-{"id":"a30e2f7fdc94b8de","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom said his _____ haven't changed.","c":["designs","matters","goals","eyes"],"정답":"goals"}
-{"id":"2d06ec0e446495c4","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou can't leave them _____.","c":["behind","drop","theatre","ready"],"정답":"behind"}
-{"id":"f4a89c2c467c0918","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ knows that we did that.","c":["Database","Develop","Everyone","Mountain"],"정답":"Everyone"}
-{"id":"150a23044d6ec52c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nMary _____ me to stay away from her.","c":["wants","physics","limits","shops"],"정답":"wants"}
-{"id":"8609056c59f1c60c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom has a safety _____ box.","c":["glance","deposit","adverse","renewal"],"정답":"deposit"}
-{"id":"68a8e424d2e3883d","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom _____ how to handle the situation.","c":["sweet","gear","knew","maybe"],"정답":"knew"}
-{"id":"d181762ec0d9980d","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe less he _____, the better.","c":["cheats","fans","pounds","knows"],"정답":"knows"}
-{"id":"531f8b222a2d3b08","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe says he can't stay for _____.","c":["roger","dinner","explorer","older"],"정답":"dinner"}
-{"id":"d7aa13eee9082eb6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe can _____ his own weight.","c":["adam","carry","isbn","trial"],"정답":"carry"}
-{"id":"a11d90eab3c2da0b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWhat's the _____ between a star and a planet?","c":["strategic","difference","tripadvisor","opportunity"],"정답":"difference"}
-{"id":"504912622737ad81","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDid you meet _____ new at the party last night?","c":["anyone","kind","build","france"],"정답":"anyone"}
-{"id":"c576b5f48a722c3b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIt's not as _____ as they say.","c":["jelsoft","aluminum","trouble","expensive"],"정답":"expensive"}
-{"id":"894084f749bd7cb9","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ he also has lunch here.","c":["Experts","Drivers","Releases","Sometimes"],"정답":"Sometimes"}
-{"id":"bbbcbc1d7e58197e","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nLet me get one thing _____.","c":["oxford","straight","reform","membership"],"정답":"straight"}
-{"id":"110b05aef40d80f4","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom says he won't do that by _____.","c":["truck","coast","height","himself"],"정답":"himself"}
-{"id":"f68741a8c8265b23","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nDo you carry _____?","c":["printers","vehicles","directories","batteries"],"정답":"batteries"}
-{"id":"40110ab3ab3dcb24","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom says he can't put up with this noise any _____.","c":["super","answer","longer","remember"],"정답":"longer"}
-{"id":"6ec55c66b9ff258b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom said he thought doing that wouldn't be a good _____.","c":["idea","choose","spain","fish"],"정답":"idea"}
-{"id":"5698a4066a261e2a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIt's a _____ of your life.","c":["virgin","waste","truck","clean"],"정답":"waste"}
-{"id":"36bfccd48d054047","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThere were _____ of various sizes.","c":["papers","specs","lives","bags"],"정답":"bags"}
-{"id":"c6d891db6f4095ac","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWhy are you _____ me all this?","c":["ending","seeing","coming","giving"],"정답":"giving"}
-{"id":"27b326c1ef8a2349","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nA revised edition of the _____ was published.","c":["appointment","sacramento","parliament","encyclopedia"],"정답":"encyclopedia"}
-{"id":"9ea4aa084d853ec2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom _____ his thanks to everyone in the room.","c":["expressed","distributed","purchased","replaced"],"정답":"expressed"}
-{"id":"f703922590e185e5","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYour personal data is your _____.","c":["hilton","identity","acceptable","citizen"],"정답":"identity"}
-{"id":"569253228ac8a7b6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nBig brother is _____ you.","c":["promoting","sampling","voting","watching"],"정답":"watching"}
-{"id":"8c3188ebba86987e","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nFor the first time in my life, I felt _____.","c":["sent","friday","happy","stone"],"정답":"happy"}
-{"id":"11fcf5c9590e0fb6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom is getting _____ to work.","c":["ready","unique","mark","dance"],"정답":"ready"}
-{"id":"72bd6d8742039e77","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou should _____ a fire under the kid.","c":["indian","century","build","germany"],"정답":"build"}
-{"id":"b9134a01ccc7c0f2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nAm I going _____?","c":["avatar","receipt","crazy","seminar"],"정답":"crazy"}
-{"id":"74cade279aa2c22c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIs there _____ interesting on television?","c":["according","anything","teaching","processing"],"정답":"anything"}
-{"id":"7fc46d962cc982f6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe temperature within the _____ increases with depth.","c":["build","volume","earth","complex"],"정답":"earth"}
-{"id":"2d05b05f871031ca","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThe address is the same, but the telephone number has _____.","c":["served","owned","changed","accepted"],"정답":"changed"}
-{"id":"a18005ce806f947c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI _____ only a few words.","c":["contained","changed","delivered","returned"],"정답":"changed"}
-{"id":"e72e6711c9222ef3","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou are allowed to be _____ for school.","c":["girl","late","editor","martin"],"정답":"late"}
-{"id":"6e5f658c6012a5c2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom is playing _____ in his room.","c":["guitar","proof","template","gain"],"정답":"guitar"}
-{"id":"4cc0bcfa051de498","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom got _____ good at doing that.","c":["fort","trial","sequence","pretty"],"정답":"pretty"}
-{"id":"f7233095a57ba6b5","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom is _____ in front of me.","c":["simply","finally","highly","directly"],"정답":"directly"}
-{"id":"63c097e97102d88d","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\n_____ is your friend, isn't she?","c":["Xbox","Pool","Mary","Built"],"정답":"Mary"}
-{"id":"6aac4fba55c1c0ee","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom _____ to get to know you.","c":["modified","speed","wanted","defined"],"정답":"wanted"}
-{"id":"d74f0fed5be9529b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nIt wasn't a _____ request.","c":["jones","flowers","serious","contracts"],"정답":"serious"}
-{"id":"40882a187ce085b7","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nMay I start _____ now?","c":["billing","sending","eating","swing"],"정답":"eating"}
-{"id":"a56b2dd737d00be6","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom has a soft _____ for fast cars.","c":["clinic","theme","decide","spot"],"정답":"spot"}
-{"id":"470b6524d96a2686","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI love you more than _____.","c":["comedy","myself","stone","shirt"],"정답":"myself"}
-{"id":"f3e25aa22c4d93ed","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom has been _____ about you.","c":["burning","facing","sterling","asking"],"정답":"asking"}
-{"id":"a9056d94028ed4b2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom used to go to _____.","c":["votes","agents","parties","websites"],"정답":"parties"}
-{"id":"b10fdc3ab353e25a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI must _____ to you in private.","c":["speak","touch","biology","cinema"],"정답":"speak"}
-{"id":"d6b4494e2755113c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom will be very _____ if he does that before he comes here.","c":["effect","known","jersey","late"],"정답":"late"}
-{"id":"f379cab173c1431c","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom was responsible for everything that _____.","c":["replaced","performed","showed","happened"],"정답":"happened"}
-{"id":"ebb81bc2b556435e","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nYou should _____ something.","c":["bike","drink","cache","minor"],"정답":"drink"}
-{"id":"8840d14f5d57d8c8","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nWhere is the _____ office?","c":["ticket","lecture","grey","cast"],"정답":"ticket"}
-{"id":"7c2102c0eacb41a1","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nShe _____ to know his address.","c":["played","happened","shaved","obtained"],"정답":"happened"}
-{"id":"d8b1af8f6f4c5c3d","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom _____ his business.","c":["knew","weblog","match","usage"],"정답":"knew"}
-{"id":"26c2d92e029db085","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI don't feel like _____ a bath right now.","c":["string","taking","spring","writing"],"정답":"taking"}
-{"id":"cfeeb87aca2ad463","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nSee if this makes _____ to you.","c":["branch","sense","dave","unknown"],"정답":"sense"}
-{"id":"3003a6b57f919e6e","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nThis apple has _____ to go bad.","c":["proposed","published","included","started"],"정답":"started"}
-{"id":"dc9a1871c91e2828","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom is now _____ to figure that out.","c":["wedding","trying","teaching","king"],"정답":"trying"}
-{"id":"505c57d15007c4d2","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nHe's _____, isn't he?","c":["target","helpful","username","protocol"],"정답":"helpful"}
-{"id":"cd3ee2e5deaa2e4b","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nI wish that this kind of thing never _____.","c":["planned","expressed","shaved","happened"],"정답":"happened"}
-{"id":"b7c047fac2961f6a","lv":"middle","ty":"vocab","tp":"v-cloze","s":"빈칸에 알맞은 단어는?\nTom is serving his _____.","c":["cats","opens","guests","contacts"],"정답":"guests"}
-{"id":"a42c3ef417304638","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ made coffee for all of us.","c":["Hers","She","Her"],"정답":"She"}
-{"id":"288a5800065db14c","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ was reported to the police.","c":["Hers","She","Her"],"정답":"She"}
-{"id":"d476a38637a6bb9d","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nShe's a strong kid, isn't _____?","c":["hers","she","her"],"정답":"she"}
-{"id":"e5c6982bf894b131","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ looks like she's sorry.","c":["Her","She","Hers"],"정답":"She"}
-{"id":"3219551f6913a1a7","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary told me _____ came from a large family.","c":["she","her","hers"],"정답":"she"}
-{"id":"23306556a789adfb","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary has already finished the work that _____ needed to do.","c":["she","hers","her"],"정답":"she"}
-{"id":"4b8849159c26da6f","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nHe goes _____ drink beer every night.","c":["of","to","in","before"],"정답":"to"}
-{"id":"be6750d444312584","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nWe were poor _____ the time.","c":["across","about","on","at"],"정답":"at"}
-{"id":"040ca961c4cbc726","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nMary said she plans _____ go.","c":["in","over","to","by"],"정답":"to"}
-{"id":"5aba1a0a67debdeb","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nTom sat in the car, looking _____ people walking by.","c":["before","during","at","with"],"정답":"at"}
-{"id":"5ffe2bcbb7f9069c","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nPeople buy these tickets many months _____ the tournament starts.","c":["of","under","before","over"],"정답":"before"}
-{"id":"dcdbfaa2aa3ec786","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI'll let you come at your own conclusion _____ this criminal case.","c":["with","to","by","on"],"정답":"on"}
-{"id":"3fd650bd9cffbe67","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nTom doesn't live far _____ me, but I don't see him very often.","c":["during","across","of","from"],"정답":"from"}
-{"id":"4a89a727e68e242b","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nI told my children that they _____ help each other.","c":["should","must","may","would"],"정답":"should"}
-{"id":"94cbc7f5b7c82c03","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nAny two people _____ find common ground, despite any differences they may have.","c":["could","can","might","will"],"정답":"can"}
-{"id":"a4b407bd9f2eebdb","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nI think you _____ take a break for a while.","c":["should","may","will","must"],"정답":"should"}
-{"id":"a54a2589a3ce3681","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you call a doctor?","c":["Will","Would","May","Can"],"정답":"Would"}
-{"id":"8e19aa1b3ad35607","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom said that he thought that I _____ get more exercise.","c":["must","should","could","will"],"정답":"should"}
-{"id":"987c93a30d4f81cf","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom _____ have one of us do that for him.","c":["could","may","should","would"],"정답":"should"}
-{"id":"c0d8a133edd71faf","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you pick up a case of beer on your way back?","c":["Can","Would","Will","Should"],"정답":"Can"}
-{"id":"ff4ac80946f3e4b1","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom should have one of us _____ that for him.","c":["do","did","does"],"정답":"do"}
-{"id":"31aec442b35f97fb","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ I hear you right?","c":["Does","Did","Do"],"정답":"Did"}
-{"id":"17d8368fab669a1f","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nWhat time _____ you want me to be at work tomorrow?","c":["did","do","does"],"정답":"do"}
-{"id":"85abc4131f3a03e3","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nThey are willing to _____ it for you.","c":["did","does","do"],"정답":"do"}
-{"id":"3d0caaf7358267a2","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ anyone hear the gun shot?","c":["Did","Do","Does"],"정답":"Did"}
-{"id":"a99fad787fe6d8dd","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nHow long _____ it take you to get to the airport?","c":["do","does","did"],"정답":"did"}
-{"id":"8381b733cdae2f61","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ you know the man standing on the bridge?","c":["Does","Do","Did"],"정답":"Do"}
-{"id":"cdf0cc515f809a6a","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom doesn't live far from me, _____ I don't see him very often.","c":["although","but","so","while"],"정답":"but"}
-{"id":"42ea2793eb0b760e","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI think you should take a break for a _____.","c":["while","so","though","if"],"정답":"while"}
-{"id":"4a6cde3f0b7f8bf1","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI don't know what to say, _____ I'll give a speech.","c":["or","while","so","because"],"정답":"so"}
-{"id":"6761e2426fb55690","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nA bird is known by its note, _____ a man by his talk.","c":["although","though","while","and"],"정답":"and"}
-{"id":"34f3ca840cdb7b7b","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI didn't know you were _____ good at cooking.","c":["while","or","so","and"],"정답":"so"}
-{"id":"f1fe3fd17ee5c823","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom wanted to walk home, _____ his mother wouldn't let him.","c":["so","if","but","because"],"정답":"but"}
-{"id":"b68dd007ce5821cb","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nIt felt _____ great.","c":["but","so","while","or"],"정답":"so"}
-{"id":"4a5de0abeee39822","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nI don't know _____ to say, so I'll give a speech.","c":["what","who","which","when"],"정답":"what"}
-{"id":"c5b74d967d1f2800","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ time do you want me to be at work tomorrow?","c":["Which","Whose","What","How"],"정답":"What"}
-{"id":"914ce8904f8af72e","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nThat's exactly _____ I wanted to happen.","c":["whose","who","what","why"],"정답":"what"}
-{"id":"a5da7aa4da85c710","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ is the name of your father?","c":["Which","What","How","Why"],"정답":"What"}
-{"id":"f8592eb5f74374d3","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom never seems to know _____ to say.","c":["which","what","how","who"],"정답":"what"}
-{"id":"a4e5cebae17d4294","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ long did it take you to get to the airport?","c":["Why","Which","How","Where"],"정답":"How"}
-{"id":"94a0a8f33174e7cc","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ is going to lose?","c":["Which","What","Where","Who"],"정답":"Who"}
-{"id":"0a533a572dcbe6a2","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nHe goes to _____ beer every night.","c":["drinks","drinking","drink","drank"],"정답":"drink"}
-{"id":"37097e2569586f46","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nMary said she plans to _____.","c":["go","going","gone","goes"],"정답":"go"}
-{"id":"6b63ffc7385c0665","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nPeople _____ these tickets many months before the tournament starts.","c":["buy","bought","buys","buying"],"정답":"buy"}
-{"id":"23dc3025ace5c99c","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nDon't _____ anything that's healthy.","c":["eat","eating","eaten","eats"],"정답":"eat"}
-{"id":"84d2a3af67f55211","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nHe let his secretary _____.","c":["goes","gone","going","go"],"정답":"go"}
-{"id":"ffa6ce811fbecc36","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nAny two people can _____ common ground, despite any differences they may have.","c":["find","found","finds","finding"],"정답":"find"}
-{"id":"2a72501f228a7167","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom doesn't live far from me, but I don't _____ him very often.","c":["saw","sees","seen","see"],"정답":"see"}
-{"id":"7e574a1f81a3cf4a","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nI told my _____ that they should help each other.","c":["children","child","childrens","childs"],"정답":"children"}
-{"id":"acbd8dbd74271c47","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom _____ in a small town about three hundred miles from here.","c":["lives","life","livess","lifes"],"정답":"lives"}
-{"id":"38f724ba01c7eba9","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\n_____ who drink beer from a bottle don't appeal to me.","c":["Womans","Woman","Women","Womens"],"정답":"Women"}
-{"id":"407658e32952bc1c","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nAll of the _____ have finished eating.","c":["child","children","childs","childrens"],"정답":"children"}
-{"id":"13ae10b7025494a6","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nAn old woman _____ there.","c":["livess","lifes","lives","life"],"정답":"lives"}
-{"id":"b8df6035ec86f4e6","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom took his _____ with him.","c":["children","childs","childrens","child"],"정답":"children"}
-{"id":"f2a200734b6b543f","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nThe _____ are playing hide-and-seek.","c":["child","childs","childrens","children"],"정답":"children"}
-{"id":"d3c45cbf118cc83d","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom has become _____.","c":["better","more good","best","good"],"정답":"better"}
-{"id":"00eeef8cb1fd25d0","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI left _____ than my sister.","c":["earliest","earlier","early","more early"],"정답":"earlier"}
-{"id":"9538acf6936ea446","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nThey said they're feeling _____ now.","c":["best","good","better","more good"],"정답":"better"}
-{"id":"5ea4796ec710a4b3","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTry to build a _____ relationship.","c":["better","best","more good","good"],"정답":"better"}
-{"id":"3550a77e0de4228b","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom isn't _____ than me, is he?","c":["more fast","faster","fastest","fast"],"정답":"faster"}
-{"id":"b434c870db3a68fc","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom thought it would be _____ to leave.","c":["good","more good","better","best"],"정답":"best"}
-{"id":"dda8d3b6908f2c97","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nMary says she won't wait any _____.","c":["more long","longest","longer","long"],"정답":"longer"}
-{"id":"5ae2dc50bd477cd6","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [should]의 품사는?\nI told my children that they [should] help each other.","c":["조동사","관사","전치사","동사"],"정답":"조동사"}
-{"id":"3bf24a5a1424e0dd","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [night]의 품사는?\nHe goes to drink beer every [night].","c":["대명사","동사","부사","명사"],"정답":"명사"}
-{"id":"700ec549d7776c11","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ could not help but wonder about the story.","c":["Hers","She","Her"],"정답":"She"}
-{"id":"efc35380b289c083","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary called to say she's on _____ way.","c":["she","her","hers"],"정답":"her"}
-{"id":"7cd4cc7db2e0a210","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMy mom always says that _____ will visit me soon.","c":["she","her","hers"],"정답":"she"}
-{"id":"de6ffdd0d4ae6c3b","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ went outside to catch a bit of fresh air.","c":["Hers","Her","She"],"정답":"She"}
-{"id":"cf5567705c3ac4eb","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary never said _____ would help us.","c":["hers","her","she"],"정답":"she"}
-{"id":"637fa3156d966436","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary will do that for _____ children.","c":["her","hers","she"],"정답":"her"}
-{"id":"10c267f4d6c78631","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary had enough money to buy what _____ needed.","c":["her","she","hers"],"정답":"she"}
-{"id":"d816ff174f5908bd","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI know a thing or two _____ fast food restaurants and their products.","c":["before","about","under","in"],"정답":"about"}
-{"id":"158917e5765e657c","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI met _____ my teacher in the theater.","c":["in","with","after","for"],"정답":"with"}
-{"id":"6deefb364a210915","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI don't have _____ do anything I don't want to do.","c":["to","of","through","by"],"정답":"to"}
-{"id":"f306d41df8a11244","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nThe guys _____ my department are so nice.","c":["of","in","near","for"],"정답":"in"}
-{"id":"574aa120ce15c624","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nCan you iron these clothes _____ me?","c":["in","about","near","for"],"정답":"for"}
-{"id":"60eb495580665e2d","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nTom made the decision _____ us.","c":["into","between","under","for"],"정답":"for"}
-{"id":"0b10f85c48db3518","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nTom is _____ a restaurant having lunch.","c":["at","under","through","from"],"정답":"at"}
-{"id":"7d56c4b719fb0dad","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you iron these clothes for me?","c":["Could","Can","Might","Must"],"정답":"Can"}
-{"id":"168d4e6eb59a0434","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nShe _____ not help but wonder about the story.","c":["will","must","could","should"],"정답":"could"}
-{"id":"996b456bc4b93085","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you like a bag?","c":["Must","Could","Would","Should"],"정답":"Would"}
-{"id":"8871379964dea384","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you turn the lights on?","c":["Will","Would","Can","Must"],"정답":"Can"}
-{"id":"69e45d688a305c1e","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you hold these bags until four this afternoon?","c":["Will","Should","Can","Could"],"정답":"Could"}
-{"id":"52ab8e56c716c519","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nThis guide _____ give you all the answers.","c":["will","must","can","would"],"정답":"will"}
-{"id":"26d5fc15583eea22","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nMy mom always says that she _____ visit me soon.","c":["will","would","can","must"],"정답":"will"}
-{"id":"2eaf72b7ea822c9a","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nI don't have to _____ anything I don't want to do.","c":["did","does","do"],"정답":"do"}
-{"id":"67b1afd3eaaa3a04","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nThey asked me what I intended to _____ in the future.","c":["does","did","do"],"정답":"do"}
-{"id":"89e3ace933d2a1e7","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom said he wouldn't ever _____ that again.","c":["did","does","do"],"정답":"do"}
-{"id":"6008a7a078d469d2","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom said that he didn't remember asking you to _____ that.","c":["does","do","did"],"정답":"do"}
-{"id":"6389c8b818ef352b","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nHis failure seems to have something to _____ with his character.","c":["did","does","do"],"정답":"do"}
-{"id":"1255592ee86893d1","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nHow _____ I know when my car needs an oil change?","c":["did","does","do"],"정답":"do"}
-{"id":"ba66402169de003a","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nWhat kind of wine _____ you recommend?","c":["does","did","do"],"정답":"do"}
-{"id":"0352dfc62622bcb9","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI know a thing or two about fast food restaurants _____ their products.","c":["while","and","or","though"],"정답":"and"}
-{"id":"09782b68ed2fc7b0","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nThe guys in my department are _____ nice.","c":["while","so","although","and"],"정답":"so"}
-{"id":"0b9bb15f07c1c21e","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nShe could not help _____ wonder about the story.","c":["so","and","if","but"],"정답":"but"}
-{"id":"31181e93db62c49e","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI'm not sure _____ I'm going to be able to come to your party.","c":["so","if","while","although"],"정답":"if"}
-{"id":"bd510fde93ecbe64","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nHe got up _____ moved towards the door.","c":["so","but","or","and"],"정답":"and"}
-{"id":"a211ad1e84ca377c","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nWhich are you better at, the guitar _____ the piano?","c":["if","and","while","or"],"정답":"or"}
-{"id":"fc3a72ca63b75926","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nWhich one do you want, this one _____ that one?","c":["while","although","or","and"],"정답":"or"}
-{"id":"8e4850048b0708b7","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ we returned home, we heard good messages.","c":["When","Who","Which","Whose"],"정답":"When"}
-{"id":"7108a02312e47534","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nWho was with you _____ that happened?","c":["who","when","how","which"],"정답":"when"}
-{"id":"d11e699f0909eec0","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nThey asked me _____ I intended to do in the future.","c":["how","where","what","whose"],"정답":"what"}
-{"id":"6d3fcfa4190891d7","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nThat's _____ people speak less about this story.","c":["where","why","how","who"],"정답":"why"}
-{"id":"416466a329f136c6","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nI told them _____ happened.","c":["when","what","who","which"],"정답":"what"}
-{"id":"ae3e49f6d6ba1eb6","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ many wars are going on at this time?","c":["Whose","How","Why","Which"],"정답":"How"}
-{"id":"265e71b206fc4919","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom wasn't the one _____ took this picture.","c":["who","where","how","which"],"정답":"who"}
-{"id":"2e0598fc139bcbfc","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI _____ a thing or two about fast food restaurants and their products.","c":["knowing","know","knew","knows"],"정답":"know"}
-{"id":"333d6665bbd4d141","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI don't have to do anything I don't want to _____.","c":["doing","did","do","done"],"정답":"do"}
-{"id":"b084f76acc8e883e","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nHe doesn't believe his father is _____ back.","c":["coming","come","came","comes"],"정답":"coming"}
-{"id":"ceb06f8864e03e66","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI _____ a bath once a day.","c":["taken","took","takes","take"],"정답":"take"}
-{"id":"c65ebd6886dcca5d","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nThat's why people _____ less about this story.","c":["speaking","spoken","speak","speaks"],"정답":"speak"}
+{"id":"a87b0a2370df9a5d","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom _____ here today asking for help.","c":["coming","came","come","comes"],"정답":"came"}
+{"id":"9902536222f6a1b7","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nThey _____ they won't get married.","c":["saying","says","said","say"],"정답":"say"}
+{"id":"0d13acecb8e2d203","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nOur school has twenty-four _____ in all.","c":["classes","classies","classs","class"],"정답":"classes"}
+{"id":"39ee997be885eca8","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nMary will do that for her _____.","c":["children","childrens","child","childs"],"정답":"children"}
+{"id":"d9ac37ec34e0cbe0","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nShe _____ near the metro station.","c":["lives","life","lifes","livess"],"정답":"lives"}
+{"id":"28b644d0d6bda269","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\n_____ quickly break their toys if they're of poor quality.","c":["Childs","Children","Childrens","Child"],"정답":"Children"}
+{"id":"462b0a2e4fbe904e","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nOur _____ are really very similar.","c":["family","familys","familyes","families"],"정답":"families"}
+{"id":"bf8f1936c4e9f0c5","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nHe _____ in this part of town.","c":["life","lives","lifes","livess"],"정답":"lives"}
+{"id":"48a304b1522eb731","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nCan I use your _____' room?","c":["ladies","ladyes","lady","ladys"],"정답":"ladies"}
+{"id":"ad88abd8a7c7a1e0","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nWhich are you _____ at, the guitar or the piano?","c":["more good","better","good","best"],"정답":"better"}
+{"id":"0b2cc94761f809f8","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom is a _____ basketball player than you.","c":["good","more good","better","best"],"정답":"better"}
+{"id":"ae68a6610837ae58","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nToday I feel _____ than I did yesterday.","c":["best","better","good","more good"],"정답":"better"}
+{"id":"cceb09766372a1e8","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nWhat could be _____?","c":["easiest","easy","more easy","easier"],"정답":"easier"}
+{"id":"9b04a4b1d34bf696","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nHis condition changed for the _____.","c":["good","better","more good","best"],"정답":"better"}
+{"id":"06dc6351dcc82cc4","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI was one of the _____ students in the class.","c":["more good","best","better","good"],"정답":"best"}
+{"id":"5c15189a446cbafa","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI am no _____ your teacher.","c":["longest","longer","long","more long"],"정답":"longer"}
+{"id":"7d7428b6008b8a97","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [teacher]의 품사는?\nI met with my [teacher] in the theater.","c":["대명사","형용사","명사","전치사"],"정답":"명사"}
+{"id":"8c0f2b4f3d948bb4","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [want]의 품사는?\nI don't have to do anything I don't [want] to do.","c":["대명사","접속사","동사","조동사"],"정답":"동사"}
+{"id":"ff3305659bcc3b9b","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [father]의 품사는?\nHe doesn't believe his [father] is coming back.","c":["부사","동사","관사","명사"],"정답":"명사"}
+{"id":"ebb22df7ca6f1110","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ caught hold of my arm so she wouldn't fall.","c":["She","Hers","Her"],"정답":"She"}
+{"id":"4571d734cd9c369d","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary wants you to help _____.","c":["hers","she","her"],"정답":"her"}
+{"id":"fd28f0104e2f0a62","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary told me _____ was going home.","c":["her","she","hers"],"정답":"she"}
+{"id":"510d97ee17648592","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ is more than difficult.","c":["Her","She","Hers"],"정답":"She"}
+{"id":"108393628e2ecd0c","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ had no idea that she was being followed.","c":["She","Hers","Her"],"정답":"She"}
+{"id":"288bab80d85583a1","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nI miss _____, I want to be with her.","c":["hers","she","her"],"정답":"her"}
+{"id":"0c94e3ce626d8d94","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ has a husband and kids.","c":["Her","Hers","She"],"정답":"She"}
+{"id":"918f60a24ea436e7","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nWhich way goes _____ the city hall?","c":["to","for","on","from"],"정답":"to"}
+{"id":"0c5bac14642944fa","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nStick _____ the facts.","c":["to","near","by","over"],"정답":"to"}
+{"id":"75b7506b78d9f0f2","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI speak _____ experience.","c":["to","about","under","from"],"정답":"from"}
+{"id":"05e80379b0c78ee9","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nThat's just what I was going _____ suggest.","c":["to","at","during","near"],"정답":"to"}
+{"id":"977a1f3190b3ec02","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nShe caught hold _____ my arm so she wouldn't fall.","c":["of","by","about","in"],"정답":"of"}
+{"id":"1e9c1a8d77d7c2a7","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nMary wants you _____ help her.","c":["to","at","between","on"],"정답":"to"}
+{"id":"d05b4b5a9cd4a1c0","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nDon't leave me _____ the dark about these things.","c":["on","in","for","across"],"정답":"in"}
+{"id":"901b915e6dddeac2","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom isn't yet quite sure what he _____ be doing.","c":["might","would","must","should"],"정답":"should"}
+{"id":"429154a8664219ec","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom _____ come today.","c":["may","would","will","could"],"정답":"may"}
+{"id":"3b9b06b567061677","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom _____ help us do that.","c":["should","may","can","could"],"정답":"can"}
+{"id":"8f4855ffbdecd0a2","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nYou _____ be out of your mind to say that.","c":["can","must","may","could"],"정답":"must"}
+{"id":"fb15c1c2db9108f8","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you like to go for coffee?","c":["Can","Must","Should","Would"],"정답":"Would"}
+{"id":"566f5ea01955c3c8","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you mind walking the dog?","c":["May","Could","Must","Would"],"정답":"Would"}
+{"id":"136483b2a3daf023","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nWhy _____ this happen?","c":["must","would","should","may"],"정답":"should"}
+{"id":"c5eed0329d7f191a","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nIs that difficult to _____?","c":["does","did","do"],"정답":"do"}
+{"id":"7b9325c46a40deac","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom can help us _____ that.","c":["do","does","did"],"정답":"do"}
+{"id":"0c202f91569f0df5","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nWhat fruit _____ you want?","c":["did","does","do"],"정답":"do"}
+{"id":"90e90bd78e2bf650","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nIt's not as if I've got anything better to _____.","c":["did","do","does"],"정답":"do"}
+{"id":"c51b594781ef9305","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom is helping me _____ that as well.","c":["do","did","does"],"정답":"do"}
+{"id":"5e1235d020783233","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom probably isn't planning to _____ that.","c":["does","did","do"],"정답":"do"}
+{"id":"d12824cb1f6a1856","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nHe didn't _____ it himself.","c":["do","does","did"],"정답":"do"}
+{"id":"8aa15cd32a9cf54d","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI don't know what that means, _____ it sounds good.","c":["but","while","and","if"],"정답":"but"}
+{"id":"b23dd240e5f35d88","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nShe caught hold of my arm _____ she wouldn't fall.","c":["but","while","so","though"],"정답":"so"}
+{"id":"11c28c41b08b9a02","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom has to go to school tomorrow even _____ he doesn't want to.","c":["though","and","although","if"],"정답":"if"}
+{"id":"935b3a872207bbdd","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTake the afternoon off _____ you want to.","c":["though","so","if","because"],"정답":"if"}
+{"id":"1cd5fa3c8f3affe6","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nCome _____ see for yourself!","c":["but","although","if","and"],"정답":"and"}
+{"id":"17231e7b59d5ba78","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nIt's not as _____ I've got anything better to do.","c":["although","so","if","because"],"정답":"if"}
+{"id":"94ab727b958fbc62","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nThe weather is very dry _____ there is no rain.","c":["and","because","but","while"],"정답":"because"}
+{"id":"6de9e0a3d9f14b53","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ way goes to the city hall?","c":["Which","Why","How","Who"],"정답":"Which"}
+{"id":"ee97b1f7f10c89d3","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom isn't yet quite sure _____ he should be doing.","c":["which","why","what","how"],"정답":"what"}
+{"id":"e15cc19db2805b24","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom isn't the one _____ makes the rules.","c":["who","which","what","why"],"정답":"who"}
+{"id":"e8ca284fc10a0382","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom wasn't working very hard _____ I saw him.","c":["why","when","whose","how"],"정답":"when"}
+{"id":"43e326bc448a4133","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nI don't know _____ that means, but it sounds good.","c":["where","what","how","when"],"정답":"what"}
+{"id":"4ae384495fe16e9e","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nThat's just _____ I was going to suggest.","c":["where","whose","what","how"],"정답":"what"}
+{"id":"ef8c1252c9ac4b03","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nThis is _____ it began.","c":["where","how","which","why"],"정답":"where"}
+{"id":"c09be4730b250afd","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nWhich way _____ to the city hall?","c":["going","gone","goes","go"],"정답":"goes"}
+{"id":"3ab0176a30d6067b","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom isn't yet quite sure what he should be _____.","c":["does","doing","did","done"],"정답":"doing"}
+{"id":"efb654ffb562ebbf","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom isn't the one who _____ the rules.","c":["made","make","making","makes"],"정답":"makes"}
+{"id":"82ad5c6b306c832a","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom wasn't working very hard when I _____ him.","c":["see","seeing","sees","saw"],"정답":"saw"}
+{"id":"ddb9b7e594be344a","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI don't _____ what that means, but it sounds good.","c":["knew","knowing","know","knows"],"정답":"know"}
+{"id":"c6511d5d88cf92ab","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI _____ from experience.","c":["speaking","speaks","speak","spoke"],"정답":"speak"}
+{"id":"0dcc6087552cde6a","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nThat's just what I was _____ to suggest.","c":["went","goes","going","gone"],"정답":"going"}
+{"id":"10d5483eea6dc8a9","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nDespite being poor, they raised seven _____.","c":["childrens","childs","child","children"],"정답":"children"}
+{"id":"83aacc34b4243a2b","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom _____ in a small space.","c":["lifes","life","livess","lives"],"정답":"lives"}
+{"id":"7a375d53f99baadf","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom needs to spend some quality time with his _____.","c":["child","children","childs","childrens"],"정답":"children"}
+{"id":"775bd6eae4f370df","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nOf course I don't charge _____ as much as I charge adults.","c":["childs","child","childrens","children"],"정답":"children"}
+{"id":"f7b62dd07394f607","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nShe began reading the _____.","c":["storys","stories","story","storyes"],"정답":"stories"}
+{"id":"d42d74f50617e34e","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom got to his _____.","c":["feet","foots","foot","feets"],"정답":"feet"}
+{"id":"961092a47c5d84b6","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nThe _____ went to school on the bus.","c":["childs","child","children","childrens"],"정답":"children"}
+{"id":"e9c5db5b6add0bbe","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nThis is the _____ cat that I've ever seen.","c":["big","more big","bigger","biggest"],"정답":"biggest"}
+{"id":"4e027f950cb66254","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nIt's not as if I've got anything _____ to do.","c":["better","best","more good","good"],"정답":"better"}
+{"id":"afaeaf9c0d2a3d98","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTruth is the _____ policy.","c":["best","good","more good","better"],"정답":"best"}
+{"id":"af0a38a13079747e","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nIt's much _____ than I expected.","c":["better","good","more good","best"],"정답":"better"}
+{"id":"ef5ba8e198c5a14f","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI'm more used to doing this now, so it's become _____.","c":["more easy","easy","easiest","easier"],"정답":"easier"}
+{"id":"7ea3b8e1e6b05e8d","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nIf you're willing to go that far, then even death sounds like a _____ way.","c":["more good","good","better","best"],"정답":"better"}
+{"id":"8cfdaf431a59eaa8","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nThis is still one of the _____ restaurants in town.","c":["better","good","best","more good"],"정답":"best"}
+{"id":"9a91effffac4d8fc","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [speak]의 품사는?\nI [speak] from experience.","c":["동사","부사","대명사","조동사"],"정답":"동사"}
+{"id":"f67581b17e2088a9","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary doesn't like _____ job.","c":["she","hers","her"],"정답":"her"}
+{"id":"96b85eac17b97288","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ helped her brother out with his picture.","c":["She","Hers","Her"],"정답":"She"}
+{"id":"42e817f0ee855e46","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ wanted your cooperation.","c":["Her","She","Hers"],"정답":"She"}
+{"id":"11ec8cdb91379c49","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMaybe you should tell _____ the truth.","c":["hers","her","she"],"정답":"her"}
+{"id":"88bbcc823a9b6ab1","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nShe is not as beautiful as _____ older sister.","c":["hers","she","her"],"정답":"her"}
+{"id":"92c3ed5301569386","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nHe looked for _____ for five hours.","c":["hers","she","her"],"정답":"her"}
+{"id":"c35d21222ea0c2b3","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nShe said _____ didn't want to go to the dance with him.","c":["she","her","hers"],"정답":"she"}
+{"id":"b7dfbc026ae751f4","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nWe live _____ the same village.","c":["through","in","by","after"],"정답":"in"}
+{"id":"7c44adabe05cbf0e","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nTom made a list _____ what he needed.","c":["of","under","between","for"],"정답":"of"}
+{"id":"4ece1d5d58827862","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nHe wanted to do that _____ himself.","c":["to","during","by","about"],"정답":"by"}
+{"id":"934d0ffa85813f43","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nThey need _____ clean their rooms.","c":["during","through","to","before"],"정답":"to"}
+{"id":"a69236358cde525f","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nHave you already decided what you're going _____ do?","c":["over","with","between","to"],"정답":"to"}
+{"id":"9b0f46cb4376709d","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI'd like to get a female perspective _____ this.","c":["on","through","near","for"],"정답":"on"}
+{"id":"e4fe17e4013325d9","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI usually sleep _____ a bed.","c":["at","in","for","through"],"정답":"in"}
+{"id":"76338c24cd5dc33b","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nWhat _____ you do if another war occurred?","c":["might","would","should","could"],"정답":"would"}
+{"id":"f52cd6e0e8ea262d","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you make it for lunch?","c":["Might","Can","May","Must"],"정답":"Can"}
+{"id":"035ba2f614a70efb","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nThis law _____ be applied under all circumstances.","c":["will","may","must","can"],"정답":"can"}
+{"id":"0d51a170f61f9b44","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom said he thought that he _____ not need to do that by himself.","c":["should","might","will","could"],"정답":"might"}
+{"id":"4134dd59a668c330","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom said he doesn't think that you _____ take care of yourself.","c":["should","will","might","can"],"정답":"can"}
+{"id":"aafbb1b93ac5730c","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nI _____ stay standing, thanks.","c":["would","must","might","will"],"정답":"will"}
+{"id":"ca8c7009729b78f9","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nMaybe you _____ tell her the truth.","c":["will","may","would","should"],"정답":"should"}
+{"id":"06e3457226848140","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nWhat would you _____ if another war occurred?","c":["does","do","did"],"정답":"do"}
+{"id":"7d7f5b9765d3d767","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ you and your husband have a joint checking account?","c":["Does","Do","Did"],"정답":"Do"}
+{"id":"cc0812938449648e","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nHe wanted to _____ that by himself.","c":["did","does","do"],"정답":"do"}
+{"id":"07f88bb8e17a649e","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ he want some more tea?","c":["Does","Did","Do"],"정답":"Does"}
+{"id":"d190d17cd70a2f91","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nHave you already decided what you're going to _____?","c":["did","do","does"],"정답":"do"}
+{"id":"9d83a66568b20a2b","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nI thought that you knew how to _____ that.","c":["does","did","do"],"정답":"do"}
+{"id":"a674ac64c8514499","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nWhat bands _____ you like?","c":["does","do","did"],"정답":"do"}
+{"id":"6fb70c2130d73110","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nWhat would you do _____ another war occurred?","c":["if","although","but","because"],"정답":"if"}
+{"id":"0fa5a15b83b4688f","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nDo you _____ your husband have a joint checking account?","c":["although","because","and","or"],"정답":"and"}
+{"id":"b494c90fc7e50adf","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom couldn't bear the pain any more _____ he shot himself.","c":["and","or","although","so"],"정답":"so"}
+{"id":"3fe7b49e6063fec2","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nMy desk is old, _____ his is new.","c":["but","because","if","although"],"정답":"but"}
+{"id":"245b8bc9b9ae9f75","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nOne of my brothers is a half-brother _____ the other is a step-brother.","c":["if","while","and","though"],"정답":"and"}
+{"id":"7e6408c4b848719c","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom passed out _____ of the heat.","c":["because","if","and","or"],"정답":"because"}
+{"id":"9756a4aeb398971d","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI'd rather be poor _____ happy than be rich doing something I don't like.","c":["and","although","because","or"],"정답":"and"}
+{"id":"23b1db3395cb9c64","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ would you do if another war occurred?","c":["Whose","What","How","Where"],"정답":"What"}
+{"id":"32e12a02a1d25e50","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom made a list of _____ he needed.","c":["who","whose","what","why"],"정답":"what"}
+{"id":"62ccfb36d7856680","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nHave you already decided _____ you're going to do?","c":["what","when","why","whose"],"정답":"what"}
+{"id":"1c12688930842ab7","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nI thought that you knew _____ to do that.","c":["where","what","how","who"],"정답":"how"}
+{"id":"ed8ed1363c69719f","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nThey don't know _____ they're missing.","c":["where","what","whose","why"],"정답":"what"}
+{"id":"d43bdfde9e9cadbb","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nLook _____ I bought.","c":["why","who","what","when"],"정답":"what"}
+{"id":"93723fb52cbaf853","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ bands do you like?","c":["Who","Which","What","Where"],"정답":"What"}
+{"id":"fc8e7762259b1d73","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom doesn't mind _____ wet.","c":["got","gets","getting","get"],"정답":"getting"}
+{"id":"8adbff40767381d7","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nHave you already decided what you're _____ to do?","c":["went","going","go","goes"],"정답":"going"}
+{"id":"46fedab89de1d980","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI'd like to _____ a female perspective on this.","c":["get","getting","gets","got"],"정답":"get"}
+{"id":"eada344c2ef6c0e9","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI usually _____ in a bed.","c":["sleeping","slept","sleep","sleeps"],"정답":"sleep"}
+{"id":"52eac4457c09c536","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI thought that you _____ how to do that.","c":["knew","knowing","know","knows"],"정답":"knew"}
+{"id":"eea6db4b01e51e7c","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom has to _____ another three hundred dollars.","c":["pay","paid","paying","pays"],"정답":"pay"}
+{"id":"50ecec7f218f7fb1","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nDiego was trying to _____ inside the apartment.","c":["got","getting","gets","get"],"정답":"get"}
+{"id":"22bdb9c03b6af442","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom brought his _____ with him.","c":["childs","children","childrens","child"],"정답":"children"}
+{"id":"66aaa6f55356a573","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\n_____ can't drink wine.","c":["Children","Child","Childs","Childrens"],"정답":"Children"}
+{"id":"dd554bf6bc99f059","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nHe _____ in that house over there.","c":["lifes","lives","livess","life"],"정답":"lives"}
+{"id":"4e6d287d3cd42e3f","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\n_____ seek approval from their parents.","c":["Child","Children","Childs","Childrens"],"정답":"Children"}
+{"id":"4a76b7fa5324c45b","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nHe took some _____.","c":["classes","classies","classs","class"],"정답":"classes"}
+{"id":"dcdbdb212dc4d8c2","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nMy mother-in-law _____ in a retirement community.","c":["lifes","livess","lives","life"],"정답":"lives"}
+{"id":"00c687911dbf8161","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom has three young _____.","c":["childs","child","childrens","children"],"정답":"children"}
+{"id":"bd2f5ec9b659323a","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI thought I'd wait for a while _____.","c":["longer","more long","long","longest"],"정답":"longer"}
+{"id":"8da6cb12ed68e549","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nHe's a lot like his _____ brother.","c":["oldest","old","older","more old"],"정답":"older"}
+{"id":"92b9f22eda89630c","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nShe is not as beautiful as her _____ sister.","c":["older","more old","old","oldest"],"정답":"older"}
+{"id":"95fd36963fa17bde","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nHe tried his _____ not to get wet.","c":["better","best","more good","good"],"정답":"best"}
+{"id":"05837d1127d9b62f","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI can't take this pain any _____.","c":["long","longer","more long","longest"],"정답":"longer"}
+{"id":"c690aba4f73673b9","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom knows how to do that _____ than most people do.","c":["good","better","more good","best"],"정답":"better"}
+{"id":"260c9aef8da862c8","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nLife today is much _____ than in the past.","c":["easy","easiest","easier","more easy"],"정답":"easier"}
+{"id":"e4c2acbe4f862853","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary had to change _____ plan.","c":["her","she","hers"],"정답":"her"}
+{"id":"12b69301c07e4998","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ didn't feel like eating lunch.","c":["She","Her","Hers"],"정답":"She"}
+{"id":"83994126c4d467d4","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nHe doesn't quite agree with _____.","c":["hers","she","her"],"정답":"her"}
+{"id":"2778b5da1db9606d","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nShe told me that _____ knew what to do.","c":["her","she","hers"],"정답":"she"}
+{"id":"5c867be043c59749","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ was sent to a mental hospital.","c":["Her","She","Hers"],"정답":"She"}
+{"id":"488505ae722373d5","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary will be there, won't _____?","c":["hers","she","her"],"정답":"she"}
+{"id":"04b9e133b9d44564","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nYou should have paid attention to _____ warning.","c":["her","she","hers"],"정답":"her"}
+{"id":"88744652a6ca69a6","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nTom is too big _____ carry.","c":["after","about","to","with"],"정답":"to"}
+{"id":"70fc188366ed6c0f","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nMaybe I've had too much _____ drink.","c":["at","to","by","between"],"정답":"to"}
+{"id":"cabd4e0beb012093","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI've never seen that guy _____.","c":["on","before","near","for"],"정답":"before"}
+{"id":"a317c7f3fdb22f06","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nIf half the information _____ a newspaper is correct, it's a very good newspaper.","c":["of","in","from","under"],"정답":"in"}
+{"id":"335a73df4ebe19ba","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI'm not used _____ making these kinds of decisions.","c":["over","from","through","to"],"정답":"to"}
+{"id":"ae908713cc367129","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nYou referred _____ my father.","c":["to","under","with","of"],"정답":"to"}
+{"id":"c9db8e15bf59817a","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nHe returned _____ his car.","c":["to","near","under","about"],"정답":"to"}
+{"id":"88c034257d069582","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom said he thought that I _____ need to do that.","c":["might","would","could","should"],"정답":"might"}
+{"id":"0ed14641991ced7d","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nI _____ not sleep well.","c":["can","could","would","may"],"정답":"can"}
+{"id":"890e6421b54071a6","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nIf I _____ fail, I would try again.","c":["could","can","might","should"],"정답":"should"}
+{"id":"ba40baf28f546770","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom _____ do it when he comes in.","c":["must","will","could","would"],"정답":"will"}
+{"id":"25fb03084c179376","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom is coming back here as quick as he _____.","c":["could","can","must","will"],"정답":"can"}
+{"id":"9090f80922f931e0","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nMary _____ be there, won't she?","c":["would","can","will","must"],"정답":"will"}
+{"id":"88e0d0a5d66432d9","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nYou _____ have paid attention to her warning.","c":["should","must","can","would"],"정답":"should"}
+{"id":"488ffd69973968e4","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ you forget that song?","c":["Do","Did","Does"],"정답":"Did"}
+{"id":"3d06455677b4fe52","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ you come alone today?","c":["Do","Did","Does"],"정답":"Did"}
+{"id":"db99bd8fad6eb299","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nIt's likely to take you about three hours to _____ that.","c":["do","does","did"],"정답":"do"}
+{"id":"6912b3609b7c4053","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom said he thought that I might need to _____ that.","c":["does","did","do"],"정답":"do"}
+{"id":"32de922c5fd90a97","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom and I'll probably _____ that together.","c":["do","did","does"],"정답":"do"}
+{"id":"7b3ca4645015df2f","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nShe told me that she knew what to _____.","c":["do","does","did"],"정답":"do"}
+{"id":"1e55e2f9dbf18858","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom will _____ it when he comes in.","c":["does","did","do"],"정답":"do"}
+{"id":"be53920069b3ec48","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\n_____ half the information in a newspaper is correct, it's a very good newspaper.","c":["If","Although","And","Or"],"정답":"If"}
+{"id":"f55285897c0918bf","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI've been patient _____ far.","c":["so","because","although","but"],"정답":"so"}
+{"id":"2d1e2fe187f89364","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nThe safe was _____ heavy.","c":["or","so","while","though"],"정답":"so"}
+{"id":"a9c097bae98c181f","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom _____ I'll probably do that together.","c":["and","while","if","because"],"정답":"and"}
+{"id":"7e3f8da417ffaa55","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom asked his friend _____ he wanted to come over.","c":["so","if","while","though"],"정답":"if"}
+{"id":"67d109a7bfa882ca","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nThis is one hundred _____ one dollars.","c":["and","though","but","if"],"정답":"and"}
+{"id":"bbfb6667bfde49af","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\n_____ I should fail, I would try again.","c":["If","And","But","While"],"정답":"If"}
+{"id":"295d93086e9d81b1","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nShe told me that she knew _____ to do.","c":["which","why","whose","what"],"정답":"what"}
+{"id":"f48e013b57f56956","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nThey don't understand _____ he is saying.","c":["what","who","how","where"],"정답":"what"}
+{"id":"d269ec863c7162f1","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom will do it _____ he comes in.","c":["how","when","why","which"],"정답":"when"}
+{"id":"4149bc41e60abb12","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nJohn didn't want to go back to the people _____ didn't want him.","c":["what","when","how","who"],"정답":"who"}
+{"id":"91082b48075df5ea","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ sections of the newspaper interest you most?","c":["Which","Why","Who","What"],"정답":"Which"}
+{"id":"ff16e634296477c9","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom isn't the only person _____ needs to do that.","c":["what","why","how","who"],"정답":"who"}
+{"id":"9faa97a70adb6c05","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ is his goal?","c":["Whose","Which","Who","What"],"정답":"What"}
+{"id":"96287fc8ac86447d","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nMaybe I've had too much to _____.","c":["drink","drinking","drank","drunk"],"정답":"drink"}
+{"id":"b0210c28a4b930e6","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI've never _____ that guy before.","c":["sees","saw","seen","seeing"],"정답":"seen"}
+{"id":"be298182327cf7a0","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI'm not used to _____ these kinds of decisions.","c":["making","makes","made","make"],"정답":"making"}
+{"id":"af633b4ac3fd421a","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nDid you _____ that song?","c":["forgets","forget","forgotten","forgot"],"정답":"forget"}
+{"id":"c6a10f36f818dcfa","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nIt's likely to _____ you about three hours to do that.","c":["took","taken","takes","take"],"정답":"take"}
+{"id":"174c372a703c25d8","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nShe didn't feel like _____ lunch.","c":["ate","eat","eats","eating"],"정답":"eating"}
+{"id":"daadbf192431df1f","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nTom was _____ with us yesterday.","c":["swims","swim","swam","swimming"],"정답":"swimming"}
+{"id":"400cde9b3cc4e4b8","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nHe _____ in another city.","c":["lifes","lives","livess","life"],"정답":"lives"}
+{"id":"8295ba3fdb374c5c","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom _____ a floor up from me.","c":["lives","lifes","livess","life"],"정답":"lives"}
+{"id":"6c5f839bcb8bc5df","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nThe fish _____ in the sea.","c":["life","lifes","lives","livess"],"정답":"lives"}
+{"id":"5212e8b33184f994","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTom _____ in a large house by himself.","c":["livess","life","lives","lifes"],"정답":"lives"}
+{"id":"7bfd7fc675390ead","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nYou know the old lady who _____ on the second floor?","c":["life","lives","lifes","livess"],"정답":"lives"}
+{"id":"312e8aa6b33a3a55","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nI've allowed my _____ to do that many times.","c":["child","childs","children","childrens"],"정답":"children"}
+{"id":"3b4ec94148f27dcd","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nTell me where she _____.","c":["lifes","lives","livess","life"],"정답":"lives"}
+{"id":"170cf399db754f46","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nYou're three years _____ than I am, aren't you?","c":["oldest","more old","old","older"],"정답":"older"}
+{"id":"53692fd076bcf9e0","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom is going to feel _____ once he gets something to eat.","c":["best","more good","good","better"],"정답":"better"}
+{"id":"170586b8454a056c","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI feel a little _____ this morning.","c":["more good","better","best","good"],"정답":"better"}
+{"id":"d2b967855f0bf61e","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom is looking _____.","c":["best","better","more good","good"],"정답":"better"}
+{"id":"15b09cd772736ab4","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nYou could have had _____ exam results.","c":["more good","best","good","better"],"정답":"better"}
+{"id":"79ad8fd81ad1aa4d","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nWe could all be _____ teachers.","c":["more good","best","better","good"],"정답":"better"}
+{"id":"872b7612adf17b3a","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nPlease walk _____, otherwise we risk missing the train.","c":["fastest","fast","more fast","faster"],"정답":"faster"}
+{"id":"52ed3cdffacf4499","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [never]의 품사는?\nI've [never] seen that guy before.","c":["전치사","조동사","형용사","부사"],"정답":"부사"}
+{"id":"33157c1276a9e7e7","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nShe is aware I don't love _____.","c":["she","her","hers"],"정답":"her"}
+{"id":"c3c8f6b2d89fb547","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nHaving met the girl before, I recognized _____ at once.","c":["her","hers","she"],"정답":"her"}
+{"id":"d16f5b6fa4bc948f","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nI asked _____ on a date and she said yes.","c":["she","her","hers"],"정답":"her"}
+{"id":"78ad41c168ca00c2","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary later changed _____ mind.","c":["her","she","hers"],"정답":"her"}
+{"id":"7a6268cb9bba8341","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nHe couldn't bring himself to believe _____ story.","c":["hers","she","her"],"정답":"her"}
+{"id":"c1aad4a921ff447d","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary said that _____ had to split.","c":["she","her","hers"],"정답":"she"}
+{"id":"fc3aef49e13d3bec","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nShe said _____ didn't have a lawyer.","c":["her","she","hers"],"정답":"she"}
+{"id":"cff128eb6db0b123","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nWe might sit _____ the front.","c":["before","under","in","after"],"정답":"in"}
+{"id":"594b5abb6579c8c1","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI talk _____ my sleep very often.","c":["on","in","about","over"],"정답":"in"}
+{"id":"61a303f73785b949","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI can't ask you to wait _____ me.","c":["under","during","for","in"],"정답":"for"}
+{"id":"fe33be69094859b5","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nHello, is anyone home _____ there?","c":["under","in","with","near"],"정답":"in"}
+{"id":"cf9bbcfadae212a4","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nHe took the leadership _____ the party.","c":["between","in","under","of"],"정답":"of"}
+{"id":"3bad6ac440ba7ca1","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nI want _____ go as well, but I can't go since I don't have money.","c":["to","about","across","under"],"정답":"to"}
+{"id":"f3259e396b553d92","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nWe will bargain _____ him.","c":["with","before","to","near"],"정답":"with"}
+{"id":"e02cd5c4ad471f7c","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nWe _____ sit in the front.","c":["might","would","may","could"],"정답":"might"}
+{"id":"64f49b6e486fbf85","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nWe _____ bargain with him.","c":["will","could","can","might"],"정답":"will"}
+{"id":"1639930c52e49a1a","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nEating lunch with you _____ make me happy.","c":["should","must","would","will"],"정답":"would"}
+{"id":"16e1edf4c7e71dd3","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nHow exactly _____ that work?","c":["would","will","may","might"],"정답":"would"}
+{"id":"fb2c82db75ea0dc9","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ you mind showing me how to do that?","c":["Would","Should","Will","Must"],"정답":"Would"}
+{"id":"7c6dd50e2f756cf8","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nAbout how many hours _____ it take to do that?","c":["might","would","could","will"],"정답":"will"}
+{"id":"302de0050d27663d","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nTom is doing all he _____ do, isn't he?","c":["must","will","could","can"],"정답":"can"}
+{"id":"cc38b813107bcb32","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nI _____ not expect anything from you.","c":["does","do","did"],"정답":"did"}
+{"id":"bb8f3bebe81ac31f","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nWould you mind showing me how to _____ that?","c":["did","does","do"],"정답":"do"}
+{"id":"35e452eab18826a3","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nAbout how many hours will it take to _____ that?","c":["does","did","do"],"정답":"do"}
+{"id":"7ce32095a034b869","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom said that he wasn't sure what to _____.","c":["did","do","does"],"정답":"do"}
+{"id":"28de0c05fa03bde6","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom isn't the one who helped us _____ that.","c":["does","do","did"],"정답":"do"}
+{"id":"f245dacfdfcb8d61","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom didn't tell me who he planned to _____ that with.","c":["did","do","does"],"정답":"do"}
+{"id":"05ecb783e91e3d6d","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom is doing all he can _____, isn't he?","c":["do","does","did"],"정답":"do"}
+{"id":"194d7fff2401f4de","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\n_____ you don't leave us alone, I'm calling the police.","c":["Or","If","Although","And"],"정답":"If"}
+{"id":"50adcd81c2b4ed5b","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI want to go as well, _____ I can't go since I don't have money.","c":["while","but","so","because"],"정답":"but"}
+{"id":"d53bac4db53175f0","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nWe don't have a cat _____ a dog.","c":["but","if","while","or"],"정답":"or"}
+{"id":"cd8558219ba4fca1","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nTom is all words _____ no action.","c":["because","though","and","but"],"정답":"and"}
+{"id":"a0de8f5399af6820","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nI asked her on a date _____ she said yes.","c":["while","and","if","but"],"정답":"and"}
+{"id":"7bcbfa3ea0e19308","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nReply me via mail only when you read _____ understand this.","c":["and","so","but","though"],"정답":"and"}
+{"id":"787c28a7d93cd1d4","lv":"middle","ty":"grammar","tp":"g-conj","s":"빈칸에 알맞은 말은?\nHe claims to be a friend, _____ it not such.","c":["while","though","because","but"],"정답":"but"}
+{"id":"65985de6a9bc34d4","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nYou know _____ much I hate doing that, don't you?","c":["when","where","why","how"],"정답":"how"}
+{"id":"f4e7d3b9779e71c5","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\n_____ exactly would that work?","c":["What","Why","How","Whose"],"정답":"How"}
+{"id":"3be18c23f2c31dff","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom tried to remember _____ had happened.","c":["whose","what","how","which"],"정답":"what"}
+{"id":"0b516e5046b124f7","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nWould you mind showing me _____ to do that?","c":["which","where","how","what"],"정답":"how"}
+{"id":"2fbca02cc5722d79","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nAbout _____ many hours will it take to do that?","c":["who","how","when","what"],"정답":"how"}
+{"id":"f1f470ce4a865278","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nReply me via mail only _____ you read and understand this.","c":["when","whose","how","what"],"정답":"when"}
+{"id":"85c2202c2bc8b5af","lv":"middle","ty":"grammar","tp":"g-wh","s":"빈칸에 알맞은 말은?\nTom isn't the one responsible for _____ happened.","c":["what","who","whose","where"],"정답":"what"}
+{"id":"d48fcb41609bb2aa","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nWe might _____ in the front.","c":["sitting","sat","sits","sit"],"정답":"sit"}
+{"id":"9563640e7391f4ee","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI talk in my _____ very often.","c":["sleep","slept","sleeping","sleeps"],"정답":"sleep"}
+{"id":"f80b29c5e78629cc","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nIf you don't _____ us alone, I'm calling the police.","c":["leaving","leave","leaves","left"],"정답":"leave"}
+{"id":"a33e25201ef37522","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nHe _____ the leadership of the party.","c":["taking","taken","takes","took"],"정답":"took"}
+{"id":"35e334b10435ae4f","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nMary doesn't _____ that.","c":["understood","understand","understanding","understands"],"정답":"understand"}
+{"id":"d487aab5a453d3b4","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nI want to _____ as well, but I can't go since I don't have money.","c":["gone","go","going","went"],"정답":"go"}
+{"id":"f2f63665c1c331e3","lv":"middle","ty":"grammar","tp":"g-tense","s":"빈칸에 알맞은 말은?\nYou _____ how much I hate doing that, don't you?","c":["knew","knows","know","knowing"],"정답":"know"}
+{"id":"c8e838a1467ddac2","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nThe car has changed our _____.","c":["lives","life","lifes","livess"],"정답":"lives"}
+{"id":"bae72373cbcb113e","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nHe _____ in a rural area.","c":["life","livess","lifes","lives"],"정답":"lives"}
+{"id":"be222e0776d64289","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nI do not know what kind of _____ they are.","c":["mens","men","man","mans"],"정답":"men"}
+{"id":"1273f7f6679afcfc","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nThe _____ are talking.","c":["childrens","childs","child","children"],"정답":"children"}
+{"id":"ccc6caa2bc42eb86","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nSome _____ believe they are superior to women.","c":["mens","mans","man","men"],"정답":"men"}
+{"id":"2be1669ac40c2e78","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nThe _____ playing poker looked up from their cards.","c":["mens","man","mans","men"],"정답":"men"}
+{"id":"e12535d579474cd9","lv":"middle","ty":"grammar","tp":"g-plural","s":"빈칸에 알맞은 말은?\nJames signed up for two weekly piano _____.","c":["classes","classies","class","classs"],"정답":"classes"}
+{"id":"a9d97dc3dfbf0525","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI wish I knew _____.","c":["better","more good","best","good"],"정답":"better"}
+{"id":"bf6be60171cb339c","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nWhat was your _____ failure?","c":["more big","bigger","biggest","big"],"정답":"biggest"}
+{"id":"aebf5a2df0baf58a","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI should have gone to bed _____.","c":["earliest","more early","early","earlier"],"정답":"earlier"}
+{"id":"55b67d30c2931399","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI've got _____ things to do with my free time.","c":["better","good","best","more good"],"정답":"better"}
+{"id":"0341b57faae442c1","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nIf you aren't feeling well, maybe you should rest in bed a little _____.","c":["longest","long","longer","more long"],"정답":"longer"}
+{"id":"016e40d88776281a","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nTom was the _____ by a long way.","c":["better","best","good","more good"],"정답":"best"}
+{"id":"89c5b8e3d5a3f119","lv":"middle","ty":"grammar","tp":"g-compare","s":"빈칸에 알맞은 말은?\nI can't believe that I didn't think of that _____.","c":["early","earlier","more early","earliest"],"정답":"earlier"}
+{"id":"b2839cf6b5b11054","lv":"middle","ty":"grammar","tp":"g-pos","s":"다음 문장에서 [often]의 품사는?\nI talk in my sleep very [often].","c":["형용사","부사","동사","관사"],"정답":"부사"}
+{"id":"5989b2a942977763","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary could make you do that, but I doubt if _____ will.","c":["she","hers","her"],"정답":"she"}
+{"id":"ae57db3237b21b22","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nOnly if you come will _____ come to my birthday party.","c":["her","she","hers"],"정답":"she"}
+{"id":"e3919c4d2194763e","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary said that _____ had to talk to me.","c":["her","hers","she"],"정답":"she"}
+{"id":"43f8f409a173dc2f","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\n_____ is interested in mathematics.","c":["Hers","Her","She"],"정답":"She"}
+{"id":"0dcfe1968f9ed41b","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nWhere did _____ see that happen?","c":["she","hers","her"],"정답":"she"}
+{"id":"a3ce3022f6af7e45","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nMary says she doesn't think _____ could do that without our help.","c":["hers","her","she"],"정답":"she"}
+{"id":"80456626fea392dd","lv":"middle","ty":"grammar","tp":"g-pron","s":"빈칸에 알맞은 말은?\nHe told _____ that he wouldn't be at her party.","c":["hers","her","she"],"정답":"her"}
+{"id":"8d51d26f482fce1e","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nWe all went _____ sleep after that.","c":["to","in","between","from"],"정답":"to"}
+{"id":"d560b89843d910f7","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nMy father works hard because he wants _____ give us everything we need.","c":["by","into","to","during"],"정답":"to"}
+{"id":"fa944b78230dd030","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nDo you have any idea who we should single out _____ the position?","c":["over","into","with","for"],"정답":"for"}
+{"id":"6919aba43523ce3b","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\n_____ this point, we don't know what's going to happen.","c":["At","About","During","Across"],"정답":"At"}
+{"id":"11c514c027b53646","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nWho lived _____ that house?","c":["in","during","into","across"],"정답":"in"}
+{"id":"4f89fda25d60fb22","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nThey are not known _____ the public in the country.","c":["by","into","near","on"],"정답":"by"}
+{"id":"0d24736516e77625","lv":"middle","ty":"grammar","tp":"g-prep","s":"빈칸에 알맞은 말은?\nTom won't find what he's looking _____.","c":["for","across","at","from"],"정답":"for"}
+{"id":"eeaa9e04a31058e2","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nDo you have any idea who we _____ single out for the position?","c":["would","will","can","should"],"정답":"should"}
+{"id":"c75e2dd4cc1e21ee","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nMy sister _____ cook very well.","c":["should","can","will","may"],"정답":"can"}
+{"id":"8aaa41fdac62b0c6","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\n_____ I fail, I would try again.","c":["Should","Could","Might","Can"],"정답":"Should"}
+{"id":"a48db25a2dd80dd0","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nMary _____ make you do that, but I doubt if she will.","c":["can","could","would","might"],"정답":"could"}
+{"id":"b5312dc078b01ffb","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nI _____ help you make a list of things we need to buy.","c":["would","will","may","could"],"정답":"could"}
+{"id":"5ea4cad8e1b13025","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nOnly if you come _____ she come to my birthday party.","c":["should","would","may","will"],"정답":"will"}
+{"id":"8e22f2bdd790a584","lv":"middle","ty":"grammar","tp":"g-modal","s":"빈칸에 알맞은 말은?\nWithout his help I _____ have failed.","c":["could","may","would","might"],"정답":"would"}
+{"id":"559180eb740f977d","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\n_____ you have any idea who we should single out for the position?","c":["Did","Do","Does"],"정답":"Do"}
+{"id":"f1e907ae5dcc4e42","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nMary could make you _____ that, but I doubt if she will.","c":["do","does","did"],"정답":"do"}
+{"id":"75269aecacf2a4e6","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nLet's _____ anything to save our marriage.","c":["do","does","did"],"정답":"do"}
+{"id":"bbfa756b45c444cc","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nTom _____ the math in his head.","c":["do","does","did"],"정답":"did"}
+{"id":"880180298157a9fc","lv":"middle","ty":"grammar","tp":"g-do","s":"빈칸에 알맞은 말은?\nWhere _____ she see that happen?","c":["does","did","do"],"정답":"did"}
