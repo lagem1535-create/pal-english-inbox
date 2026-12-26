@@ -413,6 +413,23 @@
   "b434c870db3a68fc": "good, better, best 모두 문맥상 자연스러움",
   "3bf24a5a1424e0dd": "음주 문맥(drink beer)으로 중학생 수준에 부적절함",
   "8871379964dea384": "Will, Would, Can 모두 문맥상 자연스러움",
-  "69e45d688a305c1e": "Will, Can, Could 모두 문맥상 자연스러움"
+  "69e45d688a305c1e": "Will, Can, Could 모두 문맥상 자연스러움",
+  "6c24b0496960f285": "초등 문제 보기에 부적절한 단어(drug) 포함",
+  "d46a3e0fe4c577b9": "money, check, change 모두 자연스럽게 맞음",
+  "e53824c58cc739e7": "study, talk, play 모두 자연스럽게 맞음",
+  "9580cb87c4051d81": "writing, moving, doing, testing 모두 자연스럽게 맞음",
+  "bad6e947db9d55c5": "\"No on\"은 오타(No one이 맞음)",
+  "3b6c0fa87e502c51": "초등 문제 보기에 부적절한 단어(death) 포함",
+  "79238c6f8460d210": "would, will, must, could 모두 자연스럽게 맞음",
+  "efc7fb3263429ee1": "may, would, can, will 모두 자연스럽게 맞음",
+  "a8b57ecb47056f99": "would, might, should 모두 자연스럽게 맞음",
+  "3bd42d23a921ccf6": "could, may, will 모두 자연스럽게 맞음",
+  "d47af3036ac83cd0": "\"do time\"(복역하다) 표현이 초등 수준에 부적절",
+  "db9989b48e184301": "\"do time\"(복역하다) 표현이 초등 수준에 부적절",
+  "c438b3e4e572fb41": "may, will, should, could 모두 자연스럽게 맞음",
+  "40fcea81b203fd15": "Should, Will, Can, Would 모두 자연스럽게 맞음",
+  "2a7a0bd048c999c9": "Could, Can, Should 모두 자연스럽게 맞음",
+  "e0338aa153c71575": "should, must, might, will 모두 자연스럽게 맞음",
+  "25d18cb0a648368b": "\"do your feed\"는 오타(do you feed가 맞음)"
  }
 }
