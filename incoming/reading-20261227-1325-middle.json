@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Community Mural Project\nOur neighborhood youth center is painting a large mural on the south wall next Saturday, from 10 a.m. to 2 p.m. No painting experience is needed because an art teacher will guide every step. We will provide brushes, paint, and aprons, but please wear clothes you do not mind getting messy. Sign up at the front desk by Thursday.",
+    "qs": [
+      {
+        "s": "What should participants wear to the mural project?",
+        "c": [
+          "Their newest white school uniform.",
+          "Clothes they do not mind getting messy.",
+          "A heavy winter coat and boots.",
+          "An apron they buy at a bookstore."
+        ],
+        "a": 1,
+        "why": "앞치마는 제공되지만 더러워져도 괜찮은 옷('clothes you do not mind getting messy')을 입고 오라고 안내했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "City Bike-Sharing Update\nStarting next month, all bike stations near middle and high schools will have ten extra bikes during weekday mornings. Riders can borrow a bike for thirty minutes at no cost using a student transit card. Remember to lock the bike firmly at any official rack when you finish so the next rider can use it safely.",
+    "qs": [
+      {
+        "s": "How can students borrow a bike for thirty minutes for free?",
+        "c": [
+          "By showing a library card at school.",
+          "By using a student transit card.",
+          "By emailing the city mayor first.",
+          "By buying a weekly train ticket."
+        ],
+        "a": 1,
+        "why": "학생 교통카드('a student transit card')를 사용하면 30분 동안 무료로 빌릴 수 있다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During a morning hike, Jiyeon noticed that the dew on spider webs looked like tiny silver beads in the sunlight. Her older brother explained that spiders spin fresh silk almost every morning because wind and bugs tear the delicate threads. Seeing how patiently the tiny spider rebuilt its home made Jiyeon appreciate the quiet effort happening throughout nature.",
+    "qs": [
+      {
+        "s": "Why do spiders spin fresh silk nearly every morning?",
+        "c": [
+          "Because sunlight melts their old silk.",
+          "Because wind and bugs tear the delicate threads.",
+          "Because birds steal the webs for nests.",
+          "Because rain turns silk into dry dust."
+        ],
+        "a": 1,
+        "why": "바람과 벌레가 섬세한 거미줄을 찢기 때문('wind and bugs tear the delicate threads')이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minseo: Our plant in the dark closet grew taller than the one by the window!\nJihun: Really? Let's check the color of its leaves.\nMinseo: Oh, the leaves look pale yellow, and the stem is thin and weak.\nJihun: That makes sense. It stretched fast searching for light, but without sunlight it couldn't stay strong and green.",
+    "qs": [
+      {
+        "s": "Why did the plant in the dark closet grow tall but weak?",
+        "c": [
+          "It received too much cold water daily.",
+          "It stretched searching for light without getting sunlight.",
+          "It grew inside a jar filled with sugar.",
+          "It stayed near an open window all week."
+        ],
+        "a": 1,
+        "why": "빛을 찾아 빠르게 길게 자랐지만 햇빛이 없어 튼튼하고 푸르게 유지되지 못했다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Email: Book Swap Event\nDear students,\nOur annual Book Swap takes place in the school courtyard on Friday after sixth period. Bring up to three gently used books that you have already finished. For each book you donate, you will receive one ticket to choose a different book for free. Comics and textbooks cannot be traded this year.",
+    "qs": [
+      {
+        "s": "Which rule applies to the Book Swap event?",
+        "c": [
+          "Students may trade comics and textbooks.",
+          "Each donated book earns one free ticket.",
+          "Everyone must bring at least five new books.",
+          "The event takes place on Monday morning."
+        ],
+        "a": 1,
+        "why": "기부하는 책 한 권당 다른 책을 무료로 고를 수 있는 표 한 장('one ticket')을 받는다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Keeping a simple spending notebook can change how you use your allowance. When you write down every snack, bus fare, and stationery item for a month, small leaks become easy to spot. You might realize that tiny daily purchases add up to more than one big goal you wanted. Seeing where your money actually goes helps you save smarter.",
+    "qs": [
+      {
+        "s": "What benefit does keeping a spending notebook offer?",
+        "c": [
+          "It automatically increases your monthly allowance.",
+          "It helps spot small expenses so you can save smarter.",
+          "It eliminates the need to pay for bus fares.",
+          "It replaces all bank accounts completely."
+        ],
+        "a": 1,
+        "why": "사소한 지출이 어디서 새는지 쉽게 파악하여 더 현명하게 저축할 수 있게 도와줍니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Notice: Senior Tech Helpers\nCan you explain how to adjust phone text size or block spam messages? Our club is looking for patient student volunteers to visit the nearby senior center every second Saturday morning. You will be paired with one visitor for a relaxed thirty-minute session. Volunteer hours are officially recorded by our school office.",
+    "qs": [
+      {
+        "s": "What will student volunteers do at the senior center?",
+        "c": [
+          "Repair broken desktop computers in the lab.",
+          "Teach visitors basic phone tips like changing text size.",
+          "Cook hot lunches for the center staff.",
+          "Paint colorful pictures on the hallways."
+        ],
+        "a": 1,
+        "why": "휴대전화 글자 크기 조절이나 스팸 메시지 차단 같은 기본 사용법을 안내해 주는 봉사입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Many famous inventions started as simple solutions to annoying accidents. For instance, sticky notes were created when a scientist invented a weak glue that could not hold heavy things together. Instead of throwing the failed glue away, another worker used it to keep bookmarks from falling out of his songbook. A mistake turned into a worldwide office tool.",
+    "qs": [
+      {
+        "s": "How was the weak glue turned into a useful invention?",
+        "c": [
+          "It was mixed with water to paint walls.",
+          "It was used to hold bookmarks gently in place.",
+          "It was sold as super-strong furniture glue.",
+          "It was thrown away and redesigned years later."
+        ],
+        "a": 1,
+        "why": "약한 접착제를 버리지 않고 찬송가 책에서 책갈피가 떨어지지 않게 붙이는 데 활용했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Emperor penguins survive freezing Antarctic winters by cooperating closely. When icy winds howl across the flat snow, hundreds of penguins gather together in a tight circle called a huddle. Birds on the chilly outside slowly shift toward the warm middle while inner birds move outward to take their turn. Sharing body heat helps the entire group endure brutal cold.",
+    "qs": [
+      {
+        "s": "Why do emperor penguins take turns standing on the outside of a huddle?",
+        "c": [
+          "To search for distant swimming pools.",
+          "To share body heat fairly across the whole group.",
+          "To build tall snow walls around their eggs.",
+          "To chase away hungry polar bears."
+        ],
+        "a": 1,
+        "why": "체온을 나누고 안쪽과 바깥쪽 자리를 번갈아 맡아 집단 전체가 혹독한 추위를 견디기 위해서입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Astronauts floating inside a space station do not walk to exercise—they strap themselves onto treadmills with stretchy bungee cords. Without gravity pulling on bones and muscles during long missions, human bodies grow weaker remarkably fast. That is why crew members follow strict two-hour daily workout schedules, keeping themselves strong enough to return safely to Earth.",
+    "qs": [
+      {
+        "s": "Why do astronauts exercise for two hours every day in space?",
+        "c": [
+          "Because zero gravity weakens bones and muscles quickly.",
+          "Because space stations have no electric lights.",
+          "Because running helps push the rocket faster.",
+          "Because food cannot be eaten before running."
+        ],
+        "a": 0,
+        "why": "중력이 없으면 뼈와 근육이 빠르게 약해지기 때문에 지구 복귀에 대비해 매일 운동합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Text Message from Mom\nHey, Soyeon! I had to stay late at the office today, so dinner will be a bit later than usual. There is fresh tofu, spinach, and rice inside the fridge if you get hungry before 7 p.m. Please do not eat the spicy chicken stew on the stove yet—we will heat it up together when I get home.",
+    "qs": [
+      {
+        "s": "What does Mom ask Soyeon NOT to eat before she gets home?",
+        "c": [
+          "The fresh tofu.",
+          "The green spinach.",
+          "The spicy chicken stew.",
+          "The bowl of rice."
+        ],
+        "a": 2,
+        "why": "가스레인지 위의 매운 닭볶음탕('the spicy chicken stew')은 아직 먹지 말고 함께 데워 먹자고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Coach: You kept looking at the floor during your basketball dribbles today.\nHojun: Sorry, I was worried the ball would slip away if I didn't watch it.\nCoach: That is natural at first. Try practicing with your eyes fixed on the wall across the court instead. Once your fingers learn the bounce rhythm, you will spot open teammates much faster.",
+    "qs": [
+      {
+        "s": "What advice did the coach give Hojun?",
+        "c": [
+          "Stop dribbling during official games.",
+          "Practice looking across the court instead of at the floor.",
+          "Use a smaller soccer ball every morning.",
+          "Run ten laps around the outdoor track."
+        ],
+        "a": 1,
+        "why": "바닥 대신 코트 건너편 벽을 보며 드리블 연습을 해 보라고 조언했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Background music can shape how fast or slow we feel while doing everyday tasks. Upbeat songs with steady beats often make cleaning a bedroom or jogging feel lighter and more energetic. However, lyrics in your native language can sometimes distract your brain when reading or studying vocabulary. Many students therefore switch to soft instrumental tracks during homework time.",
+    "qs": [
+      {
+        "s": "Why do many students prefer instrumental music while studying?",
+        "c": [
+          "It makes bedrooms clean themselves automatically.",
+          "Lyrics in their own language can distract them from reading.",
+          "Instrumental tracks are always louder than pop songs.",
+          "Teachers forbid all vocal music on weekends."
+        ],
+        "a": 1,
+        "why": "모국어 가사가 독서나 단어 공부에 방해가 될 수 있어 연주곡을 선택하는 학생이 많습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Recycling Tip: Rinse Before You Toss\nDid you know that a single dirty yogurt cup or greasy pizza box can ruin an entire batch of clean recyclables? Food residue sticks to paper fibers and forces recycling workers to send whole loads to landfills. Taking ten seconds to rinse plastic containers with water ensures your careful sorting actually gets recycled properly.",
+    "qs": [
+      {
+        "s": "Why should plastic containers be rinsed before recycling?",
+        "c": [
+          "Because food residue can ruin clean recyclables.",
+          "Because wet plastic weighs twice as much.",
+          "Because workers prefer painting clean cups.",
+          "Because dirty boxes explode inside trucks."
+        ],
+        "a": 0,
+        "why": "음식물 찌꺼기가 재활용품 전체를 오염시켜 매립지로 가게 만들 수 있기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Using strong, unique passwords is one of the easiest ways to protect your online accounts. Avoid simple patterns like your birthday, phone number, or favorite pet's name because automated programs guess those within seconds. Instead, combine random words, numbers, and symbols into a longer phrase that only you remember—and never share it over group chats.",
+    "qs": [
+      {
+        "s": "Why should you avoid using your birthday as a password?",
+        "c": [
+          "Automated programs can guess it within seconds.",
+          "Websites ban all numbers from passwords.",
+          "Birthdays are too long to type quickly.",
+          "Friends will stop sending birthday cards."
+        ],
+        "a": 0,
+        "why": "자동화 프로그램이 생일 같은 단순한 패턴을 순식간에 알아낼 수 있기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Before paper became common across the world, ancient people wrote on surprisingly creative materials. Mesopotamians pressed wedge-shaped marks into soft clay tablets and baked them in the sun. Meanwhile, ancient Egyptians turned river reeds into smooth sheets called papyrus. Although those methods took longer than printing today, many clay records survived safely for thousands of years.",
+    "qs": [
+      {
+        "s": "What writing material did ancient Egyptians make from river reeds?",
+        "c": [
+          "Thick glass plates.",
+          "Soft clay tablets.",
+          "Smooth sheets called papyrus.",
+          "Thin metal ribbons."
+        ],
+        "a": 2,
+        "why": "고대 이집트인은 강가의 갈대로 파피루스('papyrus')라는 매끈한 시트를 만들어 사용했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Museum curators do far more than simply unlock gallery doors every morning. They research historical objects, carefully plan which stories each exhibition room should tell, and check temperature and light levels so fragile paintings do not fade over time. When a curator writes a clear label beside an artifact, visitors connect with history much more deeply.",
+    "qs": [
+      {
+        "s": "Why do museum curators check temperature and light levels?",
+        "c": [
+          "To make visitors walk through rooms faster.",
+          "To keep fragile paintings from fading over time.",
+          "To lower the price of gift shop books.",
+          "To heat up cold lunches inside offices."
+        ],
+        "a": 1,
+        "why": "연약한 그림이 시간이 지나며 바래지 않도록('so fragile paintings do not fade over time') 관리합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Packing Smart for a Weekend Trip\nBefore zipping your backpack, lay every item out on your bed and remove at least two things you probably will not wear. Rolling T-shirts tightly instead of folding them flat saves surprising space and prevents deep creases. Finally, keep essential items like your transit card, water bottle, and charger inside an easy-to-reach outer pocket.",
+    "qs": [
+      {
+        "s": "What benefit does rolling T-shirts tightly provide?",
+        "c": [
+          "It dries wet shirts inside the bag.",
+          "It saves space and helps prevent deep creases.",
+          "It makes backpacks completely waterproof.",
+          "It eliminates the need for outer pockets."
+        ],
+        "a": 1,
+        "why": "티셔츠를 둥글게 말아 넣으면 공간을 아끼고 깊은 주름을 예방할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Many students stay up late studying before exams, hoping extra hours will raise their scores. Yet sleep scientists explain that our brains actually organize and lock in new memories during deep sleep. Cutting sleep to four hours makes it harder to recall even simple facts the next morning. Getting steady rest before a test often beats last-minute cramming.",
+    "qs": [
+      {
+        "s": "What happens in the brain during deep sleep according to scientists?",
+        "c": [
+          "New memories are organized and locked in.",
+          "All math formulas are deleted overnight.",
+          "Reading speed slows down permanently.",
+          "Hunger signals disappear for a week."
+        ],
+        "a": 0,
+        "why": "깊은 수면 중에 뇌가 새로운 기억을 정리하고 저장한다('organize and lock in new memories')고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Club Fair Invitation\nStill deciding which after-school club fits your interests? Visit the main auditorium this Wednesday from 3:15 p.m. to 4:45 p.m. Over twenty clubs—from robotics and board games to baking and debate—will run fun five-minute sample tables. Stamp your flyer at four different booths to enter a lucky draw for cute school notebooks and pens.",
+    "qs": [
+      {
+        "s": "How can students enter the lucky draw at the Club Fair?",
+        "c": [
+          "By joining all twenty clubs immediately.",
+          "By getting stamps at four different booths.",
+          "By bringing homemade cookies to the stage.",
+          "By staying in the auditorium until midnight."
+        ],
+        "a": 1,
+        "why": "네 개의 다른 부스에서 전단지에 도장을 받으면('Stamp your flyer at four different booths') 추첨에 참여할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Last winter, Yejin noticed that her grandmother had kept an old wooden recipe box on the top kitchen shelf for over thirty years. Inside were dozens of yellowed index cards covered in neat handwriting, including dumpling soup, radish kimchi, and sweet honey rice cakes. One rainy Saturday, Yejin asked if she could type every card into a digital notebook so the ink would never fade away. Her grandmother smiled warmly and sat beside her at the dining table all afternoon. As Yejin typed each ingredient, her grandmother shared lively stories about which uncle loved spicy soup and which holiday always turned messy with flour. By sunset, Yejin realized she had not merely saved recipes—she had preserved her family's shared memories for future generations.",
+    "qs": [
+      {
+        "s": "What is this story mainly about?",
+        "c": [
+          "Opening a modern restaurant in winter.",
+          "Preserving family recipes and memories together.",
+          "Buying a new computer desk for the kitchen.",
+          "Cleaning messy flour off the dining table."
+        ],
+        "a": 1,
+        "why": "예진이가 할머니의 오래된 레시피 카드를 디지털 노트로 옮기며 가족의 추억까지 함께 기록한 이야기입니다."
+      },
+      {
+        "s": "Why did Yejin want to type the recipe cards into a digital notebook?",
+        "c": [
+          "So the old ink would never fade away.",
+          "So she could sell the cards online.",
+          "So her grandmother would throw the box out.",
+          "So she could finish homework faster."
+        ],
+        "a": 0,
+        "why": "오래된 카드의 잉크가 바래지 않도록('so the ink would never fade away') 디지털로 옮기려 했습니다."
+      },
+      {
+        "s": "What unexpected gift did Yejin gain from that afternoon?",
+        "c": [
+          "A brand-new wooden shelf.",
+          "Stories and memories tied to her family's dishes.",
+          "A job at a local bakery.",
+          "Three boxes of fresh dumplings."
+        ],
+        "a": 1,
+        "why": "단순히 조리법을 저장한 것뿐 아니라 각 음식에 얽힌 가족의 소중한 이야기와 추억을 간직하게 되었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Taemin: Are you still upset with Sangwoo about our group poster?\nHarin: Honestly, yes. I stayed up finishing the drawings, and he forgot to print his section before class.\nTaemin: I get why you feel frustrated. Did you tell him directly how stressful that morning was?\nHarin: Not yet. I was worried we might start arguing right in the hallway.\nTaemin: If you explain calmly using 'I felt worried' instead of blaming him, he will probably listen better. Remember, last month he stayed late helping you fix the science slides.\nHarin: You are right. We worked so well together on the science project, and I shouldn't erase everything good over one mistake. Maybe he just stayed up late studying for math, too. I will message him after lunch and ask to talk calmly together in the library.",
+    "qs": [
+      {
+        "s": "Why was Harin upset with Sangwoo?",
+        "c": [
+          "He tore her favorite art notebook.",
+          "He forgot to print his part of the group poster.",
+          "He missed the bus to the science museum.",
+          "He refused to sit with her at lunch."
+        ],
+        "a": 1,
+        "why": "상우가 수업 전에 자신의 모둠 포스터 파트를 인쇄해 오는 것을 잊어버렸기 때문입니다."
+      },
+      {
+        "s": "What communication tip did Taemin suggest to Harin?",
+        "c": [
+          "Avoid speaking to Sangwoo for a month.",
+          "Tell the principal immediately after school.",
+          "Express her feelings calmly instead of blaming him.",
+          "Rewrite his entire section without asking."
+        ],
+        "a": 2,
+        "why": "비난하기보다 '나는 걱정했어'처럼 차분하게 자신의 감정을 설명해 보라고 조언했습니다."
+      },
+      {
+        "s": "What helped Harin decide to message Sangwoo calmly?",
+        "c": [
+          "Remembering he had helped her with science slides before.",
+          "Realizing the poster was canceled completely.",
+          "Finding an extra printer in the hallway.",
+          "Hearing that Sangwoo transferred schools."
+        ],
+        "a": 0,
+        "why": "지난달 상우가 과학 발표 자료를 고치는 걸 늦게까지 도와준 기억을 떠올리고 마음을 열었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "In a busy school schedule packed with tests and phone notifications, having one offline hobby can feel like opening a fresh window. Activities such as sketching in a notebook, baking simple muffins, or learning guitar chords require your hands and mind to slow down together. Unlike scrolling endlessly through short videos, creative hobbies give you something real and lasting to look at when you finish. Best of all, you do not need to be naturally talented or win prizes to enjoy them. Beginners often discover the most joy simply by improving a little bit each week. Setting aside even twenty quiet minutes twice a week for something you genuinely like helps reduce stress and refreshes your focus for everything else.",
+    "qs": [
+      {
+        "s": "What is the main point of the passage?",
+        "c": [
+          "Students should spend more time watching short videos.",
+          "Offline hobbies reduce stress and offer lasting joy.",
+          "Only talented artists should start sketching.",
+          "Baking muffins is easier than learning guitar."
+        ],
+        "a": 1,
+        "why": "오프라인 취미가 스트레스를 줄이고 오래 남는 성취감과 기쁨을 준다는 내용입니다."
+      },
+      {
+        "s": "How do creative hobbies differ from scrolling short videos?",
+        "c": [
+          "They leave you with something real and lasting when done.",
+          "They can only be enjoyed inside noisy classrooms.",
+          "They require checking phone notifications every minute.",
+          "They cost hundreds of dollars every single week."
+        ],
+        "a": 0,
+        "why": "끝나고 나면 실제로 손에 남는 결과물('something real and lasting')을 준다는 점이 다릅니다."
+      },
+      {
+        "s": "How much time does the writer suggest spending on a hobby to feel its benefit?",
+        "c": [
+          "At least four hours every night.",
+          "Twenty quiet minutes twice a week.",
+          "One full weekend every month.",
+          "Only during summer vacation."
+        ],
+        "a": 1,
+        "why": "일주일에 두 번, 조용히 20분('twenty quiet minutes twice a week')만 투자해도 도움이 된다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Have you ever noticed that downtown streets feel noticeably warmer than nearby parks on summer afternoons? Scientists call this effect the urban heat island. Tall buildings, dark asphalt roads, and concrete sidewalks absorb strong sunlight all day long and release that trapped heat slowly even after sunset. Meanwhile, cities usually have fewer trees and open soil to cool the air through natural shade and evaporation. Fortunately, modern urban planners are finding smart ways to cool crowded neighborhoods. Planting leafy street trees, creating green rooftop gardens, and using lighter-colored pavement reflect more sunlight away from streets. Even small pocket parks can lower local temperatures by several degrees, making summer walks far more comfortable for everyone. In addition, adding small water fountains and shaded benches gives tired pedestrians a cool place to rest safely during afternoon heatwaves.",
+    "qs": [
+      {
+        "s": "What causes the 'urban heat island' effect?",
+        "c": [
+          "Large rivers running beneath city streets.",
+          "Buildings and dark roads absorbing and releasing heat.",
+          "Too many leafy trees blocking cool breezes.",
+          "Heavy summer snowstorms covering rooftops."
+        ],
+        "a": 1,
+        "why": "높은 건물, 어두운 아스팔트, 콘크리트 보도가 낮 동안 열을 흡수하고 해가 진 뒤에도 천천히 방출하기 때문입니다."
+      },
+      {
+        "s": "Which solution helps reflect more sunlight away from city streets?",
+        "c": [
+          "Painting sidewalks darker black.",
+          "Using lighter-colored pavement.",
+          "Removing small neighborhood pocket parks.",
+          "Building taller concrete parking lots."
+        ],
+        "a": 1,
+        "why": "더 밝은 색의 도로 포장재('lighter-colored pavement')를 사용하면 햇빛을 더 많이 반사합니다."
+      },
+      {
+        "s": "What can we infer about parks with lots of trees in summer?",
+        "c": [
+          "They stay cooler than concrete streets because of shade.",
+          "They are always warmer than dark asphalt roads.",
+          "They increase nighttime heat inside nearby buildings.",
+          "They prevent natural evaporation completely."
+        ],
+        "a": 0,
+        "why": "나무의 그늘과 증발 작용 덕분에 공기를 식혀 주므로 콘크리트 거리보다 시원합니다."
+      }
+    ]
+  }
+]
