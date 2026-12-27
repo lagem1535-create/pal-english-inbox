@@ -430,6 +430,19 @@
   "40fcea81b203fd15": "Should, Will, Can, Would 모두 자연스럽게 맞음",
   "2a7a0bd048c999c9": "Could, Can, Should 모두 자연스럽게 맞음",
   "e0338aa153c71575": "should, must, might, will 모두 자연스럽게 맞음",
-  "25d18cb0a648368b": "\"do your feed\"는 오타(do you feed가 맞음)"
+  "25d18cb0a648368b": "\"do your feed\"는 오타(do you feed가 맞음)",
+  "9bcbcbba2a938dcc": "'That better not be him'은 조동사 had가 생략된 비격식 구어 표현으로 초등 수준에 어색함",
+  "2f53fa513e72ce0a": "살해 협박 문맥(I'll kill you)으로 중학생 수준에 부적절함",
+  "37370a0ce6da040d": "보기에 부적절한 단어(breast)가 포함됨",
+  "dc8a70ee4c19e99e": "보기에 부적절한 단어(lingerie)가 포함됨",
+  "fd1c761ae9539ba3": "폭력적 보기(killing a doctor)가 포함되어 중학생 수준에 부적절함",
+  "4817a2a8921b74c4": "teacher, lawyer, minister 모두 문맥상 가능",
+  "9d786d1fc650aa24": "보기에 부적절한 단어(thongs)가 포함됨",
+  "429154a8664219ec": "may, would, will, could 모두 문맥상 가능",
+  "3b9b06b567061677": "should, may, can, could 모두 문맥상 가능",
+  "136483b2a3daf023": "must, would, should 모두 문맥상 가능",
+  "7ea3b8e1e6b05e8d": "죽음(even death) 언급 문맥으로 중학생 수준에 부적절함",
+  "76338c24cd5dc33b": "might, would, should, could 모두 문맥상 가능",
+  "035ba2f614a70efb": "will, may, must, can 모두 문맥상 가능"
  }
 }
