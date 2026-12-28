@@ -466,6 +466,21 @@
   "b494c90fc7e50adf": "자해/자살 관련 민감한 내용",
   "88c034257d069582": "might, would, should 모두 자연스러움",
   "0ed14641991ced7d": "can, could, would, may 모두 자연스러움",
-  "88e0d0a5d66432d9": "should, must, would 모두 자연스러움"
+  "88e0d0a5d66432d9": "should, must, would 모두 자연스러움",
+  "93bbd2d68d392a0a": "\"trying to go\"가 문맥상 비문·부자연스러움(trying to do가 맞음)",
+  "057bf4807fafcc79": "문맥상 women보다 special이 더 자연스러워 정답 오류",
+  "86e85c5d9b5781f5": "초등 문제 보기에 부적절한 단어(crime) 포함",
+  "877d7a6b8a468b0b": "can, may, could, will 모두 자연스럽게 맞음",
+  "8335512021423be2": "should, will, must, can 모두 자연스럽게 맞음",
+  "c57384c230c95ba0": "should, would, will 모두 자연스럽게 맞음",
+  "ca4fc5f3cf764838": "문맥이 없고 straight/difficult 모두 가능해 정답이 모호함",
+  "b026af659b2f7b29": "\"acts quick\"는 비문(acts quickly가 맞음)",
+  "e02cd5c4ad471f7c": "might, would, may, could 모두 자연스럽게 맞음",
+  "64f49b6e486fbf85": "will, could, can, might 모두 자연스럽게 맞음",
+  "1639930c52e49a1a": "should, would, will 모두 자연스럽게 맞음",
+  "7c6dd50e2f756cf8": "might, would, could, will 모두 자연스럽게 맞음",
+  "7bcbfa3ea0e19308": "\"Reply me\"는 비문(Reply to me가 맞음)",
+  "787c28a7d93cd1d4": "\"it not such\"는 비문(is not such가 맞음)",
+  "f1f470ce4a865278": "\"Reply me\"는 비문(Reply to me가 맞음)"
  }
 }
