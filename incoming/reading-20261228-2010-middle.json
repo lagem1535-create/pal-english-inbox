@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "When you pass a guide dog wearing a special harness beside a blind person, it is natural to smile and want to pet its soft fur. However, petting, calling, or feeding a working guide dog can actually put its human partner in danger. Guide dogs spend months in careful training to stay calm amid loud horns, crowded sidewalks, and tempting smells. Their job requires constant focus so they can stop smoothly at curbs, avoid low branches, and lead their owners safely across busy intersections. Even a brief distraction from a friendly stranger can break that concentration at the exact moment a step matters most. If you want to help, the best rule is simple: admire the dog quietly, speak directly to the person if you offer assistance, and let the trained partner finish its important work safely.",
+    "qs": [
+      {
+        "s": "What is the author's main message?",
+        "c": [
+          "Guide dogs should stay indoors away from busy streets.",
+          "People should not distract working guide dogs in public.",
+          "Feeding treats to guide dogs helps them walk faster.",
+          "Strangers should always pet dogs wearing a harness."
+        ],
+        "a": 1,
+        "why": "안내견이 집중해야 주인을 안전하게 인도할 수 있으므로, 일하는 안내견을 만지거나 부르며 방해하지 말자는 주장입니다."
+      },
+      {
+        "s": "Why can distracting a guide dog be dangerous?",
+        "c": [
+          "It can break the dog's focus while leading its owner safely.",
+          "It makes the dog drop its heavy leather harness.",
+          "It causes traffic lights to turn red immediately.",
+          "It forces the owner to buy a brand-new collar."
+        ],
+        "a": 0,
+        "why": "'Even a brief distraction from a friendly stranger can break that concentration at the exact moment a step matters most.'에 근거가 있습니다."
+      },
+      {
+        "s": "What should you do if you want to offer help to a blind person with a guide dog?",
+        "c": [
+          "Pull the harness gently toward the crosswalk",
+          "Whistle softly so the dog turns its head",
+          "Speak directly to the person instead of distracting the dog",
+          "Drop a small snack near the dog's front paws"
+        ],
+        "a": 2,
+        "why": "마지막 문장 'admire the dog quietly, speak directly to the person if you offer assistance'에 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Comets are often called 'dirty snowballs' of space because they are made mostly of frozen water, dust, rock, and trapped gases. For most of their long journeys far from the Sun, comets stay dark, icy, and hard to spot even with strong telescopes. Everything changes, however, when a comet's oval orbit brings it closer to the warm Sun. As sunlight heats the frozen surface, ice turns straight into gas, releasing clouds of glowing dust that form a fuzzy head around the center. Sunlight and steady streams of charged particles from the Sun—called the solar wind—then push that gas and dust outward into a long, bright tail. Surprisingly, a comet's tail does not always trail behind it like smoke from a train; instead, it always points away from the Sun, even as the comet heads back into deep space.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How astronomers repair damaged space telescopes",
+          "What comets are made of and why their tails glow and point away",
+          "Why planets have perfectly square orbits in space",
+          "How trains produce smoke on windy winter mornings"
+        ],
+        "a": 1,
+        "why": "혜성의 구성 성분과 태양에 가까워질 때 꼬리가 생기는 원리, 그리고 꼬리가 항상 태양 반대 방향을 향하는 이유를 설명합니다."
+      },
+      {
+        "s": "What pushes a comet's gas and dust outward into a long tail?",
+        "c": [
+          "Thick ocean clouds from Earth",
+          "Sunlight and the solar wind",
+          "Strong gravity from passing airplanes",
+          "Cold winds blowing from the Moon"
+        ],
+        "a": 1,
+        "why": "'Sunlight and steady streams of charged particles from the Sun—called the solar wind—then push that gas and dust outward'에 설명되어 있습니다."
+      },
+      {
+        "s": "Which statement is TRUE about a comet's tail?",
+        "c": [
+          "It always points straight toward the Sun.",
+          "It always points away from the Sun.",
+          "It disappears completely when near the Sun.",
+          "It is made mostly of solid iron blocks."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'it always points away from the Sun, even as the comet heads back into deep space.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "On a chilly Friday evening, Yejin decided to cook kimchi pancakes for her family all by herself. She chopped the sour kimchi finely, whisked flour and cold water together in a bowl, and poured the batter into a sizzling frying pan. Eager to see a bright orange circle on the other side, she slid her spatula underneath after only one minute and flipped it too quickly. The soft center tore right down the middle and folded into a messy heap. Laughing gently, her father stepped beside the stove and turned the flame down from high to medium. He explained that good pancakes need patience so the bottom turns firm and crispy before moving. On her second try, Yejin waited calmly for three full minutes until the edges curled slightly golden. When she flipped it smoothly in one clean turn, her whole family cheered.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Buying Fresh Flour at the Market",
+          "Learning Patience with Kimchi Pancakes",
+          "Cleaning Up a Cold Kitchen After Dinner",
+          "Why Frying Pans Need High Flames"
+        ],
+        "a": 1,
+        "why": "서둘러 뒤집다 망친 첫 시도 후, 아버지의 조언으로 중불에서 인내심을 갖고 기다려 바삭한 김치전을 완성한 이야기입니다."
+      },
+      {
+        "s": "Why did Yejin's first pancake tear down the middle?",
+        "c": [
+          "She forgot to put any kimchi inside the batter.",
+          "She flipped it too quickly before the bottom firmed up.",
+          "Her father turned off the stove completely.",
+          "The bowl broke while she was mixing cold water."
+        ],
+        "a": 1,
+        "why": "'she slid her spatula underneath after only one minute and flipped it too quickly. The soft center tore right down the middle'에 나와 있습니다."
+      },
+      {
+        "s": "How did Yejin succeed on her second try?",
+        "c": [
+          "She waited three minutes on medium heat until the edges turned golden.",
+          "She cooked the pancake using only ice-cold water without heat.",
+          "She poured twice as much batter onto the messy heap.",
+          "She asked her neighbor to flip the pan outside."
+        ],
+        "a": 0,
+        "why": "중불로 줄인 뒤 'waited calmly for three full minutes until the edges curled slightly golden.' 해서 성공했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Hyunseo: Max, our school sports day relay is only two weeks away. How is your running practice going?\nMax: Pretty well, though I always run out of breath before the final corner!\nHyunseo: That happened to me too when I started too fast right off the whistle. My coach told me that pacing matters just as much as raw speed.\nMax: So you hold back a little energy during the first half of your lap?\nHyunseo: Exactly. Try keeping your shoulders relaxed and breathing steadily—in for two steps, out for two steps—until you reach the last fifty meters.\nMax: And then I give everything I have left to the finish line!\nHyunseo: Right! Let's time a few smooth laps together after school tomorrow so you can feel that steady rhythm.",
+    "qs": [
+      {
+        "s": "What problem is Max having while practicing for the relay?",
+        "c": [
+          "He keeps forgetting his running shoes at home.",
+          "He runs out of breath before the final corner.",
+          "He cannot hear the starting whistle clearly.",
+          "He tripped over a wooden bench during gym class."
+        ],
+        "a": 1,
+        "why": "맥스가 'I always run out of breath before the final corner!'라고 고민을 말합니다."
+      },
+      {
+        "s": "What breathing rhythm does Hyunseo suggest?",
+        "c": [
+          "Holding his breath for the entire lap",
+          "In for two steps, out for two steps",
+          "Breathing only after crossing the finish line",
+          "Taking one giant breath every ten seconds"
+        ],
+        "a": 1,
+        "why": "'breathing steadily—in for two steps, out for two steps—until you reach the last fifty meters.'라고 조언합니다."
+      },
+      {
+        "s": "What will Hyunseo and Max do tomorrow after school?",
+        "c": [
+          "Time a few smooth laps together",
+          "Buy new jerseys for the whole team",
+          "Cancel their practice until next month",
+          "Watch soccer videos in the library"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'Let's time a few smooth laps together after school tomorrow'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
