@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Beavers are amazing builders in the animal world. They live near rivers and streams, and they have very strong front teeth. Using those sharp teeth, beavers cut down small trees and drag the branches into the water. Then they pack the sticks together with mud and flat stones to build a dam. The dam slows the moving water and creates a calm, deep pond. Inside that quiet pond, beavers build safe homes where their babies can sleep.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Beavers only eat flat stones near the ocean.",
+          "Beavers build dams to make safe pond homes.",
+          "Small trees grow faster inside deep rivers.",
+          "Baby beavers sleep on top of tall branches."
+        ],
+        "a": 1,
+        "why": "비버가 튼튼한 앞니로 나뭇가지와 진흙, 돌을 이용해 댐을 쌓고 안전한 연못 집을 만든다는 내용입니다."
+      },
+      {
+        "s": "What do beavers use to pack the sticks together?",
+        "c": [
+          "Wet paper and tape",
+          "Mud and flat stones",
+          "Dry leaves and grass",
+          "Cold snow and sand"
+        ],
+        "a": 1,
+        "why": "'they pack the sticks together with mud and flat stones to build a dam.'에 나와 있습니다."
+      },
+      {
+        "s": "What does the dam do to the moving water?",
+        "c": [
+          "It slows the water and creates a calm pond.",
+          "It makes the river run twice as fast.",
+          "It turns the stream into warm soup.",
+          "It dries up all the water right away."
+        ],
+        "a": 0,
+        "why": "'The dam slows the moving water and creates a calm, deep pond.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Mercury is the smallest planet in our solar system, and it sits closest to the Sun. Because it is so near the Sun, Mercury travels around it faster than any other planet. One full year on Mercury takes only eighty-eight Earth days! Even though it is close to the Sun, Mercury has almost no air to trap heat. That is why its sunny side becomes super hot during the day, while its dark side turns freezing cold at night.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "Why Earth has four cold seasons every year",
+          "Basic facts about the planet Mercury",
+          "How astronauts walk across hot deserts",
+          "The biggest rings in our solar system"
+        ],
+        "a": 1,
+        "why": "태양과 가장 가깝고 가장 작은 행성인 수성의 공전 속도와 극심한 일교차 특징을 쉽게 설명합니다."
+      },
+      {
+        "s": "How long is one full year on Mercury?",
+        "c": [
+          "Thirty Earth days",
+          "Eighty-eight Earth days",
+          "Two hundred Earth days",
+          "Three hundred sixty-five Earth days"
+        ],
+        "a": 1,
+        "why": "'One full year on Mercury takes only eighty-eight Earth days!'에 명시되어 있습니다."
+      },
+      {
+        "s": "Why does Mercury's dark side turn freezing cold at night?",
+        "c": [
+          "It is covered with deep blue ocean water.",
+          "It has almost no air to trap heat.",
+          "Giant white clouds block every star.",
+          "It moves far behind Saturn after sunset."
+        ],
+        "a": 1,
+        "why": "'Mercury has almost no air to trap heat. That is why... its dark side turns freezing cold at night.'에 이유가 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "On a rainy Saturday afternoon, Minho helped his grandmother make dinner in the kitchen. She put warm rice, chopped carrots, green onions, and a tiny drop of sesame oil inside a big bowl. Minho washed his hands carefully and mixed everything with a wooden spoon. Then he shaped the rice into neat little balls. Some looked funny and bumpy at first, yet after a few tries they became round and smooth. They packed the rice balls into a lunchbox for Sunday's picnic.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Losing a Lunchbox in the Rain",
+          "Making Rice Balls with Grandma",
+          "Buying Carrots at a Big Market",
+          "Washing Wooden Spoons After School"
+        ],
+        "a": 1,
+        "why": "비 오는 토요일 오후에 민호가 할머니와 함께 주먹밥을 만들어 도시락에 담은 이야기입니다."
+      },
+      {
+        "s": "What did Minho use to mix the food in the bowl?",
+        "c": [
+          "A wooden spoon",
+          "A small plastic cup",
+          "Two metal forks",
+          "A flat cutting board"
+        ],
+        "a": 0,
+        "why": "'mixed everything with a wooden spoon.'이라고 적혀 있습니다."
+      },
+      {
+        "s": "Why did they pack the rice balls into a lunchbox?",
+        "c": [
+          "To sell them near the train station",
+          "For Sunday's picnic",
+          "To give them to the neighbor's dog",
+          "For Monday's science test"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'They packed the rice balls into a lunchbox for Sunday's picnic.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Jiwoo: Sam, do you want to practice the long jump rope with our team during recess?\nSam: Sure! I am still a little scared to jump inside when the rope swings fast.\nJiwoo: Don't worry. Just watch the rope hit the ground and count 'one, two, jump!' in your head.\nSam: Oh, that sounds much easier! Let's try counting together.\nJiwoo: Great! If we keep practicing, our whole team can jump twenty times without stopping.",
+    "qs": [
+      {
+        "s": "What are Jiwoo and Sam going to practice during recess?",
+        "c": [
+          "Playing soccer by the gate",
+          "Jumping a long rope with their team",
+          "Swimming in the school pool",
+          "Running up the grassy hill"
+        ],
+        "a": 1,
+        "why": "지우가 쉬는 시간에 팀과 함께 긴 줄넘기를 연습하자고 제안합니다."
+      },
+      {
+        "s": "What tip does Jiwoo give Sam for jumping inside the rope?",
+        "c": [
+          "Close both eyes and run really fast",
+          "Watch the rope hit the ground and count 'one, two, jump!'",
+          "Ask the teacher to hold the rope still",
+          "Stand backwards near the classroom door"
+        ],
+        "a": 1,
+        "why": "'Just watch the rope hit the ground and count 'one, two, jump!' in your head.'라고 조언합니다."
+      },
+      {
+        "s": "What is their team's goal?",
+        "c": [
+          "To jump twenty times without stopping",
+          "To buy a bright yellow jump rope",
+          "To stay inside the gym all afternoon",
+          "To finish their homework before lunch"
+        ],
+        "a": 0,
+        "why": "마지막 문장 'our whole team can jump twenty times without stopping.'에 목표가 나와 있습니다."
+      }
+    ]
+  }
+]
