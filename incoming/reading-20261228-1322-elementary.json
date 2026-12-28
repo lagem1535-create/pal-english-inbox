@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "City Subway Map Notice\nWelcome to Green Line Station! Take Train A to reach the central park, the zoo, and the science museum. Trains leave every five minutes on weekdays and every eight minutes on weekends. Please let older people and small children sit in the pink seats near the doors. Hold the yellow handrail tightly.",
+    "qs": [
+      {
+        "s": "How often do trains leave on weekdays?",
+        "c": [
+          "Every five minutes.",
+          "Every eight minutes.",
+          "Every twenty minutes.",
+          "Once every hour."
+        ],
+        "a": 0,
+        "why": "평일에는 5분마다('every five minutes on weekdays') 열차가 출발한다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Fireflies are tiny insects that glow softly in the warm summer night. They make yellow light using a special part near their tails. Fireflies flash their lights to talk to each other in the dark grass. Unlike a hot lamp, their light stays completely cool. People love watching them dance quietly near rivers and fields.",
+    "qs": [
+      {
+        "s": "Why do fireflies flash their lights at night?",
+        "c": [
+          "To keep warm in winter snow.",
+          "To talk to each other in the dark.",
+          "To cook small seeds on leaves.",
+          "To fly faster than big birds."
+        ],
+        "a": 1,
+        "why": "어두운 풀밭에서 서로 의사소통하기 위해('to talk to each other in the dark grass') 빛을 깜빡입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Juno: Look! I put a white celery stick into red water yesterday.\nMina: Oh, wow! The top leaves are turning pink now!\nJuno: Yes! Tiny tubes inside the stem pulled the colored water all the way up.\nMina: That is just like drinking juice with a super thin straw. Let's try blue water tomorrow!",
+    "qs": [
+      {
+        "s": "What happened to the celery leaves after one day in red water?",
+        "c": [
+          "They fell off the stick.",
+          "They turned pink.",
+          "They turned bright blue.",
+          "They became hard like ice."
+        ],
+        "a": 1,
+        "why": "줄기 속 작은 관이 빨간 물을 끌어올려 윗부분 잎이 분홍색('turning pink')으로 변했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Story Time Poster\nCome listen to funny fairy tales every Wednesday at 3 p.m. in the Children's Reading Room! This week, Ms. Kim will read a story about a brave little fox who loves baking bread. After the story, we will fold paper foxes together. It is free for all students in grades one through six.",
+    "qs": [
+      {
+        "s": "What activity comes after the story on Wednesday?",
+        "c": [
+          "Baking real bread together.",
+          "Folding paper foxes together.",
+          "Watching a movie outside.",
+          "Drawing maps on the board."
+        ],
+        "a": 1,
+        "why": "이야기가 끝난 뒤 함께 종이 여우를 접을 것('we will fold paper foxes together')이라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Sujin received 10,000 won from her grandfather for her birthday. She wanted to buy both a comic book and a box of crayons. At the store, she checked the price tags carefully. The comic book cost 7,000 won, and the crayons cost 5,000 won. Sujin chose the crayons first and saved the rest of her money.",
+    "qs": [
+      {
+        "s": "Why did Sujin not buy both items at the store?",
+        "c": [
+          "The store was closed early.",
+          "Together they cost more than 10,000 won.",
+          "Her grandfather took the money back.",
+          "She did not like reading comic books."
+        ],
+        "a": 1,
+        "why": "만화책 7,000원과 크레파스 5,000원을 합치면 12,000원으로, 가진 돈 10,000원보다 많기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Warm Coat Drive\nDo you have a clean winter coat that is too small for you? Please bring it to the box near the school main gate by next Friday. Our student helpers will wash and fold every coat carefully. Then we will give them to neighbors who need warm clothes this cold winter. Thank you for sharing!",
+    "qs": [
+      {
+        "s": "Where should students put the winter coats they bring?",
+        "c": [
+          "On the gym floor.",
+          "In the box near the main gate.",
+          "Inside the school library.",
+          "Behind the cafeteria door."
+        ],
+        "a": 1,
+        "why": "학교 정문 근처 상자('the box near the school main gate')에 넣어 달라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "A simple umbrella is one of the best inventions for rainy days. Long ago, people used big leaves or thick hats to keep their heads dry. Today, we can fold a light umbrella and carry it right inside our backpack. When rain suddenly starts, it opens in one second and protects our clothes and school books.",
+    "qs": [
+      {
+        "s": "How is a modern umbrella better than big leaves used long ago?",
+        "c": [
+          "It can fold easily and fit inside a backpack.",
+          "It makes rain fall much faster.",
+          "It can only be used in sunny summer.",
+          "It is heavier than a wooden desk."
+        ],
+        "a": 0,
+        "why": "오늘날의 우산은 가볍고 접혀서 가방 안에 넣어 다닐 수 있다('fold a light umbrella and carry it right inside our backpack')고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Koalas live high up in tall eucalyptus trees in Australia. They spend most of the day sleeping because the leaves do not give them much energy. Koalas rarely drink water from rivers. Instead, they get almost all the water they need straight from the fresh green leaves they eat. Baby koalas ride safely in their mothers' warm pouches.",
+    "qs": [
+      {
+        "s": "Where do koalas get almost all of their water?",
+        "c": [
+          "From deep blue ocean waves.",
+          "From the fresh green leaves they eat.",
+          "From big wooden bowls in zoos.",
+          "From melting snow on mountains."
+        ],
+        "a": 1,
+        "why": "먹는 싱싱한 초록 잎('the fresh green leaves they eat')에서 필요한 수분의 대부분을 얻습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Saturn is famous for the bright rings that circle around it. People once thought the rings were solid flat plates. Now scientists know they are actually made of billions of chunks of ice and rock! Some pieces are as tiny as sugar grains, while others are as big as houses. All of them spin around Saturn together.",
+    "qs": [
+      {
+        "s": "What are Saturn's rings actually made of?",
+        "c": [
+          "Thick yellow clouds.",
+          "Solid plates of gold.",
+          "Billions of pieces of ice and rock.",
+          "Soft cotton and warm water."
+        ],
+        "a": 2,
+        "why": "토성의 고리는 수많은 얼음과 암석 조각('billions of chunks of ice and rock')으로 이루어져 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Dad: Would you like to help me make pancakes for breakfast, Haru?\nHaru: Yes! I will crack two eggs into the big bowl.\nDad: Great job. Now let's mix in milk, flour, and a little sugar.\nHaru: Can we put sliced bananas on top when they are warm?\nDad: Of course! That will taste delicious.",
+    "qs": [
+      {
+        "s": "What fruit does Haru want to put on the warm pancakes?",
+        "c": [
+          "Green apples.",
+          "Sliced bananas.",
+          "Sweet oranges.",
+          "Purple grapes."
+        ],
+        "a": 1,
+        "why": "따뜻한 팬케이크 위에 썬 바나나('sliced bananas')를 올리고 싶다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Jump Rope Challenge Notice\nCan you jump rope for one full minute without stopping? Join our fun morning challenge on the school playground this Thursday at 8:20 a.m.! Bring your own jump rope and wear comfortable sneakers. Teachers will count your jumps and cheer for you. Every student who joins gets a fresh cup of cold milk afterward.",
+    "qs": [
+      {
+        "s": "What should students bring to the Jump Rope Challenge?",
+        "c": [
+          "A cup of cold milk.",
+          "Their own jump rope.",
+          "A thick math notebook.",
+          "A baseball glove."
+        ],
+        "a": 1,
+        "why": "자신의 줄넘기('your own jump rope')를 가져오고 편한 운동화를 신으라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every morning before class, Yumin hears birds singing outside her bedroom window. Last week, she tried copying their short happy tune on her toy piano. Her little brother danced around the room when he heard the notes. Yumin wrote down the notes in her music notebook so she could play the bird song anytime.",
+    "qs": [
+      {
+        "s": "Why did Yumin write the notes in her music notebook?",
+        "c": [
+          "To play the bird song again anytime.",
+          "To give them to her math teacher.",
+          "To sell her toy piano online.",
+          "To stop the birds from singing."
+        ],
+        "a": 0,
+        "why": "언제든지 그 새 노래를 다시 연주하기 위해('so she could play the bird song anytime') 악보를 적었습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Please Sort Your Trash!\nHelp keep our classroom clean and green. Put clear plastic bottles in the blue bin after taking off the caps and labels. Clean paper goes inside the yellow box next to the door. Food waste belongs in the small green bucket near the sink. When everyone sorts well, less trash hurts our Earth.",
+    "qs": [
+      {
+        "s": "Where should students put clean paper?",
+        "c": [
+          "In the blue bin.",
+          "In the yellow box.",
+          "In the green bucket.",
+          "Inside the teacher's desk."
+        ],
+        "a": 1,
+        "why": "깨끗한 종이는 문 옆의 노란 상자('the yellow box next to the door')에 넣으라고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Robots help people do jobs that are too dirty, dangerous, or boring. Some robots clean dusty living room floors all by themselves. Other robots work inside hot factories to paint shiny new cars neatly. There are even tiny robots that swim deep inside dark oceans to take pictures of fish and rocks.",
+    "qs": [
+      {
+        "s": "What can tiny ocean robots do according to the passage?",
+        "c": [
+          "Clean dusty living rooms.",
+          "Paint shiny new cars.",
+          "Take pictures of fish and rocks underwater.",
+          "Drive yellow school buses."
+        ],
+        "a": 2,
+        "why": "어두운 바다 깊은 곳을 헤엄치며 물고기와 바위 사진을 찍는다('take pictures of fish and rocks')고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "In old Korea, people used ondol floors to stay cozy during freezing winters. A fire burned in a kitchen stove on one side of the house. Warm smoke traveled slowly under the flat stone floor inside the living room and went out through a chimney. That clever heating kept whole families warm all night long.",
+    "qs": [
+      {
+        "s": "How did ondol warm a living room floor in old Korea?",
+        "c": [
+          "Hot water poured from the roof.",
+          "Warm smoke traveled under the flat stone floor.",
+          "Big electric heaters stood in corners.",
+          "Sunlight heated the carpet all night."
+        ],
+        "a": 1,
+        "why": "아궁이에서 생긴 따뜻한 연기가 평평한 돌바닥 아래를 지나가며 방을 데웠다('Warm smoke traveled slowly under the flat stone floor')고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "A veterinarian is a special doctor who takes care of sick and hurt animals. Some vets help cute pets like puppies, kittens, and rabbits in city clinics. Other vets travel to green farms to check cows, horses, and sheep. Vets must be gentle and calm because scared animals cannot use words to tell where it hurts.",
+    "qs": [
+      {
+        "s": "Why must veterinarians be gentle and calm with animals?",
+        "c": [
+          "Because animals cannot speak to explain where it hurts.",
+          "Because animals only sleep during winter.",
+          "Because clinics never have bright lights.",
+          "Because vets work only in city parks."
+        ],
+        "a": 0,
+        "why": "겁먹은 동물은 어디가 아픈지 말로 표현할 수 없기 때문('cannot use words to tell where it hurts')입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Text Message from Aunt Lisa\nHi, Doyun! Our train arrives at Busan Station at 11:30 a.m. this Saturday. We will wait near the tall bakery right inside Exit 2. Please tell your dad we are bringing a box of sweet peaches from our garden. I cannot wait to walk along the sunny beach with you!",
+    "qs": [
+      {
+        "s": "Where will Aunt Lisa wait inside Busan Station?",
+        "c": [
+          "At the ticket machine on Floor 3.",
+          "Near the tall bakery inside Exit 2.",
+          "Outside the parking lot gate.",
+          "Next to the big bus stop."
+        ],
+        "a": 1,
+        "why": "2번 출구 안쪽의 높은 빵집 근처('near the tall bakery right inside Exit 2')에서 기다리겠다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Drinking enough clean water keeps your body happy and active all day. Water helps cool you down after you run and play tag outside. It also helps your brain stay awake when you study in class. Instead of drinking lots of sweet soda, carry a reusable water bottle in your bag every morning.",
+    "qs": [
+      {
+        "s": "What is better than drinking lots of sweet soda?",
+        "c": [
+          "Skipping lunch every day.",
+          "Carrying a water bottle and drinking clean water.",
+          "Sleeping during morning classes.",
+          "Running without taking any breaks."
+        ],
+        "a": 1,
+        "why": "달콤한 탄산음료 대신 물병을 들고 다니며 깨끗한 물을 마시는 것이 좋다('Instead of drinking lots of sweet soda, carry a reusable water bottle')고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Lost and Found Note\nSomeone left a blue pencil case with a cute bear sticker on the music room table yesterday afternoon. Inside there are three pencils, a green eraser, and a small ruler. If this pencil case belongs to you, please visit the teachers' office on the second floor during lunch time to pick it up.",
+    "qs": [
+      {
+        "s": "Where should the owner go to pick up the blue pencil case?",
+        "c": [
+          "To the music room.",
+          "To the teachers' office on the second floor.",
+          "To the school cafeteria.",
+          "To the gym office."
+        ],
+        "a": 1,
+        "why": "점심시간에 2층 교무실('the teachers' office on the second floor')로 찾아오라고 안내했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "It was Grandpa's seventieth birthday last Sunday, and the whole family came to his house. Jiho drew a big birthday card with colorful balloons and a smiling cake. When Grandpa opened the card, his eyes sparkled happily. He taped Jiho's card right onto the fridge door where everyone could see it every morning.",
+    "qs": [
+      {
+        "s": "Where did Grandpa put Jiho's birthday card?",
+        "c": [
+          "Inside his brown suitcase.",
+          "Under his soft pillow.",
+          "On the fridge door.",
+          "Next to the front door shoes."
+        ],
+        "a": 2,
+        "why": "모두가 매일 아침 볼 수 있게 냉장고 문('right onto the fridge door')에 붙였다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "On Monday morning, a new student named Noah joined Sora's class. He had just moved from another city and looked very shy at his desk. When lunch time arrived, Noah sat quietly by himself because he did not know anyone yet. Sora noticed him and remembered how lonely she felt on her first day last year. She walked over with a warm smile and asked, 'Would you like to sit with me and my friends?' Noah nodded happily and talked about his pet dog. By the end of the week, Noah was laughing loudly with the whole class during soccer games.",
+    "qs": [
+      {
+        "s": "What is this story mainly about?",
+        "c": [
+          "How to play soccer in the rain.",
+          "Welcoming a new classmate kindly.",
+          "Moving to a big city on Monday.",
+          "Taking care of a puppy at home."
+        ],
+        "a": 1,
+        "why": "소라가 전학 온 새 친구 노아에게 먼저 다가가 따뜻하게 맞아 준 이야기입니다."
+      },
+      {
+        "s": "Why did Noah sit alone during lunch on Monday?",
+        "c": [
+          "He forgot to bring his lunch box.",
+          "He was angry at his teacher.",
+          "He did not know anyone yet.",
+          "He wanted to read a long book."
+        ],
+        "a": 2,
+        "why": "다른 도시에서 막 이사 와서 아직 아는 친구가 없었기 때문('because he did not know anyone yet')입니다."
+      },
+      {
+        "s": "Why did Sora decide to talk to Noah?",
+        "c": [
+          "She remembered feeling lonely on her own first day.",
+          "She wanted to borrow his pencil case.",
+          "Her teacher ordered her to sit there.",
+          "She saw him crying near the gate."
+        ],
+        "a": 0,
+        "why": "작년 자신의 첫날이 얼마나 외로웠는지 기억해 냈기('remembered how lonely she felt on her first day') 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Minji: What is that small green pot on your desk, Taeho?\nTaeho: It is my new basil plant! Growing tiny herbs at home is my favorite hobby.\nMinji: Wow, it smells so fresh! Is it hard to take care of?\nTaeho: Not at all. I just put it near the sunny window and give it a little water every two days.\nMinji: What do you do when the leaves grow big?\nTaeho: My mom washes them and puts them on homemade pizza! Watching a tiny seed grow into food feels magical.",
+    "qs": [
+      {
+        "s": "What is Taeho's favorite hobby?",
+        "c": [
+          "Baking sweet cookies.",
+          "Growing tiny herbs at home.",
+          "Collecting shiny coins.",
+          "Painting green flower pots."
+        ],
+        "a": 1,
+        "why": "집에서 작은 허브를 키우는 것('Growing tiny herbs at home')이 가장 좋아하는 취미라고 했습니다."
+      },
+      {
+        "s": "How often does Taeho water the basil plant?",
+        "c": [
+          "Every single hour.",
+          "Every two days.",
+          "Once every month.",
+          "Only on rainy Sundays."
+        ],
+        "a": 1,
+        "why": "이틀마다 물을 조금 준다('give it a little water every two days')고 했습니다."
+      },
+      {
+        "s": "How does Taeho's family use the big basil leaves?",
+        "c": [
+          "They sell them at the school gate.",
+          "They put them on homemade pizza.",
+          "They dry them inside heavy books.",
+          "They give them to the class hamster."
+        ],
+        "a": 1,
+        "why": "엄마가 잎을 씻어 집에서 만든 피자 위에 올린다('puts them on homemade pizza')고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Have you ever watched a puffy white cloud float across a bright blue sky? Clouds look soft like cotton candy, yet they are actually made of millions of tiny drops of water. Warm sunlight heats water in rivers, lakes, and oceans. That invisible water rises high into the cool sky and turns into tiny drops again. Those drops gather together to form clouds. When too many drops bump into each other and become heavy, they fall back down to Earth as rain or snow. Every drop of rain helps refill our rivers and water green forests everywhere.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "How cotton candy is made in shops.",
+          "How clouds and rain form in the sky.",
+          "Why winter snow is colder than ice.",
+          "Where the biggest oceans are located."
+        ],
+        "a": 1,
+        "why": "물방울이 증발하고 모여 구름이 되고 비나 눈으로 내리는 과정을 설명한 글입니다."
+      },
+      {
+        "s": "What are clouds actually made of?",
+        "c": [
+          "Soft white cotton balls.",
+          "Millions of tiny drops of water.",
+          "Thin sheets of bright silver.",
+          "Cool dust from tall mountains."
+        ],
+        "a": 1,
+        "why": "수백만 개의 아주 작은 물방울('millions of tiny drops of water')로 이루어져 있다고 했습니다."
+      },
+      {
+        "s": "When do the drops inside a cloud fall as rain or snow?",
+        "c": [
+          "When they become heavy together.",
+          "When the night moon disappears.",
+          "When trees stop growing in winter.",
+          "When people turn on house lights."
+        ],
+        "a": 0,
+        "why": "너무 많은 물방울이 부딪쳐 무거워질 때('become heavy') 비나 눈으로 땅에 떨어집니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Art does not only live inside quiet museums with golden frames. We can create joyful art right inside our own homes using simple recycled things! For example, an empty cereal box can turn into a colorful robot mask with scissors and tape. Smooth river stones become cute animal magnets when you paint smiling eyes on them. Making art with everyday items saves money and keeps useful things out of the trash bin. Even if your drawing looks silly at first, do not give up. The best part of art is enjoying your own imagination and having fun.",
+    "qs": [
+      {
+        "s": "What is the main message of this passage?",
+        "c": [
+          "Only museum paintings count as real art.",
+          "Anyone can make fun art with recycled everyday items.",
+          "Cereal boxes should always be thrown away.",
+          "Silly drawings should be hidden forever."
+        ],
+        "a": 1,
+        "why": "재활용품 같은 일상 물건으로 누구나 집에서 즐겁게 예술 작품을 만들 수 있다는 주장입니다."
+      },
+      {
+        "s": "What can you make from an empty cereal box?",
+        "c": [
+          "A heavy stone magnet.",
+          "A colorful robot mask.",
+          "A real golden frame.",
+          "A wooden music box."
+        ],
+        "a": 1,
+        "why": "빈 시리얼 상자를 가위와 테이프로 알록달록한 로봇 가면('a colorful robot mask')으로 만들 수 있다고 했습니다."
+      },
+      {
+        "s": "What is one good thing about making art with everyday items?",
+        "c": [
+          "It makes museums open earlier.",
+          "It saves money and reduces trash.",
+          "It cleans bedroom floors automatically.",
+          "It helps cereal taste sweeter."
+        ],
+        "a": 1,
+        "why": "돈을 아끼고 쓸 만한 물건이 쓰레기통으로 가는 것을 막아 준다('saves money and keeps useful things out of the trash bin')고 했습니다."
+      }
+    ]
+  }
+]
