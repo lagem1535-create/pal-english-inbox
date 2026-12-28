@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Night Market Notice\nThe Riverside Night Market returns this Friday and Saturday from 5 p.m. to 10 p.m. Over thirty local stalls will offer warm street snacks, handmade jewelry, and wooden crafts. Visitors who bring their own reusable cups or food containers will receive a 500-won discount at participating food booths. Free live guitar music begins at 7 p.m.",
+    "qs": [
+      {
+        "s": "How can visitors receive a 500-won discount at food booths?",
+        "c": [
+          "By arriving before 4 p.m. on Friday.",
+          "By bringing their own reusable cups or containers.",
+          "By singing a song on the guitar stage.",
+          "By buying handmade jewelry first."
+        ],
+        "a": 1,
+        "why": "개인용 다회용 컵이나 용기('their own reusable cups or food containers')를 가져오면 500원 할인된다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Unlike most plants that receive all their nutrients from soil, Venus flytraps grow in wet, muddy areas lacking minerals. To survive, they catch small insects using hinged leaves lined with tiny sensitive hairs. When an insect touches two hairs quickly, the trap snaps shut within a second. It is a clever adaptation to harsh soil conditions.",
+    "qs": [
+      {
+        "s": "Why do Venus flytraps catch small insects?",
+        "c": [
+          "To block bright sunlight from hitting their roots.",
+          "To survive in soil that lacks needed minerals.",
+          "To paint their green leaves bright red.",
+          "To build soft nests for tiny spiders."
+        ],
+        "a": 1,
+        "why": "미네랄이 부족한 축축한 땅('wet, muddy areas lacking minerals')에서 살아남기 위해 곤충을 잡습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Jiho: Why did the metal spoon feel much colder than the wooden spoon on the same table?\nSora: I wondered that too! Our thermometer showed both spoons were at exact room temperature.\nJiho: Then why did my hand feel a difference?\nSora: Because metal pulls heat away from your fingers much faster than wood does, tricking your skin into feeling cold.",
+    "qs": [
+      {
+        "s": "Why did the metal spoon feel colder even though both were at room temperature?",
+        "c": [
+          "Because metal pulls heat from fingers faster than wood.",
+          "Because someone kept the metal spoon in the freezer.",
+          "Because wooden spoons produce warm electricity.",
+          "Because the thermometer broke before measuring."
+        ],
+        "a": 0,
+        "why": "금속이 나무보다 손가락의 열을 훨씬 빠르게 빼앗아 가기 때문에 더 차갑게 느껴진다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Keeping a reading log does not mean writing a long essay after every single book. Simply noting the title, one sentence you liked, and a quick question takes less than three minutes. Months later, flipping through those short notes helps you recall characters vividly and notice how your reading tastes have grown across the school year.",
+    "qs": [
+      {
+        "s": "What simple approach to a reading log does the writer recommend?",
+        "c": [
+          "Writing five full pages after every chapter.",
+          "Jotting down the title, a favorite line, and one question.",
+          "Listing only the price and weight of each book.",
+          "Copying the entire first page word for word."
+        ],
+        "a": 1,
+        "why": "책 제목, 좋았던 한 문장, 짧은 질문 하나만 간단히 적는 것('noting the title, one sentence you liked, and a quick question')을 권했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Before buying a trendy pair of sneakers online, Minjae waited three days instead of clicking 'purchase' right away. During that short pause, he checked his closet and noticed his current running shoes were still clean and comfortable. By Monday, the excitement had faded, and he felt glad he saved that money for his upcoming summer camp trip.",
+    "qs": [
+      {
+        "s": "What helped Minjae avoid an unnecessary purchase?",
+        "c": [
+          "Waiting three days before deciding to buy.",
+          "Asking his friend to lend him extra money.",
+          "Throwing away his old running shoes first.",
+          "Clicking 'purchase' without checking prices."
+        ],
+        "a": 0,
+        "why": "바로 결제하지 않고 3일을 기다려 보면서('waited three days') 충동구매를 막았습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Email: Animal Shelter Helpers\nHello, volunteers!\nThank you for signing up to help at Happy Paws Shelter this Sunday from 1 p.m. to 4 p.m. We will wash feeding bowls, fold clean blankets, and spend quiet time reading near shy dogs to help them relax around people. Please tie back long hair and avoid wearing strong perfume.",
+    "qs": [
+      {
+        "s": "Why will volunteers spend quiet time reading near shy dogs?",
+        "c": [
+          "To teach the dogs how to spell English words.",
+          "To help the dogs feel relaxed around people.",
+          "To test new speakers inside the shelter.",
+          "To wait for the shelter manager to arrive."
+        ],
+        "a": 1,
+        "why": "수줍어하는 강아지들이 사람 곁에서 편안함을 느끼도록 돕기 위해('to help them relax around people') 조용히 책을 읽는다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Velcro fasteners were inspired by a simple walk in the woods. In 1941, a Swiss engineer noticed tiny plant burrs sticking stubbornly to his trousers and his dog's fur. Under a microscope, he discovered each burr had hundreds of tiny hooks that gripped soft loops in fabric. Copying nature's clever design, he invented the hook-and-loop strap used on shoes and jackets worldwide.",
+    "qs": [
+      {
+        "s": "What inspired the invention of Velcro fasteners?",
+        "c": [
+          "Sharp pine needles floating on a river.",
+          "Plant burrs with tiny hooks sticking to cloth and fur.",
+          "Heavy zippers breaking on winter coats.",
+          "Spider webs stretched across cabin windows."
+        ],
+        "a": 1,
+        "why": "옷과 개 털에 붙은 식물 열매(burrs)의 작은 갈고리 구조에서 영감을 받아 발명했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Sea turtles travel thousands of kilometers across open oceans, yet females return faithfully to the exact sandy beaches where they were born to lay eggs. Scientists believe they sense Earth's invisible magnetic field like a built-in compass. Remembering those magnetic signatures guides them safely home across featureless water after decades away.",
+    "qs": [
+      {
+        "s": "How do sea turtles navigate back to their birth beaches across vast oceans?",
+        "c": [
+          "By following floating plastic bottles.",
+          "By sensing Earth's magnetic field like a compass.",
+          "By asking nearby dolphins for directions.",
+          "By reading lighthouses along the shore."
+        ],
+        "a": 1,
+        "why": "내장 나침반처럼 지구의 자기장('Earth's invisible magnetic field')을 감지해 길을 찾는다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Space debris—dead satellites, spent rocket stages, and tiny paint chips—circles Earth at tremendous speeds. Even a fleck smaller than a coin travels fast enough to dent thick spacecraft windows on impact. That is why space agencies track thousands of drifting fragments carefully every day and design new satellites to burn up safely after their missions end.",
+    "qs": [
+      {
+        "s": "Why can even a tiny piece of space debris damage a spacecraft?",
+        "c": [
+          "Because it travels at extremely high speeds.",
+          "Because it glows hotter than the Sun.",
+          "Because spacecraft windows are made of thin paper.",
+          "Because gravity pulls it strictly downward."
+        ],
+        "a": 0,
+        "why": "동전보다 작은 조각이라도 엄청난 속도로 이동하기 때문에('at tremendous speeds') 충돌 시 큰 피해를 줄 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Reading nutrition labels takes only seconds, yet helps you make smarter snack choices every day. Many drinks labeled 'fruit flavored' actually contain almost no real juice and pack surprising spoons of added sugar. Check the first three ingredients listed on the back—since they are ordered by weight, they reveal what you are truly eating most.",
+    "qs": [
+      {
+        "s": "Why should you check the first three ingredients on a food label?",
+        "c": [
+          "They list the exact store price of the snack.",
+          "They are ordered by weight and show the main contents.",
+          "They explain how to recycle the empty box.",
+          "They always list vitamins before sugar."
+        ],
+        "a": 1,
+        "why": "성분이 무게 순서대로 적혀 있어('ordered by weight') 앞의 세 가지가 실제로 가장 많이 든 재료임을 알려 주기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Notice: Badminton Ladder Matches\nOur PE department is hosting friendly after-school badminton matches every Tuesday starting next week. Pairs will rotate partners after each game so everyone meets new classmates while improving footwork. No personal racket is required—clean gym shoes are the only must-have item. Register on the sheet posted outside the gym office by Friday.",
+    "qs": [
+      {
+        "s": "What is the only required item for joining the badminton matches?",
+        "c": [
+          "An expensive personal racket.",
+          "Clean gym shoes.",
+          "A matching blue team jacket.",
+          "A box of new shuttlecocks."
+        ],
+        "a": 1,
+        "why": "개인 라켓은 없어도 되며 깨끗한 실내 운동화('clean gym shoes')만 필수라고 안내했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Yena: I keep speeding up on the easy parts of this piano piece and slowing down on hard ones.\nTeacher: Try practicing with a metronome set noticeably slower than concert speed.\nYena: Won't that feel boring at first?\nTeacher: Maybe briefly, yet steady slow practice trains your fingers reliably—speed comes naturally once accuracy is solid.",
+    "qs": [
+      {
+        "s": "Why did the teacher recommend practicing slowly with a metronome?",
+        "c": [
+          "To make the piano sound much louder.",
+          "To build steady accuracy before speeding up.",
+          "To skip the difficult measures completely.",
+          "To finish practicing in two minutes."
+        ],
+        "a": 1,
+        "why": "느린 속도로 꾸준히 연습해야 정확성이 먼저 단단해지고, 그 뒤에 자연스럽게 속도가 붙는다고 조언했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Fast fashion offers cheap trendy clothes every week, yet creates huge hidden environmental costs. Making a single cotton T-shirt requires thousands of liters of water, and worn synthetic jackets can shed tiny plastic fibers into rivers during laundry. Buying fewer durable items, swapping outfits with friends, and repairing small tears dramatically reduces clothing waste.",
+    "qs": [
+      {
+        "s": "Which habit helps reduce clothing waste according to the passage?",
+        "c": [
+          "Buying cheap trendy shirts every single weekend.",
+          "Repairing small tears and buying fewer durable clothes.",
+          "Washing jackets three times before wearing them.",
+          "Throwing away shirts after wearing them once."
+        ],
+        "a": 1,
+        "why": "오래 입는 옷을 적게 사고 작은 찢어짐을 수선해 입는 것('Buying fewer durable items... repairing small tears')이 폐기물을 줄인다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Before forwarding a shocking headline inside a group chat, pause for ten seconds and check who originally published it. Manipulated photos and clickbait stories spread rapidly precisely because they trigger strong anger or surprise. Searching the claim across two trustworthy news outlets protects both your own judgment and your friends from spreading false rumors.",
+    "qs": [
+      {
+        "s": "Why do false headlines spread so quickly online?",
+        "c": [
+          "Because they trigger strong emotions like anger or surprise.",
+          "Because everyone reads full articles before sharing.",
+          "Because news websites pay readers to forward links.",
+          "Because group chats delete verified news automatically."
+        ],
+        "a": 0,
+        "why": "분노나 놀람 같은 강한 감정을 자극하기 때문('trigger strong anger or surprise')에 빠르게 퍼진다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Before reliable lighthouses protected rocky coasts, sailors feared foggy nights almost more than violent storms. Early lighthouses burned wood or coal baskets atop stone towers, requiring keepers to haul heavy fuel up spiral stairs every hour. Later inventions like spinning glass lenses concentrated weak beams so ships could spot dangerous cliffs kilometers away.",
+    "qs": [
+      {
+        "s": "How did spinning glass lenses improve early lighthouses?",
+        "c": [
+          "They kept sailors dry during rainstorms.",
+          "They concentrated beams so ships saw cliffs from farther away.",
+          "They replaced tall stone towers with wooden boats.",
+          "They automatically cooked meals for keepers."
+        ],
+        "a": 1,
+        "why": "약한 불빛을 모아 주어('concentrated weak beams') 배들이 수 킬로미터 밖에서도 위험한 절벽을 알아볼 수 있게 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Sign language interpreters bridge spoken and visual languages in real time during concerts, school assemblies, and news broadcasts. Far more than moving their hands quickly, skilled interpreters use clear facial expressions and body posture to capture tone, urgency, and humor. Their work ensures deaf community members participate fully alongside everyone else.",
+    "qs": [
+      {
+        "s": "Why do sign language interpreters use facial expressions and posture?",
+        "c": [
+          "To block bright stage lights during concerts.",
+          "To convey tone, urgency, and humor accurately.",
+          "To avoid moving their hands quickly.",
+          "To teach dancers new stage routines."
+        ],
+        "a": 1,
+        "why": "어조, 긴박감, 유머까지 정확하게 전달하기 위해('to capture tone, urgency, and humor') 표정과 자세를 활용합니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Train Etiquette Reminder\nThank you for traveling with Express Rail! Please set mobile phones to silent mode inside passenger cars and step into the doorway area if you must take an urgent voice call. Keep backpacks off empty window seats so fellow travelers can sit comfortably during busy hours. Dispose of snack wrappers at station bins when exiting.",
+    "qs": [
+      {
+        "s": "Where should passengers go if they must answer an urgent phone call?",
+        "c": [
+          "To the empty window seat beside the door.",
+          "To the doorway area outside the passenger car.",
+          "Right next to the driver's front seat.",
+          "They may talk loudly from any seat."
+        ],
+        "a": 1,
+        "why": "급한 통화는 객실 밖 출입문 공간('step into the doorway area')에서 해 달라고 안내했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "The 20-20-20 rule offers simple relief for tired eyes during long homework sessions on screens. Every twenty minutes, look away from your monitor and focus on an object at least twenty feet away for twenty seconds. That brief pause relaxes tiny eye muscles strained by close-up reading and reminds you to blink naturally.",
+    "qs": [
+      {
+        "s": "What should you do every twenty minutes under the 20-20-20 rule?",
+        "c": [
+          "Close your laptop and sleep for twenty minutes.",
+          "Look at something twenty feet away for twenty seconds.",
+          "Wash your face twenty times with cold water.",
+          "Turn screen brightness up to maximum level."
+        ],
+        "a": 1,
+        "why": "20분마다 약 20피트 떨어진 곳을 20초 동안 바라보며 눈의 근육을 쉬게 하는 규칙입니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Message from Student Council\nHey, everyone! Our cafeteria suggestion box is now open beside the water fountain. Tell us which healthy side dish or fruit dessert you would love to see on next month's lunch menu. Remember to keep suggestions polite and practical. Our council will share the top three votes with the nutritionist next Friday.",
+    "qs": [
+      {
+        "s": "What will the student council do with the top three voted suggestions?",
+        "c": [
+          "Throw them into the recycling bin.",
+          "Share them with the nutritionist next Friday.",
+          "Post them secretly inside Room 101.",
+          "Ask students to cook them at home."
+        ],
+        "a": 1,
+        "why": "다음 주 금요일에 상위 3개 제안을 영양사 선생님과 공유하겠다('share the top three votes with the nutritionist')고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "Whenever final exams ended, Doyeon's father took the whole family on an evening walk along the old fortress wall near their neighborhood. Nobody brought shopping bags or rushed to take perfect photos. They simply counted city lights flickering on below and traded silly riddles along the quiet stone path. Doyeon realized simple traditions often stay in memory longer than expensive trips.",
+    "qs": [
+      {
+        "s": "What did Doyeon learn from her family's post-exam walks?",
+        "c": [
+          "Simple shared traditions stay in memory longer than pricey trips.",
+          "Evening walks always improve math exam scores instantly.",
+          "Fortress walls are closed during every school vacation.",
+          "Photos matter more than talking with family."
+        ],
+        "a": 0,
+        "why": "단순하고 소박한 가족 전통이 비싼 여행보다 더 오래 기억에 남는다는 것을 깨달았습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "During spring semester, Jiwon and her best friend Hana always paired up for every science lab and art project. However, when their teacher assigned new random seating groups for the school festival booth, they ended up on completely different teams. At first, Jiwon worried they might drift apart during the busy preparation weeks. Yet something unexpected happened. Each afternoon, Jiwon helped her new teammates design colorful banners, while Hana managed the ticket booth across the hall. During breaks, they excitedly traded funny stories about the new friends they were meeting. On festival day, both booths cheered loudly for each other across the crowded gym. Jiwon smiled and realized that real friendship does not require sitting side by side every single hour—it grows even wider when friends encourage each other to meet new people.",
+    "qs": [
+      {
+        "s": "What is this story mainly about?",
+        "c": [
+          "Winning first prize at the school festival.",
+          "How true friendship stayed strong in different teams.",
+          "Why random seating makes festivals boring.",
+          "Painting banners for a crowded gym."
+        ],
+        "a": 1,
+        "why": "다른 모둠으로 나뉘어졌지만 서로 응원하고 새로운 친구도 사귀며 우정이 더 깊어진 이야기입니다."
+      },
+      {
+        "s": "Why was Jiwon worried when the teacher assigned new teams?",
+        "c": [
+          "She feared she and Hana might drift apart.",
+          "She forgot how to paint festival banners.",
+          "She wanted to skip the school festival entirely.",
+          "She disliked working inside the school gym."
+        ],
+        "a": 0,
+        "why": "바쁜 준비 기간 동안 하나와 멀어질까 봐('might drift apart') 걱정했습니다."
+      },
+      {
+        "s": "What lesson did Jiwon learn by festival day?",
+        "c": [
+          "Best friends must sit together every single hour.",
+          "Ticket booths are easier than making banners.",
+          "True friendship grows when friends support new connections.",
+          "Random groups should never be used in schools."
+        ],
+        "a": 2,
+        "why": "늘 옆자리에 있지 않아도 서로 새로운 사람을 만나도록 응원할 때 우정이 더 넓어진다는 것을 깨달았습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Geocaching turns an ordinary afternoon walk into a real-world treasure hunt using a smartphone GPS map. Players around the world hide small waterproof boxes—called caches—in public parks, mountain trails, and quiet city corners. Inside each box, finders usually discover a tiny paper logbook and a pencil. After signing the date and your nickname, you may sometimes trade a small trinket like a sticker or button before hiding the box right back where you found it. Because no expensive gear is needed, families and middle school friends love joining together on sunny weekends. Beyond the thrill of spotting clever hiding places, geocaching encourages explorers to notice historic statues, quiet wooden bridges, and peaceful park corners they might otherwise walk right past without looking up.",
+    "qs": [
+      {
+        "s": "What is geocaching according to the passage?",
+        "c": [
+          "An indoor video game played on TV screens.",
+          "A real-world treasure hunt using a smartphone GPS map.",
+          "A weekend cooking contest hosted in city parks.",
+          "A club that collects rare paper stamps."
+        ],
+        "a": 1,
+        "why": "스마트폰 GPS 지도를 이용해 야외에서 작은 상자를 찾는 현실판 보물찾기라고 설명했습니다."
+      },
+      {
+        "s": "What should players do after signing the logbook inside a cache?",
+        "c": [
+          "Keep the waterproof box at home forever.",
+          "Hide the box back in the exact same spot.",
+          "Throw the paper logbook into a trash bin.",
+          "Mail the box to another country immediately."
+        ],
+        "a": 1,
+        "why": "찾았던 원래 자리에 상자를 다시 숨겨 두어야('hiding the box right back where you found it') 한다고 했습니다."
+      },
+      {
+        "s": "What extra benefit does geocaching offer besides finding boxes?",
+        "c": [
+          "It helps people notice local parks and landmarks around them.",
+          "It guarantees free bus rides across the whole city.",
+          "It replaces all school gym classes permanently.",
+          "It earns prize money from smartphone companies."
+        ],
+        "a": 0,
+        "why": "무심코 지나치기 쉬운 역사적 동상이나 다리, 공원 구석구석을 발견하게 해 준다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Every summer afternoon near the beach, you can feel a refreshing cool wind blowing in from the ocean onto the warm sand. Scientists call this gentle movement a sea breeze, and it happens because land and water heat up at different speeds. During sunny days, sand and soil warm up much faster than the deep ocean water beside them. The warm air above the land rises upward, creating an open space below. Cooler, heavier air waiting over the ocean immediately glides inward to fill that space, cooling beachgoers naturally. At night, the exact reverse happens: land cools down quickly after sunset while the ocean holds warmth longer, creating a land breeze blowing back toward the water. Understanding these daily breezes helps coastal sailors and windsurfers plan safer trips.",
+    "qs": [
+      {
+        "s": "What causes a cool sea breeze to blow toward the beach during the day?",
+        "c": [
+          "Cooler ocean air flows in as warm air rises over land.",
+          "Deep ocean water boils faster than beach sand.",
+          "Tall mountains block sunlight from hitting the shore.",
+          "Windsurfers push water toward the dry beach."
+        ],
+        "a": 0,
+        "why": "낮에 육지가 바다보다 빨리 뜨거워져 공기가 상승하면 바다 위의 시원한 공기가 그 빈자리로 밀려 들어오기 때문입니다."
+      },
+      {
+        "s": "What happens to the breeze direction at night after sunset?",
+        "c": [
+          "It reverses and blows from the land back toward the water.",
+          "It stops completely for an entire week.",
+          "It blows straight up into space clouds.",
+          "It becomes twice as hot as daytime wind."
+        ],
+        "a": 0,
+        "why": "밤에는 육지가 빨리 식고 바다가 더 따뜻해져 육풍(land breeze)이 바다 쪽으로 불어 나간다고 했습니다."
+      },
+      {
+        "s": "Who finds knowledge of daily coastal breezes especially useful?",
+        "c": [
+          "Office workers riding subway trains.",
+          "Coastal sailors and windsurfers.",
+          "Librarians sorting summer books.",
+          "Bakers waking up before sunrise."
+        ],
+        "a": 1,
+        "why": "해안의 선원들과 윈드서퍼들('coastal sailors and windsurfers')이 안전한 일정을 계획하는 데 도움을 받습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Minho: Did you notice how tiny dots of bright blue and yellow paint sit side by side in this painting?\nEunji: Yes! When I stand really close, it just looks like colorful confetti scattered across the canvas.\nMinho: Now take four slow steps backward and look again.\nEunji: Oh, wow! The dots suddenly blend into smooth green grass in my eyes!\nMinho: That technique is called pointillism. Artists used pure dots instead of mixing paint on a tray so their colors would look brighter and more lively.\nEunji: It is amazing how our own eyes finish mixing the colors! Next art class, I want to try drawing a sunny sunset using tiny orange and pink dots instead of flat brush strokes.",
+    "qs": [
+      {
+        "s": "What happened when Eunji stepped backward from the painting?",
+        "c": [
+          "The colors turned completely black and white.",
+          "The blue and yellow dots blended into smooth green grass.",
+          "The canvas fell off the museum wall.",
+          "She could no longer see the painting clearly."
+        ],
+        "a": 1,
+        "why": "뒤로 물러나 보자 파란색과 노란색 점이 눈에서 부드러운 초록 잔디로 섞여 보였다('blended into smooth green grass')고 했습니다."
+      },
+      {
+        "s": "Why did artists use pure dots instead of mixing paint on a tray?",
+        "c": [
+          "To make the colors look brighter and more lively.",
+          "To finish painting in less than five minutes.",
+          "Because mixing trays were banned in France.",
+          "To save canvas space for wooden frames."
+        ],
+        "a": 0,
+        "why": "물감을 미리 섞지 않고 순색 점을 찍어야 색이 더 밝고 생동감 있게 보이기('brighter and more lively') 때문입니다."
+      },
+      {
+        "s": "What will Eunji probably try in her next art class?",
+        "c": [
+          "Carving a wooden statue of a horse.",
+          "Drawing a sunset with tiny orange and pink dots.",
+          "Visiting the museum gift shop with Minho.",
+          "Painting flat blue walls with a big roller."
+        ],
+        "a": 1,
+        "why": "다음 미술 시간에 작은 주황색·분홍색 점으로 노을을 그려 보고 싶다고 말했습니다."
+      }
+    ]
+  }
+]
