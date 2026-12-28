@@ -443,6 +443,20 @@
   "136483b2a3daf023": "must, would, should 모두 문맥상 가능",
   "7ea3b8e1e6b05e8d": "죽음(even death) 언급 문맥으로 중학생 수준에 부적절함",
   "76338c24cd5dc33b": "might, would, should, could 모두 문맥상 가능",
-  "035ba2f614a70efb": "will, may, must, can 모두 문맥상 가능"
+  "035ba2f614a70efb": "will, may, must, can 모두 문맥상 가능",
+  "971b7be898075c6c": "초등 문제 보기에 부적절한 단어(cancer) 포함",
+  "7e8be7531d320da4": "고유명사(James)가 문맥상 어색하고 정답 근거가 없음",
+  "f384c0ce9c95ba6e": "초등 문제 보기에 부적절한 단어(death) 포함",
+  "af60de4890a32082": "hits, ideas, shoes, models 모두 자연스럽게 맞음",
+  "bfc33b8cb5400ac5": "초등 문제 보기에 부적절한 단어(breast) 포함",
+  "dcb607fba32b92f2": "Might, Would, Could, Can 모두 가능해 정답이 모호함",
+  "06861c143b1cb64b": "will, may, might 모두 자연스럽게 맞음",
+  "0baa586fa8d0de0e": "will, should, could 모두 자연스럽게 맞음",
+  "328fa8807e065cf9": "would, can, should 모두 자연스럽게 맞음",
+  "c6c77fde4a80b47e": "will, can, could 모두 자연스럽게 맞음",
+  "347384bc6eb156ad": "should, could, must, will 모두 자연스럽게 맞음",
+  "fe6d0b21df755bc9": "should, might, can, could 모두 자연스럽게 맞음",
+  "0bc9e681fb7aae10": "could, should, can 모두 자연스럽게 맞음",
+  "0b0ad2128f5ce5a3": "What, When, How 모두 자연스럽게 맞음"
  }
 }
