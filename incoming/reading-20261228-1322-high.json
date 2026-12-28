@@ -1,0 +1,546 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Transit-oriented development concentrates housing, offices, and shops densely around major subway and rail stations rather than sprawling across car-dependent suburbs. By turning stations into vibrant daily hubs, cities slash commute distances, reduce traffic congestion, and lower household transportation expenses—proving smart land use shapes healthier urban rhythms far better than wider highways.",
+    "qs": [
+      {
+        "s": "What is a key benefit of transit-oriented development?",
+        "c": [
+          "It shortens commutes and eases traffic congestion around stations.",
+          "It forces residents to drive longer distances daily.",
+          "It replaces subway hubs with massive suburban parking lots.",
+          "It raises household fuel expenses noticeably."
+        ],
+        "a": 0,
+        "why": "대중교통 역 중심으로 주거·업무·상업 시설을 밀집시켜 통근 거리를 줄이고 교통 혼잡을 완화합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Beneath quiet forest floors, vast underground networks of fungal threads connect distant tree roots in silent cooperation. Scientists discovered that older 'mother trees' funnel excess sugars through these fungal highways toward shaded seedlings struggling to reach sunlight. Competition certainly exists in nature, yet hidden mutualism quietly sustains entire woodland communities.",
+    "qs": [
+      {
+        "s": "How do underground fungal networks support young forest seedlings?",
+        "c": [
+          "By transporting excess sugars from older trees to shaded seedlings.",
+          "By blocking rainwater from reaching tall tree trunks.",
+          "By replacing sunlight inside dark winter caves.",
+          "By cutting older trees down to clear soil space."
+        ],
+        "a": 0,
+        "why": "균사 네트워크가 나이 든 나무의 여분 당분을 그늘진 어린 묘목에 전달해 숲 전체를 지탱합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "A well-designed scientific experiment isolates one independent variable while holding surrounding conditions—temperature, light intensity, sample size—strictly constant. If researchers change three factors simultaneously and observe a dramatic result, they cannot tell which alteration caused the shift. Disciplined control groups turn curious guesses into dependable causal evidence.",
+    "qs": [
+      {
+        "s": "Why must researchers avoid altering multiple variables simultaneously?",
+        "c": [
+          "They cannot identify which specific change caused the result.",
+          "Control groups automatically stop working in warm rooms.",
+          "Extra variables double the cost of glass test tubes.",
+          "Scientific journals only accept single-page essays."
+        ],
+        "a": 0,
+        "why": "여러 변수를 동시에 바꾸면 어떤 요인이 실제 결과를 일으켰는지 인과관계를 구분할 수 없기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Re-reading a cherished novel ten years later rarely feels like repeating an identical journey. The printed ink remains fixed, yet the reader arriving at page one carries new griefs, sharper skepticism, and deeper patience. Scenes once skimmed as background suddenly anchor the heart—demonstrating that great literature evolves silently alongside its readers.",
+    "qs": [
+      {
+        "s": "Why does re-reading a familiar novel years later feel different?",
+        "c": [
+          "The reader brings new life experience and sharper perspective.",
+          "Publishers secretly rewrite old pages every decade.",
+          "Printed ink changes color under bedroom lamps.",
+          "Memory erases every major character within days."
+        ],
+        "a": 0,
+        "why": "책의 글자는 그대로지만 독자가 새로운 경험과 깊어진 시선을 갖고 다시 읽기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Compound interest often looks unimpressive during its opening months, resembling a gentle ripple rather than a dramatic wave. Yet because earnings themselves generate additional earnings year after year, growth accelerates steeply over decades. Time frequently outweighs sheer contribution size, rewarding patient consistency far more generously than rushed late attempts.",
+    "qs": [
+      {
+        "s": "Why does compound interest accelerate steeply over long periods?",
+        "c": [
+          "Because accumulated earnings themselves generate further earnings.",
+          "Because banks double deposits randomly each winter.",
+          "Because inflation disappears after ten years.",
+          "Because short-term withdrawals boost interest rates."
+        ],
+        "a": 0,
+        "why": "이자에 다시 이자가 붙어 수익이 추가 수익을 낳는 구조('earnings themselves generate additional earnings')이기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Effective mentoring avoids solving problems on a younger student's behalf, even when stepping in would finish tasks ten minutes faster. Offering patient open-ended questions—'What pattern do you notice first?'—preserves agency while sharpening independent troubleshooting. True generosity empowers others to stand firmly rather than leaning indefinitely on borrowed crutches.",
+    "qs": [
+      {
+        "s": "Why do strong mentors ask open-ended questions instead of giving quick answers?",
+        "c": [
+          "To nurture independent problem-solving and personal agency.",
+          "To finish homework ten minutes faster every afternoon.",
+          "To confuse younger students before important tests.",
+          "To avoid learning the subject material themselves."
+        ],
+        "a": 0,
+        "why": "대신 해결해 주지 않고 열린 질문을 던져 스스로 문제를 해결하는 주체성과 능력을 길러 주기 위해서입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Johannes Gutenberg's movable metal type did not invent printing from scratch—East Asian artisans had used woodblocks and movable ceramic type centuries earlier. Yet combining durable alloy molds, oil-based ink, and screw presses slashed book production costs dramatically in Europe, accelerating literacy, scientific exchange, and public debate across borders.",
+    "qs": [
+      {
+        "s": "What major impact did Gutenberg's printing combination achieve in Europe?",
+        "c": [
+          "It lowered book costs and accelerated literacy and scientific exchange.",
+          "It stopped East Asian artisans from using woodblocks.",
+          "It replaced oil-based ink with expensive water dyes.",
+          "It restricted public debate strictly inside royal courts."
+        ],
+        "a": 0,
+        "why": "책 제작 비용을 크게 낮춰 문해력 향상과 과학적 지식·공적 토론의 확산을 앞당겼습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Mimicry offers defenseless insects remarkable protection without investing energy in painful stings or venom. Harmless hoverflies display bright yellow-and-black stripes resembling wasps, prompting cautious birds to steer clear after one unpleasant sting elsewhere. Evolution favors convincing visual signals whenever deceiving predators proves cheaper than fighting them directly.",
+    "qs": [
+      {
+        "s": "How do harmless hoverflies deter hungry birds from attacking?",
+        "c": [
+          "By imitating the warning stripes of stinging wasps.",
+          "By flying underwater whenever shadows pass overhead.",
+          "By spraying bitter venom from their rear legs.",
+          "By singing loud whistles inside tall pine trees."
+        ],
+        "a": 0,
+        "why": "독침을 만드는 대신 말벌과 비슷한 노랑-검정 경고 줄무늬를 흉내 내어 포식자를 피합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Exoplanets orbit stars far beyond our own solar system, appearing thousands of times dimmer than their blazing hosts. Astronomers therefore detect most distant worlds indirectly—watching a star's steady brightness dip rhythmically as an orbiting planet passes across its bright face, revealing planetary size and orbital period from light alone.",
+    "qs": [
+      {
+        "s": "How do astronomers commonly detect exoplanets indirectly?",
+        "c": [
+          "By measuring tiny rhythmic dips in a star's brightness.",
+          "By photographing rocks directly through backyard lenses.",
+          "By sending small rovers to every neighboring star.",
+          "By listening to loud radio broadcasts from oceans."
+        ],
+        "a": 0,
+        "why": "행성이 별 앞을 지나갈 때 별빛이 주기적으로 미세하게 어두워지는 현상을 측정해 존재를 탐지합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "The Maillard reaction—a chemical cascade between amino acids and sugars under dry heat—creates the golden crust on crusty sourdough, roasted coffee beans, and seared mushrooms. Unlike simple caramelization of sugar alone, Maillard browning generates hundreds of savory aromatic compounds simultaneously, explaining why toasted dishes smell dramatically richer than boiled equivalents.",
+    "qs": [
+      {
+        "s": "How does the Maillard reaction differ from simple caramelization?",
+        "c": [
+          "It involves amino acids and sugars reacting under dry heat.",
+          "It only occurs inside freezing ice cream machines.",
+          "It removes savory aromas from roasted coffee beans.",
+          "It turns boiled vegetables bright blue instantly."
+        ],
+        "a": 0,
+        "why": "당분만 반응하는 캐러멜화와 달리 아미노산과 당분이 마른 열에서 반응해 풍부한 향미를 만든다는 점이 다릅니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Deliberate recovery ranks beside intense training inside modern athletic science. Muscles do not grow stronger during exhaustive weight-room repetitions; microscopic tissue repairs and adapts later during rest, hydration, and deep sleep. Athletes who ignore recovery days accumulate silent fatigue, converting disciplined ambition into preventable injury right before peak competitions.",
+    "qs": [
+      {
+        "s": "When do muscles actually repair and grow stronger?",
+        "c": [
+          "During rest, hydration, and deep sleep after training.",
+          "Exclusively during the final sprint of a race.",
+          "Whenever athletes skip sleep to lift heavier weights.",
+          "Only after eating dry salt crackers alone."
+        ],
+        "a": 0,
+        "why": "근육은 힘든 운동 중이 아니라 그 이후의 휴식·수분 보충·깊은 수면 중에 회복하며 강해진다고 했습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Musical tension and release mirror human storytelling almost effortlessly. Dissonant chords suspend listeners in curious discomfort, leaning forward expectantly until a consonant chord resolves the phrase warmly. Without momentary friction, pleasant harmonies quickly flatten into wallpaper; contrast transforms ordinary notes into an emotional arc audiences remember long after silence returns.",
+    "qs": [
+      {
+        "s": "Why are dissonant chords valuable in musical composition?",
+        "c": [
+          "They create tension that makes harmonic resolution emotionally rich.",
+          "They prevent audiences from remembering melodies afterward.",
+          "They eliminate the need for any consonant chords.",
+          "They keep concerts quiet from start to finish."
+        ],
+        "a": 0,
+        "why": "불협화음이 만들어 내는 긴장이 있어야 뒤따르는 화성적 해결이 감정적 울림과 대비를 갖게 됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Wetlands operate like nature's multi-purpose kidneys along vulnerable rivers and coastlines. Dense reeds and spongy soils trap muddy sediment, filter excess agricultural nutrients before they trigger algal blooms, and soak up surging floodwaters during intense typhoons. Preserving intact wetlands often costs far less than constructing towering concrete floodwalls afterward.",
+    "qs": [
+      {
+        "s": "Which vital function do wetlands perform during intense typhoons?",
+        "c": [
+          "They soak up surging floodwaters like natural sponges.",
+          "They replace dense reeds with towering concrete walls.",
+          "They accelerate muddy sediment straight into drinking water.",
+          "They trigger harmful algal blooms along coastlines."
+        ],
+        "a": 0,
+        "why": "습지는 스펀지처럼 폭우와 범람하는 홍수 물을 흡수해 피해를 줄여 주는 역할을 합니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Algorithmic bias occurs not because software harbors conscious prejudice, but because automated models learn faithfully from historical data reflecting human inequalities. If a hiring model trains mostly on decades of skewed résumés, it reproduces old blind spots at lightning speed. Auditing training datasets continuously keeps technological efficiency aligned with fairness.",
+    "qs": [
+      {
+        "s": "Why can automated models display algorithmic bias?",
+        "c": [
+          "They learn patterns from historical data containing past inequalities.",
+          "Software secretly invents personal grudges overnight.",
+          "Computers refuse to process modern résumés quickly.",
+          "Continuous auditing automatically adds unfair errors."
+        ],
+        "a": 0,
+        "why": "과거의 불평등이 담긴 학습 데이터를 그대로 반영해 패턴을 재현하기 때문에 편향이 생깁니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Curator: Visitors always ask why we display ordinary cooking pots alongside royal crowns.\nStudent: Don't crowns tell the real story of an empire's power?\nCurator: Only half of it. Everyday pottery reveals what farmers ate, how trade reached villages, and how ordinary families endured droughts—history stays incomplete without silent daily life.",
+    "qs": [
+      {
+        "s": "Why does the curator display ordinary cooking pots beside royal crowns?",
+        "c": [
+          "Everyday objects illuminate how ordinary people actually lived.",
+          "Royal crowns are too fragile to exhibit alone.",
+          "Cooking pots sell for higher prices at auctions.",
+          "Visitors dislike looking at golden jewelry."
+        ],
+        "a": 0,
+        "why": "평범한 토기가 당시 서민의 식생활과 교역, 가뭄 극복 같은 일상사를 보여 주어 역사를 온전하게 만들기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "User experience designers study how real people stumble, hesitate, and smile when navigating unfamiliar apps or public kiosks. Rather than blaming confused users for missing tiny gray buttons, empathetic designers treat every mis-click as valuable feedback pointing toward clearer layout, legible contrast, and effortless intuition across diverse age groups.",
+    "qs": [
+      {
+        "s": "How do empathetic UX designers interpret a user's mis-click?",
+        "c": [
+          "As useful feedback showing how to clarify the design.",
+          "As proof that users refuse to read instructions.",
+          "As a reason to make buttons even smaller and grayer.",
+          "As an error that only affects younger generations."
+        ],
+        "a": 0,
+        "why": "오클릭을 사용자 탓이 아니라 더 명확한 설계를 가리키는 소중한 피드백으로 받아들입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Sustainable tourism asks travelers to weigh what they leave behind just as thoughtfully as what they photograph. Choosing refillable bottles, favoring locally owned guesthouses over distant chains, and respecting quiet residential alleys helps preserve the authentic character that drew visitors in initially—ensuring beloved destinations thrive for hosts and future travelers alike.",
+    "qs": [
+      {
+        "s": "What principle guides sustainable tourism according to the passage?",
+        "c": [
+          "Minimizing negative impact while supporting local character.",
+          "Booking strictly distant international hotel chains.",
+          "Taking loud evening photos inside quiet alleys.",
+          "Buying single-use plastic bottles in every city."
+        ],
+        "a": 0,
+        "why": "환경 부담을 줄이고 지역 고유의 정체성과 주민을 존중하는 태도가 지속 가능한 여행의 핵심입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Placebo effects illustrate the remarkable dialogue linking expectation directly to bodily sensation. When patients trust wholeheartedly that a harmless sugar pill or gentle care ritual will ease discomfort, neural pathways can release genuine calming chemicals reducing perceived pain. Clinical researchers respect this mind-body interplay while testing whether active drugs exceed expectation alone.",
+    "qs": [
+      {
+        "s": "What does the placebo effect reveal about expectation and the body?",
+        "c": [
+          "Belief in relief can trigger real calming chemical responses.",
+          "Sugar pills cure every broken bone instantaneously.",
+          "Doctors ignore patient comfort during clinical tests.",
+          "Pain sensations vanish only in bright sunlight."
+        ],
+        "a": 0,
+        "why": "치료될 것이라는 기대가 뇌에서 실제 진정 물질을 분비시켜 통증 인식을 낮출 수 있음을 보여 줍니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Spaced repetition outperforms marathon cramming because memory strengthens precisely through effortful retrieval after slight forgetting. Reviewing concise flashcards across expanding intervals—one day, three days, a full week—signals the brain that knowledge remains urgently useful long-term, turning fragile exam facts into durable mental tools accessible months later.",
+    "qs": [
+      {
+        "s": "Why is spaced repetition more effective than last-minute cramming?",
+        "c": [
+          "Effortful recall over growing gaps builds durable long-term memory.",
+          "Studying once for eight hours prevents any forgetting.",
+          "Flashcards work only if read without pausing.",
+          "Short review intervals delete old knowledge quickly."
+        ],
+        "a": 0,
+        "why": "조금 잊힐 때쯤 힘겹게 떠올려 복습하는 과정을 반복해야 장기 기억으로 단단히 자리 잡기 때문입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Family rituals—Sunday soup, shared evening walks, handwritten birthday letters—anchor identity gently amid rapid cultural change. Unlike strict rules enforced solely through authority, joyful traditions invite voluntary participation across generations. Years later, grown siblings scattered across distant cities still gather mentally around those steady rhythms, remembering exactly where belonging first felt effortless.",
+    "qs": [
+      {
+        "s": "How do joyful family rituals differ from strict rules enforced by authority?",
+        "c": [
+          "They invite voluntary participation and nurture lasting belonging.",
+          "They prevent siblings from moving to distant cities.",
+          "They vanish completely whenever culture changes.",
+          "They require writing formal legal contracts yearly."
+        ],
+        "a": 0,
+        "why": "권위로 강제하는 규칙과 달리 즐거운 의식은 세대 간 자발적 참여를 이끌어 깊은 소속감을 남깁니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "People often imagine great friendships as effortless coincidences—two compatible personalities meeting by luck and agreeing naturally on every hobby, joke, and opinion. Yet sociologists observing decades-long bonds discover a sturdier reality: closeness is less a lucky spark than an ongoing craft shaped by small repairs. No two human beings navigate busy semesters, shifting ambitions, and tired moods without occasionally bruising each other's feelings through thoughtless phrasing or missed promises. ( ① ) Fragile friendships crack quietly at the first uncomfortable silence, each side nursing pride while waiting stubbornly for the other to blink first. ( ② ) Resilient companions, by contrast, master the humble art of timely repair. ( ③ ) A sincere apology names specific harm without hiding behind slippery excuses like 'I was just joking,' restoring safety immediately. ( ④ ) Equally vital is knowing how to receive an apology generously—acknowledging hurt honestly yet choosing forward motion instead of keeping a permanent ledger of past grievances. Over years, those repaired ruptures paradoxically strengthen confidence rather than weakening it, proving the bond can endure honest weather rather than collapsing inside polite illusion. Modern advice occasionally urges cutting ties impulsively whenever minor discomfort surfaces. While firm boundaries remain indispensable against genuine disrespect or cruelty, treating ordinary friction as fatal betrayal leaves people perpetually lonely inside spotless but shallow circles. Over decades, small moments of honesty accumulate into quiet resilience that no casual circle can easily imitate. Enduring friendship asks neither flawless perfection nor silent endurance; it flourishes wherever two imperfect people care enough to sit back down at the same table and build durable _______.",
+    "qs": [
+      {
+        "s": "How do resilient friendships differ from fragile ones after small hurts?",
+        "c": [
+          "Resilient friends repair misunderstandings directly and move forward.",
+          "Fragile friends apologize sincerely without making excuses.",
+          "Resilient friends never experience busy semesters or tired moods.",
+          "Fragile friends always agree on every single opinion."
+        ],
+        "a": 0,
+        "why": "단단한 우정은 자존심을 세워 침묵하지 않고 제때 진심 어린 사과와 회복(repair)을 통해 앞으로 나아갑니다."
+      },
+      {
+        "s": "Where would the following sentence best fit? 'Speaking clearly about a mistake signals that the relationship matters more than winning an argument.'",
+        "c": [
+          "( ① )",
+          "( ② )",
+          "( ③ )",
+          "( ④ )"
+        ],
+        "a": 2,
+        "why": "( ② ) 뒤에서 회복의 기술을 익힌다고 소개하고, ( ③ ) 뒤에서 구체적 잘못을 짚는 진심 어린 사과를 설명하므로 ( ③ )이 가장 적절합니다."
+      },
+      {
+        "s": "Which word best fits in the final blank?",
+        "c": [
+          "understanding",
+          "distance",
+          "perfection",
+          "rivalry"
+        ],
+        "a": 0,
+        "why": "불완전한 두 사람이 다시 마주 앉아 지속 가능한 이해('understanding')를 쌓아 갈 때 우정이 깊어진다는 결론입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "Neuroscientists studying lifelong brain plasticity increasingly view tactile hobbies—woodworking, knitting, playing acoustic instruments, or sketching from life—as far more than charming weekend pastimes. When hands manipulate physical materials directly, dense sensory feedback loops fire continuously between fingertips, visual cortex, and motor planning centers. Unlike passive screen entertainment where sleek glass reacts identically to every swipe, physical craft responds stubbornly to nuance: damp clay wobbles if pressed unevenly, steel strings buzz when gripped loosely, and watercolor bleeds unpredictably across dry paper. Mastering those subtle responses trains sustained focus, spatial reasoning, and emotional patience simultaneously. Remarkably, researchers note a secondary benefit known as 'cognitive off-loading': absorbing the mind gently in rhythmic, hands-on movement allows overworked analytical circuits to decompress without slipping into anxious rumination. That is precisely why difficult solutions to work or study dilemmas often surface unexpectedly while kneading dough, pruning garden tomatoes, or folding origami. Furthermore, completing something tangible counters the quiet exhaustion of modern digital labor, where hours of emails and spreadsheets vanish effortlessly into cloud folders leaving little visible trace. Holding a scarf knitted stitch by stitch or reading a melody mastered across stubborn Tuesdays restores concrete agency. Even fifteen unhurried minutes spent sketching a mug or tightening loose ukulele strings gently restores attention scattered across dozens of browser tabs. You do not need professional mastery to harvest these rewards; the brain benefits most warmly during the awkward beginner phase, when every fresh adjustment sparks curiosity, deepens patience, and strengthens neural pathways quietly beneath ordinary joyful effort every single week.",
+    "qs": [
+      {
+        "s": "How do tactile hobbies stimulate the brain differently from passive screens?",
+        "c": [
+          "Physical materials give varied feedback that engages touch, sight, and planning.",
+          "Passive screens require stronger grip strength than acoustic guitars.",
+          "Tactile hobbies stop all visual processing inside the brain.",
+          "Watercolor paint dries faster than smartphone glass swipes."
+        ],
+        "a": 0,
+        "why": "점토·현·수채화 같은 물리적 재료의 미묘한 반응이 촉각·시각·운동 계획 중추의 피드백 회로를 활발히 자극합니다."
+      },
+      {
+        "s": "Why can solutions to study dilemmas appear while kneading dough or gardening?",
+        "c": [
+          "Rhythmic hands-on tasks let overworked analytical circuits decompress.",
+          "Flour dust directly increases short-term math memory.",
+          "Gardens automatically block internet signals worldwide.",
+          "Beginners skip every awkward mistake naturally."
+        ],
+        "a": 0,
+        "why": "리듬감 있는 손작업이 지친 분석 회로를 쉬게 해 불안한 반추 없이 사고가 자연스럽게 풀리도록 돕기 때문입니다."
+      },
+      {
+        "s": "During which stage of learning a tactile hobby does the brain benefit strongly?",
+        "c": [
+          "During the beginner phase filled with fresh adjustments and curiosity.",
+          "Only after winning an international championship medal.",
+          "Strictly before touching any physical tools or paper.",
+          "Only when watching others craft on video feeds."
+        ],
+        "a": 0,
+        "why": "서툰 초보자 단계에서 새로운 조정을 거듭하며 호기심이 생길 때 신경 회로가 활발히 강화됩니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "At first glance, a gleaming white snowpack and a dense dark pine forest sitting beneath identical winter sunlight appear subject to the exact same warmth. Climatologists, however, emphasize the decisive power of albedo—the fraction of incoming solar radiation a surface reflects straight back into space rather than absorbing as heat. Fresh snow boasts an extraordinarily high albedo, bouncing back up to eighty or ninety percent of sunlight like a vast planetary mirror. By contrast, open dark ocean water and dense evergreen canopies absorb most arriving energy, storing warmth within water currents and dark bark. This simple optical contrast fuels one of Earth's most sensitive climate feedback loops. As rising global temperatures gradually shrink bright Arctic sea ice during summer, darker ocean water is exposed beneath the sun. Absorbing extra solar heat warms surrounding water further, accelerating additional ice melt in a self-reinforcing cycle scientists call ice-albedo feedback. Understanding albedo also equips urban planners with practical local solutions. Replacing heat-trapping black tar rooftops with reflective white coatings or pale gravel slashes indoor cooling loads dramatically during scorching August afternoons while easing strain on city electrical grids. Even planting pale street strips beside dark asphalt avenues can complement green shade trees, easing evening warmth across dense residential blocks during humid summers. Far beyond abstract equations printed inside atmospheric textbooks, albedo reveals how quietly surface color governs energy budgets—proving that small visual shifts, multiplied across sprawling roofs, polar seas, and continental forests, reshape temperatures on both crowded neighborhood streets, vast polar seas, and our shared _______.",
+    "qs": [
+      {
+        "s": "What does 'albedo' measure in climate science?",
+        "c": [
+          "The share of incoming sunlight a surface reflects back into space.",
+          "The total depth of snow covering northern pine forests.",
+          "The average weight of dark gravel on apartment rooftops.",
+          "The speed of winter wind blowing across Arctic oceans."
+        ],
+        "a": 0,
+        "why": "알베도는 표면이 태양 에너지를 흡수하지 않고 우주로 반사하는 비율('the fraction of incoming solar radiation a surface reflects')을 뜻합니다."
+      },
+      {
+        "s": "How does the 'ice-albedo feedback' loop accelerate warming?",
+        "c": [
+          "Melting ice exposes darker water that absorbs more heat and melts more ice.",
+          "Fresh snow absorbs ninety percent of sunlight and warms oceans.",
+          "White rooftops freeze summer clouds solid over cities.",
+          "Dense pine forests bounce all winter heat back to space."
+        ],
+        "a": 0,
+        "why": "밝은 얼음이 녹아 어두운 바다가 드러나면 더 많은 열을 흡수해 해빙이 가속화되는 자기 강화 순환입니다."
+      },
+      {
+        "s": "Which word best fits in the final blank?",
+        "c": [
+          "planet",
+          "schedule",
+          "kitchen",
+          "receipt"
+        ],
+        "a": 0,
+        "why": "동네 거리와 우리가 공유하는 지구('planet') 전체의 기온에 영향을 미친다는 문맥입니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "Every major artistic breakthrough initially shocks audiences precisely because it refuses to flatter comfortable habits of seeing. When Impressionist painters abandoned polished studio darkness in nineteenth-century Paris to sketch flickering river light outdoors, critics dismissed their loose visible brushstrokes as lazy unfinished sketches. Decades later, those once-mocked canvases hung as beloved treasures teaching generations how sunlight actually dances across human perception. Art historians notice a recurring pattern beneath this friction: audiences tend to confuse familiarity with quality. We instinctively praise works that echo templates we already know how to read effortlessly, while mistaking unfamiliar visual grammar for incompetence. Yet genuine artistic growth demands stepping briefly past passive reassurance into curious discomfort. Standing quietly before a challenging sculpture or abstract painting and asking, 'What rhythm or tension is this artist inviting me to notice?' opens far richer discovery than snapping a dismissive judgment within three seconds. Equally important, accessibility and depth need not stand on opposite sides of gallery walls. Thoughtful museums illuminate context without dictating one rigid interpretation—encouraging visitors to compare initial confusion against renewed insight after a second look. By slowing down enough to sit with initial surprise rather than swiping immediately past it, viewers train sharper empathy and richer visual vocabulary over time. In an algorithm-driven culture eager to feed viewers endless copies of yesterday's favorites, brave art serves an indispensable civic role. It widens our cramped imagination gently, reminding society that seeing differently across unfamiliar canvases and daring public sculptures is often the very first step toward thinking more _______.",
+    "qs": [
+      {
+        "s": "Why did critics initially dismiss Impressionist paintings in Paris?",
+        "c": [
+          "Their loose visible brushstrokes broke comfortable expectations of finished art.",
+          "They refused to paint any outdoor sunlight or rivers.",
+          "They charged visitors triple the normal gallery price.",
+          "They copied old royal portraits inside dark studios."
+        ],
+        "a": 0,
+        "why": "거친 붓질이 기존의 익숙한 '완성된 작품' 기준을 벗어나 게으르고 미완성처럼 보였기 때문입니다."
+      },
+      {
+        "s": "What tendency causes audiences to misjudge unfamiliar artworks quickly?",
+        "c": [
+          "Confusing familiar comfort with genuine artistic quality.",
+          "Spending too many hours asking curious questions.",
+          "Reading historical context before leaving museums.",
+          "Comparing two visits to the same exhibition."
+        ],
+        "a": 0,
+        "why": "사람들은 익숙함(familiarity)을 곧 예술적 완성도(quality)로 착각하는 경향이 있기 때문입니다."
+      },
+      {
+        "s": "Which word best fits in the final blank?",
+        "c": [
+          "freely",
+          "narrowly",
+          "loudly",
+          "slowly"
+        ],
+        "a": 0,
+        "why": "다르게 바라보는 연습이 좁아진 상상력을 넓혀 더 자유롭게('freely') 사고하는 첫걸음이 된다는 결론입니다."
+      }
+    ]
+  }
+]
