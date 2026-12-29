@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-29T14:56:57.578Z",
- "total": 24604,
- "reviewed": 18706,
+ "updatedAt": "2026-12-29T18:49:11.873Z",
+ "total": 24654,
+ "reviewed": 18756,
  "quarantined": 491,
  "byLevel": {
   "elementary": {
    "vocab": 2848,
    "grammar": 3737,
-   "reading": 1545,
+   "reading": 1595,
    "listening": 0
   },
   "middle": {
@@ -38,10 +38,10 @@
   "elementary|g-plural": 223,
   "elementary|g-compare": 213,
   "elementary|g-pos": 225,
-  "elementary|r-info": 612,
-  "elementary|r-dialog": 306,
-  "elementary|r-story": 394,
-  "elementary|r-essay": 233,
+  "elementary|r-info": 640,
+  "elementary|r-dialog": 315,
+  "elementary|r-story": 403,
+  "elementary|r-essay": 237,
   "middle|v-cloze": 2822,
   "middle|g-be": 232,
   "middle|g-have": 232,
@@ -96,6 +96,7 @@
   "2026-12-26": 1509,
   "2026-12-27": 1516,
   "2026-12-28": 898,
-  "2026-12-29": 2149
+  "2026-12-29": 2149,
+  "2026-12-30": 50
  }
 }
