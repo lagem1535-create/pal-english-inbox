@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-30T04:00:22.388Z",
- "total": 25460,
- "reviewed": 19399,
- "quarantined": 508,
+ "updatedAt": "2026-12-30T10:26:54.138Z",
+ "total": 25441,
+ "reviewed": 19680,
+ "quarantined": 527,
  "byLevel": {
   "elementary": {
    "vocab": 2929,
-   "grammar": 3848,
+   "grammar": 3846,
    "reading": 1627,
    "listening": 0
   },
   "middle": {
-   "vocab": 2912,
-   "grammar": 3937,
+   "vocab": 2905,
+   "grammar": 3927,
    "reading": 1576,
    "listening": 0
   },
@@ -36,20 +36,20 @@
   "elementary|g-wh": 226,
   "elementary|g-tense": 227,
   "elementary|g-plural": 230,
-  "elementary|g-compare": 220,
+  "elementary|g-compare": 218,
   "elementary|g-pos": 232,
   "elementary|r-info": 655,
   "elementary|r-dialog": 320,
   "elementary|r-story": 410,
   "elementary|r-essay": 242,
-  "middle|v-cloze": 2912,
+  "middle|v-cloze": 2905,
   "middle|g-be": 239,
   "middle|g-have": 239,
   "middle|g-pron": 1194,
   "middle|g-art": 239,
   "middle|g-prep": 235,
-  "middle|g-modal": 180,
-  "middle|g-do": 230,
+  "middle|g-modal": 171,
+  "middle|g-do": 229,
   "middle|g-conj": 230,
   "middle|g-wh": 230,
   "middle|g-tense": 231,
@@ -92,11 +92,11 @@
   "2026-12-22": 2103,
   "2026-12-23": 1502,
   "2026-12-24": 1498,
-  "2026-12-25": 1504,
+  "2026-12-25": 1494,
   "2026-12-26": 1509,
   "2026-12-27": 1516,
   "2026-12-28": 898,
-  "2026-12-29": 2141,
-  "2026-12-30": 864
+  "2026-12-29": 2138,
+  "2026-12-30": 858
  }
 }

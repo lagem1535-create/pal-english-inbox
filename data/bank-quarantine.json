@@ -507,6 +507,25 @@
   "235d8ce6c31e60f6": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
   "ce0126d1ee8ecdf4": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
   "da63ef5a466063ca": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
-  "ba903087e9b7ee08": "정답 포함 보기 3개 이상이 자연스럽게 맞음"
+  "ba903087e9b7ee08": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
+  "e7fceb05a0977ef9": "better, good, best 모두 자연스러움",
+  "3f7afc59b93335d3": "둘 중 비교이므로 better가 더 자연스러움(복수 정답)",
+  "354a2f2eb4c3c0d4": "전치사 on 누락으로 비문",
+  "0cb37c7257fa06cb": "폭력적 표현(kill) 포함",
+  "3ab58c068c5798d7": "중학생 수준에 부적절한 보기(lesbian) 포함",
+  "ee6dd8e614e9f6d4": "중학생에게 부적절한 보기(booty) 포함",
+  "ba0d32bd94de905d": "중학생에게 부적절한 보기(babes) 포함",
+  "88f11f4b9334d019": "중학생에게 부적절한 보기(lesbians) 포함",
+  "f3ca450cd08726a8": "중학생에게 부적절한 보기(livecam) 포함",
+  "b7b36da6ede825c6": "may, must, could 모두 자연스러움",
+  "147d13715505dd33": "might, will, would, should 모두 자연스러움",
+  "1731447d29096885": "could, would, might 모두 자연스러움",
+  "ac8adebac52c2317": "can, may, will, must 모두 자연스러움",
+  "1c7c676e2b70716c": "might, should, would, may 모두 자연스러움",
+  "c3c7fdf4c8f14945": "could, may, will 모두 자연스러움",
+  "097ca0dd4dcea5ff": "could, should, would 모두 자연스러움",
+  "c8e6a3fe1b922089": "should, will, would, might 모두 자연스러움",
+  "3927588a4e019f97": "will, should, can 모두 자연스러움",
+  "85285311c0ed0c48": "to 누락으로 비문(not to do)"
  }
 }
