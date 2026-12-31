@@ -1036,5 +1036,10 @@
   "at": "2026-12-31",
   "added": 32,
   "skipped": 0
+ },
+ "reading-20261231-1315-middle.json": {
+  "at": "2026-12-31",
+  "added": 31,
+  "skipped": 1
  }
 }
