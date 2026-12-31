@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Haeun: Toby, why did you switch to different sneakers for volleyball practice today? Your old running shoes looked brand-new!\nToby: They are great for running straight outdoors, yet they kept slipping whenever I jumped or slid sideways on the shiny gym floor.\nHaeun: Oh, I never thought about how shoe bottoms differ! What makes indoor court shoes better?\nToby: They have flat rubber soles designed specifically to grip smooth wood without leaving dark marks. They also support your ankles better when you land from a high jump.\nHaeun: That actually sounds much safer. I slipped twice during last week's match wearing my outdoor sneakers.\nToby: Picking gear that matches the sport really prevents silly falls and keeps you moving with confidence.",
+    "qs": [
+      {
+        "s": "Why did Toby stop wearing his old running shoes for volleyball practice?",
+        "c": [
+          "They were torn across the toes.",
+          "They slipped when he jumped or moved sideways on the gym floor.",
+          "They were too heavy to carry inside his backpack.",
+          "His coach told him to paint them bright white."
+        ],
+        "a": 1,
+        "why": "토비가 'they kept slipping whenever I jumped or slid sideways on the shiny gym floor.'라고 이유를 설명합니다."
+      },
+      {
+        "s": "What is a feature of indoor court shoes mentioned by Toby?",
+        "c": [
+          "Tall metal spikes for gripping wet mud",
+          "Flat rubber soles that grip smooth wood without leaving marks",
+          "Extra-thick heels designed for deep snow",
+          "Wheels built into the back for sliding faster"
+        ],
+        "a": 1,
+        "why": "'They have flat rubber soles designed specifically to grip smooth wood without leaving dark marks.'에 나와 있습니다."
+      },
+      {
+        "s": "What benefit does Toby say matching gear brings?",
+        "c": [
+          "It prevents silly falls and helps you move confidently.",
+          "It makes outdoor running twice as fast.",
+          "It lets players skip warming up before a game.",
+          "It doubles the height of the volleyball net."
+        ],
+        "a": 0,
+        "why": "마지막 문장 'prevents silly falls and keeps you moving with confidence.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "When young musicians start learning a difficult new piece, their first habit is often to play straight from the beginning to the final bar over and over again. While running through the whole song feels productive, it usually wastes time on easy sections you already know while repeating the same mistakes in tricky spots. Experienced teachers recommend a smarter method called 'chunking.' Instead of playing all four pages at once, circle the toughest two or three measures and practice only that tiny chunk slowly until your fingers feel comfortable. Once a small section sounds clean three times in a row, connect it gently to the measure right before and after it. By solving small puzzles patiently one by one, you learn challenging music faster and with far less frustration.",
+    "qs": [
+      {
+        "s": "What is the author's main recommendation?",
+        "c": [
+          "Play an entire piece loudly from start to finish without pausing.",
+          "Practice small difficult sections slowly before connecting them together.",
+          "Skip the hardest measures so you feel less frustrated.",
+          "Memorize four pages in one single afternoon."
+        ],
+        "a": 1,
+        "why": "어려운 두세 마디를 작은 묶음(chunk)으로 나누어 천천히 완벽히 익힌 뒤 연결하는 연습법이 훨씬 효율적이라는 주장입니다."
+      },
+      {
+        "s": "What is the problem with always playing straight from beginning to end?",
+        "c": [
+          "It wastes time on easy parts and repeats the same mistakes.",
+          "It damages the piano keys very quickly.",
+          "It makes sheet music fade faster in sunlight.",
+          "It stops musicians from enjoying simple songs."
+        ],
+        "a": 0,
+        "why": "'it usually wastes time on easy sections you already know while repeating the same mistakes in tricky spots.'에 근거가 있습니다."
+      },
+      {
+        "s": "When should you connect a practiced chunk to nearby measures?",
+        "c": [
+          "Right before you open the sheet music",
+          "Once it sounds clean three times in a row",
+          "Only after memorizing the entire final page",
+          "When you want to play twice as fast immediately"
+        ],
+        "a": 1,
+        "why": "'Once a small section sounds clean three times in a row, connect it gently to the measure right before and after it.'라고 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "During dry summer weeks, watering outdoor gardens and flower beds can consume a surprising amount of clean tap water. One simple, earth-friendly solution used by many schools and homes is installing a rain barrel beneath a roof gutter. Whenever it rains, water runs off the roof, travels down the spout, and fills the large covered container instead of rushing straight into street drains. A fine mesh screen over the top keeps falling leaves and insects out of the stored water. Later, when the garden soil feels dry, caretakers simply open a small tap near the bottom of the barrel to fill a watering can. Even a single moderate rainstorm can fill a barrel completely, lowering monthly water bills while keeping plants happy with natural, chlorine-free rainwater.",
+    "qs": [
+      {
+        "s": "What is the passage mainly about?",
+        "c": [
+          "How to clean street drains after a winter snowstorm",
+          "How rain barrels collect rainwater for outdoor gardens",
+          "Why tap water costs less than bottled drinking water",
+          "How to build tall glass roofs for school greenhouses"
+        ],
+        "a": 1,
+        "why": "빗물통(rain barrel)으로 지붕에서 떨어지는 빗물을 모아 여름철 정원 물주기에 활용하는 원리와 장점을 설명합니다."
+      },
+      {
+        "s": "What is the purpose of the fine mesh screen over the top of the barrel?",
+        "c": [
+          "To turn rainwater into ice cubes quickly",
+          "To keep falling leaves and insects out of the water",
+          "To make the barrel glow brightly at night",
+          "To stop rain from entering the container"
+        ],
+        "a": 1,
+        "why": "'A fine mesh screen over the top keeps falling leaves and insects out of the stored water.'에 목적이 나와 있습니다."
+      },
+      {
+        "s": "Which benefit of using a rain barrel is mentioned?",
+        "c": [
+          "It lowers monthly water bills and supplies chlorine-free rainwater.",
+          "It heats the entire school building during cold winters.",
+          "It makes outdoor flowers grow without any sunlight.",
+          "It replaces all kitchen sinks inside the house."
+        ],
+        "a": 0,
+        "why": "마지막 문장 'lowering monthly water bills while keeping plants happy with natural, chlorine-free rainwater.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "When a sudden summer thunderstorm knocked out the Wi-Fi connection in Jiwon's apartment last Tuesday evening, she groaned loudly at her blank tablet screen. Without streaming videos or group chats, the quiet living room felt strangely dull. Her younger brother pulled a dusty wooden board game out of the hall closet and invited her to play. Although Jiwon hesitated at first, she soon found herself laughing over clever moves and unexpected dice rolls. Their parents joined in with a bowl of sliced apples, turning an ordinary weeknight into a lively family tournament. By the time the green indicator light blinked back on two hours later, nobody rushed to pick up a phone. Jiwon realized that stepping away from screens occasionally opens room for memories no video stream can replace.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Buying a Faster Wi-Fi Router",
+          "A Surprising Evening Without Wi-Fi",
+          "Fixing a Broken Tablet Screen",
+          "Why Board Games Are Only for Rainy Winters"
+        ],
+        "a": 1,
+        "why": "폭풍으로 와이파이가 끊긴 저녁, 가족이 보드게임을 함께 즐기며 화면 밖의 소중한 시간을 발견한 이야기입니다."
+      },
+      {
+        "s": "What did Jiwon's younger brother take out of the hall closet?",
+        "c": [
+          "A dusty wooden board game",
+          "A brand-new smartphone charger",
+          "A basket of sliced green apples",
+          "A box of bright art markers"
+        ],
+        "a": 0,
+        "why": "'Her younger brother pulled a dusty wooden board game out of the hall closet'에 나와 있습니다."
+      },
+      {
+        "s": "How did the family react when the Wi-Fi finally returned?",
+        "c": [
+          "They immediately ran to check their group chats.",
+          "Nobody rushed to pick up a phone.",
+          "They unplugged the router for the rest of the month.",
+          "They went outside to watch the thunderstorm."
+        ],
+        "a": 1,
+        "why": "'By the time the green indicator light blinked back on two hours later, nobody rushed to pick up a phone.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
