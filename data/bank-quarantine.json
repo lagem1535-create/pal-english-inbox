@@ -543,6 +543,17 @@
   "8fbfd456f07cacc0": "문장에 to 누락으로 문법 오류(not do that)",
   "125ad73f352cbb2a": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
   "d9cdf27bfb6d42cd": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
-  "5e042259e9d876e3": "정답 포함 보기 3개 이상이 자연스럽게 맞음"
+  "5e042259e9d876e3": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
+  "3954d837403d7140": "must, could, would 모두 자연스러움",
+  "0d91ac338dc25ef5": "could, would, might 모두 자연스러움",
+  "132e87dba108b358": "should, must, can 모두 자연스러움",
+  "a1be66a41e4870ca": "better, good, best 모두 자연스러움",
+  "2db5a6c0aebe5571": "good이 훨씬 자연스러움(복수 정답)",
+  "c614d0c856fcb1bd": "driving, searching, gambling 모두 가능",
+  "cdede64443669c37": "중학생에게 부적절한 보기(lingerie) 포함",
+  "8d8288632044b10f": "winning, dating, driving, cleaning 모두 자연스러움",
+  "85c42858cfc328a5": "but, although, though 모두 자연스러움",
+  "93ec40d71bf54bcf": "폭력적 표현(I'll kill you) 포함",
+  "d54cc0040815e5b6": "would, might, can 모두 자연스러움"
  }
 }
