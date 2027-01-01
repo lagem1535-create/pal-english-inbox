@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "high",
+    "tp": "r-story",
+    "d": 3,
+    "p": "When twenty-four-year-old illustrator Doyun signed his first freelance contract, he felt triumphant watching a steady stream of client payments land in his bank account throughout spring. Believing his income would stay equally brisk all year, he upgraded his studio apartment, subscribed to five specialized design software suites, and ordered an expensive ergonomic chair on monthly installments. By late October, however, two long-term clients paused their projects simultaneously, leaving Doyun staring at an unexpectedly quiet email inbox and a tall stack of fixed bills due on the first of the month. Over afternoon coffee, his older cousin—a veteran carpenter who had weathered decades of seasonal slowdowns in construction—offered a calm, practical lesson in cash-flow smoothing. Instead of treating each large deposit as immediate permission to expand his lifestyle, she advised setting aside a dedicated tax-and-buffer reserve equal to three full months of bare living expenses before touching a single won for upgrades. Taking that advice seriously, Doyun spent the winter canceling unused subscriptions, negotiating split-payment milestones with new clients, and transferring a fixed percentage of every invoice automatically into a separate savings account. By the following autumn, another client unexpectedly delayed a product launch by six weeks—yet instead of panicking, Doyun simply smiled, brewed a quiet cup of tea, and used the spare week to refresh and organize his digital illustration portfolio. He had learned that genuine financial stability rarely comes from earning more during boom months; it comes from building a steady financial cushion resilient enough to outlast the inevitable quiet pauses in between.",
+    "qs": [
+      {
+        "s": "What central financial lesson did Doyun learn from his first year of freelancing?",
+        "c": [
+          "Ordering ergonomic furniture on installments prevents seasonal slowdowns.",
+          "Building a steady cash buffer matters more than spending freely during busy months.",
+          "Canceling every software subscription automatically guarantees new clients.",
+          "Freelance income always rises evenly from spring through late autumn."
+        ],
+        "a": 1,
+        "why": "도윤이는 수입이 많은 달에 소비를 늘리기보다, 비수기나 결제 지연에도 흔들리지 않도록 비상금 완충 장치(cushion)를 마련하는 것이 진정한 재정 안정의 핵심임을 깨달았습니다."
+      },
+      {
+        "s": "What caused Doyun's financial stress in late October?",
+        "c": [
+          "Two long-term clients paused projects while his fixed bills stayed due.",
+          "His bank accidentally deleted his entire spring savings account.",
+          "His cousin asked him to pay for a carpentry workshop.",
+          "His computer broke before he signed his first contract."
+        ],
+        "a": 0,
+        "why": "'two long-term clients paused their projects simultaneously, leaving Doyun staring at an unexpectedly quiet email inbox and a tall stack of fixed bills due on the first of the month.'에 원인이 나와 있습니다."
+      },
+      {
+        "s": "How did Doyun react differently when a client delayed a launch the following autumn?",
+        "c": [
+          "He upgraded his apartment again to celebrate having free time.",
+          "He panicked and canceled all his client contracts immediately.",
+          "He stayed calm and used the spare week to refresh his illustration portfolio.",
+          "He borrowed money from five different software companies."
+        ],
+        "a": 2,
+        "why": "마지막 부분 'instead of panicking, Doyun simply smiled, brewed a quiet cup of tea, and used the spare week to refresh and organize his digital illustration portfolio.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-info",
+    "d": 3,
+    "p": "While short-term volunteer drives—such as cleaning a public beach for one Saturday morning or painting a school hallway over a sunny weekend—generate admirable energy and enthusiasm, civic researchers emphasize that lasting community impact depends heavily on sustained, locally guided service. Well-meaning outsiders occasionally arrive with predetermined plans, donating supplies nobody actually requested or launching flashy programs that abruptly vanish once student clubs graduate or seasonal grant funding expires. (1) When local residents are excluded from planning, even generous projects can accidentally duplicate existing neighborhood services or overlook urgent, less visible needs such as elder check-in visits or multilingual homework tutoring. (2) By contrast, durable volunteer partnerships begin with listening carefully to neighborhood leaders who already understand daily routines, cultural customs, and structural gaps firsthand. (3) Once volunteers commit to predictable schedules—showing up at the same library desk every Wednesday evening or maintaining a community garden through winter frost—trust gradually deepens between newcomers and residents. (4) This steady reliability matters tremendously: a child struggling with algebra gains far more confidence from one consistent mentor throughout a full academic year than from six rotating visitors who each teach a single afternoon. Furthermore, sustained service benefits volunteers themselves by moving them beyond brief charity toward genuine, lasting civic empathy, teaching them patiently to solve practical everyday problems alongside neighbors rather than simply for them. True service, therefore, is measured less by the dramatic scale of a single kickoff event than by how faithfully participants keep returning long after the initial cameras, speeches, and applause have faded away.",
+    "qs": [
+      {
+        "s": "Which statement does NOT match the contents of the passage?",
+        "c": [
+          "Predetermined outside projects may duplicate existing local services.",
+          "Durable volunteer partnerships start by listening to neighborhood leaders.",
+          "Six rotating visitors always help a struggling student more than one consistent mentor.",
+          "Long-term service helps volunteers develop genuine civic empathy."
+        ],
+        "a": 2,
+        "why": "지문은 'a child struggling with algebra gains far more confidence from one consistent mentor throughout a full academic year than from six rotating visitors'라고 명시하므로 3번이 불일치합니다."
+      },
+      {
+        "s": "Where would the following sentence best fit? \"Without that continuity, recipients are left constantly adjusting to unfamiliar faces.\"",
+        "c": [
+          "(1)",
+          "(2)",
+          "(3)",
+          "(4)"
+        ],
+        "a": 3,
+        "why": "예측 가능한 일정으로 꾸준히 참여할 때 신뢰가 쌓인다는 문장((3) 뒤)에 이어, 그 지속성('that continuity')이 없으면 받는 사람들이 낯선 얼굴에 계속 적응해야 한다고 짚고, 곧바로 대수학 멘토 예시로 넘어가는 (4) 위치가 가장 자연스럽습니다."
+      },
+      {
+        "s": "How does the author say true service should be measured?",
+        "c": [
+          "By the number of cameras attending the kickoff event",
+          "By how faithfully participants keep returning over time",
+          "By the total price of donated supplies arriving from abroad",
+          "By how quickly a student club completes a weekend project"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'measured less by the dramatic scale of a single kickoff event than by how faithfully participants keep returning long after the initial cameras, speeches, and applause have faded away.'에 기준이 제시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-dialog",
+    "d": 3,
+    "p": "Hana: Our museum exhibit on everyday inventions includes a surprising note, Professor Seo. Apparently, several breakthroughs we now take for granted—like sticky paper notes and household microwave ovens—began as completely unplanned, messy laboratory accidents.\nProfessor Seo: That is true, Hana, though calling them pure luck misses half the story. In reality, dozens of researchers before them probably tossed weakly sticking glue straight into the trash or stepped away from a melted chocolate bar without pausing to give the odd result a second thought.\nHana: So the real turning point wasn't the mistake itself, but noticing that a 'failed' result could still solve a completely different, practical problem altogether?\nProfessor Seo: Precisely. Scientists and historians often call this mindset prepared serendipity. When an experiment refuses to behave as expected, rigid thinkers see only wasted hours, sigh heavily, and shut the lab notebook immediately. Curious inventors pause, ask why the surprise happened in the first place, and reframe the flaw as an unexpected ________.\nHana: That reminds me of how our school robotics club accidentally built a shaky wooden gear that ended up sorting marbles by size far better than our careful original engineering design!\nProfessor Seo: Exactly that! True invention rarely follows a spotless straight line drawn neatly on a blueprint beforehand. Real discovery always demands patience and an open mind. Scientific progress rewards observers humble enough to stay attentive whenever reality stubbornly contradicts their neatly drafted original plans—because nature frequently hands us clever answers to questions we did not yet know how to ask.",
+    "qs": [
+      {
+        "s": "Which word best fills in the blank?",
+        "c": [
+          "penalty",
+          "feature",
+          "rumor",
+          "deadline"
+        ],
+        "a": 1,
+        "why": "예상과 다른 실패나 결함(flaw)을 새로운 쓸모를 가진 뜻밖의 특징·기능(feature)으로 재해석한다는 문맥이 가장 자연스럽습니다."
+      },
+      {
+        "s": "Why does Professor Seo argue that calling accidental inventions 'pure luck' is incomplete?",
+        "c": [
+          "Because sticky notes were actually designed by ancient architects",
+          "Because many others likely ignored similar surprises without noticing their usefulness",
+          "Because laboratory accidents are strictly forbidden in modern universities",
+          "Because melted chocolate bars can never be studied by curious inventors"
+        ],
+        "a": 1,
+        "why": "서 교수는 'dozens of researchers before them probably tossed weakly sticking glue straight into the trash or stepped away from a melted chocolate bar without pausing to give the odd result a second thought.'라고 말하며 관찰력과 태도의 중요성을 강조합니다."
+      },
+      {
+        "s": "What example does Hana give from her school robotics club?",
+        "c": [
+          "A carefully planned blueprint that broke every marble in half",
+          "An accidentally shaky gear that sorted marbles by size better than expected",
+          "A microwave oven that kept club snacks warm during competitions",
+          "A robot arm that automatically recycled sticky notes after class"
+        ],
+        "a": 1,
+        "why": "하나가 'our school robotics club accidentally built a shaky wooden gear that ended up sorting marbles by size far better than our careful original engineering design!'이라고 사례를 듭니다."
+      }
+    ]
+  },
+  {
+    "lv": "high",
+    "tp": "r-essay",
+    "d": 3,
+    "p": "For centuries, human observers judged non-human animal intelligence almost exclusively through a human mirror, praising species that solved mechanical latches, imitated spoken words, or recognized themselves in flat glass while dismissing quieter creatures as creatures of blind instinct. Modern behavioral ecology has steadily overturned that narrow yardstick. Rather than ranking diverse species on a single vertical ladder leading upward to human cognition, scientists now view intelligence as an evolutionary toolkit finely tuned to each animal's specific habitat, diet, and survival pressures. A scrub jay caching thousands of seeds beneath winter leaves does not need algebra to stay alive during winter; instead, it relies on astonishing spatial and temporal memory, accurately tracking not only where each tiny parcel lies hidden, but also which perishable foods will spoil first if left uneaten too long. Similarly, honeybees perform intricate waggle dances inside completely dark hives to communicate exact distances and solar angles to nectar patches kilometers away—an abstract symbolic signaling system that accomplishes complex collective foraging decisions without a single central leader giving orders. Even octopuses, whose evolutionary lineage diverged from mammals hundreds of millions of years ago, coordinate decentralized arm movements independently while solving multi-step puzzles to escape tightly secured laboratory enclosures. Recognizing this vast diversity of minds does far more than satisfy academic curiosity inside university research laboratories. It invites genuine humility toward the non-human world, reminding us that silence or unfamiliar anatomy never implies an empty mind—only a distinct, remarkable form of perception shaped by sensory worlds radically different from our own.",
+    "qs": [
+      {
+        "s": "What is the best title for the passage?",
+        "c": [
+          "Why Only Mammals Possess True Memory",
+          "Beyond the Human Mirror: Diverse Forms of Animal Intelligence",
+          "How Honeybees Build Flat Glass Mirrors Inside Hives",
+          "The Failure of Spatial Memory During Winter Seasons"
+        ],
+        "a": 1,
+        "why": "인간 중심의 단일한 잣대를 넘어 각 동물의 서식지와 생존 환경에 맞게 진화한 다양한 지능의 형태를 조명하는 글입니다."
+      },
+      {
+        "s": "Which example illustrates abstract collective communication without a central leader?",
+        "c": [
+          "Scrub jays memorizing where perishable seeds are buried",
+          "Octopuses opening multi-step latches inside aquariums",
+          "Honeybees performing waggle dances to share nectar locations",
+          "Parrots imitating spoken human words in classrooms"
+        ],
+        "a": 2,
+        "why": "꿀벌이 어두운 벌통 안에서 꼬리춤(waggle dances)으로 거리와 태양 각도를 전달해 집단 결정을 내린다는 예시가 나와 있습니다."
+      },
+      {
+        "s": "What does the word 'yardstick' most closely mean as used in the passage?",
+        "c": [
+          "Standard of measurement",
+          "Wooden fence post",
+          "Seasonal migration route",
+          "Natural hiding spot"
+        ],
+        "a": 0,
+        "why": "문맥상 인간 중심으로 동물 지능을 평가해 온 좁은 '평가 기준·잣대(standard of measurement)'를 의미합니다."
+      }
+    ]
+  }
+]
