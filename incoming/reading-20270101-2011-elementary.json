@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "Every week, Mina got a small allowance for helping wash the dishes at home. She wanted to buy a blue bicycle helmet that cost twelve dollars. Instead of spending her coins on sweet snacks after school, Mina put two dollars inside a clear glass jar every Friday. After six weeks, she counted the shiny coins carefully on her desk. She finally had enough money to buy the helmet all by herself.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Buying Snacks After School",
+          "Mina's Saving Jar",
+          "Washing Dishes With Friends",
+          "Losing a Blue Helmet"
+        ],
+        "a": 1,
+        "why": "미나가 자전거 헬멧을 사기 위해 매주 금요일마다 유리병에 돈을 모아 목표를 이룬 이야기입니다."
+      },
+      {
+        "s": "How much money did Mina put in the jar each Friday?",
+        "c": [
+          "One dollar",
+          "Two dollars",
+          "Six dollars",
+          "Twelve dollars"
+        ],
+        "a": 1,
+        "why": "'Mina put two dollars inside a clear glass jar every Friday.'에 정확히 나와 있습니다."
+      },
+      {
+        "s": "How long did it take Mina to save enough money?",
+        "c": [
+          "Two weeks",
+          "Four weeks",
+          "Six weeks",
+          "Ten weeks"
+        ],
+        "a": 2,
+        "why": "'After six weeks, she counted the shiny coins carefully on her desk. She finally had enough money'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Every Saturday morning, student volunteers gather at Pine Park to help keep the neighborhood clean. They wear bright yellow gloves and carry strong trash bags. Some students pick up empty cans and paper cups beside the walking paths. Other students water the small flowers planted near the front gate. When the park is tidy and bright, families and older neighbors can walk safely and enjoy the fresh morning air together.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "Student volunteers keeping a park clean",
+          "How to plant tall pine trees in winter",
+          "Selling bright yellow gloves at a store",
+          "Building a new gate for a school"
+        ],
+        "a": 0,
+        "why": "토요일 아침마다 학생 자원봉사자들이 파인 공원을 청소하고 꽃에 물을 주며 마을을 가꾸는 활동에 대한 설명입니다."
+      },
+      {
+        "s": "What do the students wear while cleaning the park?",
+        "c": [
+          "Blue rain hats",
+          "Bright yellow gloves",
+          "Heavy winter coats",
+          "Red soccer shoes"
+        ],
+        "a": 1,
+        "why": "'They wear bright yellow gloves and carry strong trash bags.'라고 적혀 있습니다."
+      },
+      {
+        "s": "Why is their volunteer work helpful for neighbors?",
+        "c": [
+          "It turns the park into a busy parking lot.",
+          "It lets families and older neighbors walk safely and enjoy fresh air.",
+          "It closes the front gate every Saturday morning.",
+          "It sells empty cans inside the flower garden."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'families and older neighbors can walk safely and enjoy the fresh morning air together.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Junho: Look at this box I built for the school invention fair, Sumin!\nSumin: Wow, it has a little wooden handle on the side. What does it do?\nJunho: It holds heavy books and has small wheels underneath. Younger kids can pull it without hurting their backs.\nSumin: That is really clever! Where did you get the idea?\nJunho: I saw my little sister carrying too many picture books home every Tuesday.",
+    "qs": [
+      {
+        "s": "What did Junho build for the school invention fair?",
+        "c": [
+          "A wooden birdhouse for the yard",
+          "A wheeled box for carrying heavy books",
+          "A tiny umbrella for rainy Tuesdays",
+          "A paper clock with bright colors"
+        ],
+        "a": 1,
+        "why": "준호가 무거운 책을 담아 바퀴로 끌 수 있는 상자를 만들었다고 설명합니다."
+      },
+      {
+        "s": "Who can use Junho's invention without hurting their backs?",
+        "c": [
+          "Bus drivers",
+          "Younger kids",
+          "Soccer coaches",
+          "Art teachers"
+        ],
+        "a": 1,
+        "why": "'Younger kids can pull it without hurting their backs.'에 명시되어 있습니다."
+      },
+      {
+        "s": "Where did Junho get the idea for his invention?",
+        "c": [
+          "From a cartoon on television",
+          "From watching his little sister carry too many picture books",
+          "From reading an old history book at the library",
+          "From his friend Sumin's science notebook"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'I saw my little sister carrying too many picture books home every Tuesday.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Adopting a pet dog is fun, yet every family should think carefully before bringing one home. A dog is not a toy that you can leave in a box when you feel tired. Dogs need fresh water, healthy meals, and daily walks even on cold or rainy days. They also love playing with people and feel lonely when left alone for too long. When you care for a dog every day, it becomes a loyal friend for many happy years.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Pet dogs should sleep inside toy boxes.",
+          "Caring for a pet dog takes daily responsibility and love.",
+          "Rainy days are the best time to buy a new toy.",
+          "Dogs prefer staying alone in quiet rooms."
+        ],
+        "a": 1,
+        "why": "반려견은 장난감이 아니므로 매일 물과 밥, 산책, 애정을 쏟아야 하는 책임이 따른다는 글입니다."
+      },
+      {
+        "s": "How do dogs feel when left alone for too long?",
+        "c": [
+          "Sleepy",
+          "Lonely",
+          "Hungry for candy",
+          "Ready for school"
+        ],
+        "a": 1,
+        "why": "'They also love playing with people and feel lonely when left alone for too long.'에 근거가 있습니다."
+      },
+      {
+        "s": "What do dogs need every day according to the passage?",
+        "c": [
+          "Fresh water, healthy meals, and daily walks",
+          "New plastic toys and warm hats",
+          "Loud music and soft pillows",
+          "A long car ride to the beach"
+        ],
+        "a": 0,
+        "why": "'Dogs need fresh water, healthy meals, and daily walks even on cold or rainy days.'라고 적혀 있습니다."
+      }
+    ]
+  }
+]
