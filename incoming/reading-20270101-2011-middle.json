@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "When Seojin received fifty thousand won for Lunar New Year, he planned to spend every bill on a new video game right away. Before leaving for the store, his grandmother handed him three simple envelopes labeled 'Spend,' 'Save,' and 'Share.' She smiled and suggested dividing the money so that future Seojin and other people could benefit too. Curious about the idea, Seojin put half into the 'Save' envelope for a winter science camp he wanted to join later that year. He placed ten thousand won into 'Share' for the local animal shelter and kept the rest in 'Spend' for comic books and snacks. By planning his budget carefully, Seojin realized he still enjoyed his gift while feeling proud of helping himself and his community.",
+    "qs": [
+      {
+        "s": "What lesson did Seojin learn from the three envelopes?",
+        "c": [
+          "Spending all your money right away brings the most happiness.",
+          "Dividing money into spending, saving, and sharing helps both you and others.",
+          "Only adults are allowed to donate to animal shelters.",
+          "Saving money means you can never buy comic books."
+        ],
+        "a": 1,
+        "why": "할머니의 조언대로 돈을 쓰기·모으기·나누기로 나누어 관리하면 현재의 즐거움과 미래 목표, 이웃 돕기를 모두 챙길 수 있다는 깨달음을 얻었습니다."
+      },
+      {
+        "s": "What did Seojin plan to save half of his money for?",
+        "c": [
+          "A new video game console",
+          "A winter science camp",
+          "A bicycle repair shop",
+          "A birthday cake for his friend"
+        ],
+        "a": 1,
+        "why": "'Seojin put half into the 'Save' envelope for a winter science camp he wanted to join later that year.'에 명시되어 있습니다."
+      },
+      {
+        "s": "Where did the money in the 'Share' envelope go?",
+        "c": [
+          "A local animal shelter",
+          "A downtown comic bookstore",
+          "His grandmother's kitchen jar",
+          "A movie theater ticket counter"
+        ],
+        "a": 0,
+        "why": "'He placed ten thousand won into 'Share' for the local animal shelter'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Every Sunday afternoon, a small community center in our town hosts a free 'Repair Cafe' staffed by retired engineers, experienced seamstresses, and helpful teenagers. Instead of tossing broken toasters, loose chair legs, or torn backpacks into crowded landfills, local residents bring their damaged items to long wooden tables inside the bright hall. Volunteers examine each object patiently, explain clearly what went wrong, and teach the owner how to solder a loose wire or stitch a sturdy patch by hand. Although nobody charges a fee for the help, visitors often leave a small donation for warm tea and spare screws. Repair Cafes reduce household waste while building warm friendships between younger and older generations who rarely have a chance to work side by side.",
+    "qs": [
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "How to sell broken electronics at flea markets",
+          "How a volunteer Repair Cafe fixes items and connects neighbors",
+          "Why new backpacks cost less than sewing needles",
+          "How retired engineers build tall community centers"
+        ],
+        "a": 1,
+        "why": "자원봉사자들이 고장 난 물건을 무료로 함께 고쳐 주며 쓰레기를 줄이고 세대 간 유대도 키우는 수리 카페(Repair Cafe)를 소개합니다."
+      },
+      {
+        "s": "What do volunteers do besides repairing damaged items?",
+        "c": [
+          "They throw old furniture straight into landfills.",
+          "They teach owners how to fix the problem themselves.",
+          "They charge high fees for every loose screw.",
+          "They send broken items to distant factories."
+        ],
+        "a": 1,
+        "why": "'explain clearly what went wrong, and teach the owner how to solder a loose wire or stitch a sturdy patch by hand.'에 나와 있습니다."
+      },
+      {
+        "s": "Which benefit of Repair Cafes is mentioned in the last sentence?",
+        "c": [
+          "They replace every grocery store in the neighborhood.",
+          "They reduce household waste and build friendships across generations.",
+          "They allow teenagers to skip school on Sundays.",
+          "They guarantee free appliances for every visitor."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'Repair Cafes reduce household waste while building warm friendships between younger and older generations'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Nadia: Did you know the simple paper clip we use every day took years of clever tweaking to invent?\nTaemin: Really? It just looks like a tiny bent piece of wire!\nNadia: That's what makes it brilliant. Early fasteners poked sharp holes in important letters or tore corners whenever people flipped pages.\nTaemin: Ah, like straight pins? I always hated how pins bent papers out of shape.\nNadia: Exactly. Inventors experimented with loops and springy steel wire until a smooth double-oval design held dozens of sheets tightly without leaving a single mark.\nTaemin: I guess great inventions do not always need glowing screens or noisy motors.\nNadia: True—often the smartest inventions solve one small, annoying daily problem as simply as possible.",
+    "qs": [
+      {
+        "s": "Why was the paper clip an improvement over earlier fasteners?",
+        "c": [
+          "It used glowing screens to organize documents.",
+          "It held papers tightly without poking holes or tearing corners.",
+          "It could only fasten one sheet of paper at a time.",
+          "It was made out of soft wooden sticks instead of wire."
+        ],
+        "a": 1,
+        "why": "초기 고정 도구는 구멍을 내거나 모서리를 찢었지만, 클립은 자국을 남기지 않고 여러 장을 단단히 고정했습니다."
+      },
+      {
+        "s": "What problem did Taemin mention about straight pins?",
+        "c": [
+          "They rusted inside plastic bags overnight.",
+          "They bent papers out of shape.",
+          "They were too heavy to fit in pencil cases.",
+          "They faded the ink on printed letters."
+        ],
+        "a": 1,
+        "why": "태민이 'I always hated how pins bent papers out of shape.'라고 말합니다."
+      },
+      {
+        "s": "What does Nadia say great inventions often do?",
+        "c": [
+          "Require noisy motors and expensive batteries",
+          "Solve a small, annoying daily problem simply",
+          "Replace every school desk with metal tables",
+          "Take only one minute to draw on paper"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'often the smartest inventions solve one small, annoying daily problem as simply as possible.'에 나와 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Many people think of crows as noisy backyard birds that simply steal shiny coins or pick at fallen crumbs along busy sidewalks. Yet recent wildlife studies show that these dark-feathered neighbors possess remarkable intelligence and problem-solving skill. In several urban parks, researchers observed crows dropping tough walnuts onto busy crosswalks and waiting patiently for passing cars to crack the hard shells open. Once the pedestrian light turned green and traffic stopped, the birds hopped down safely to gather their tasty snack. Other experiments revealed that crows can remember individual human faces for years and bend straight wire into hooks to lift hidden food from narrow tubes. Recognizing how cleverly wild animals adapt to city life should remind us to treat them with greater patience and respect.",
+    "qs": [
+      {
+        "s": "What is the author's main point about crows?",
+        "c": [
+          "Crows should be kept away from all urban parks permanently.",
+          "Crows are surprisingly intelligent animals that deserve respect.",
+          "Walnuts are dangerous for cars driving across crosswalks.",
+          "Wild birds cannot learn how to use simple tools."
+        ],
+        "a": 1,
+        "why": "까마귀는 시끄럽기만 한 새가 아니라 도구를 쓰고 신호등까지 활용하는 매우 영리한 동물로, 존중받아야 한다는 주장입니다."
+      },
+      {
+        "s": "Why did crows drop walnuts onto busy crosswalks?",
+        "c": [
+          "To hide them under parked bicycles",
+          "To let passing cars crack the hard shells open",
+          "To confuse pedestrians waiting for the green light",
+          "To trade them for shiny coins from drivers"
+        ],
+        "a": 1,
+        "why": "'dropping tough walnuts onto busy crosswalks and waiting patiently for passing cars to crack the hard shells open.'에 이유가 명시되어 있습니다."
+      },
+      {
+        "s": "Which ability of crows was shown in other experiments?",
+        "c": [
+          "Swimming underwater for ten minutes straight",
+          "Remembering human faces and bending wire into hooks",
+          "Writing simple symbols with chalk on sidewalks",
+          "Building glass nests on top of traffic lights"
+        ],
+        "a": 1,
+        "why": "'crows can remember individual human faces for years and bend straight wire into hooks to lift hidden food from narrow tubes.'에서 알 수 있습니다."
+      }
+    ]
+  }
+]
