@@ -1,18 +1,18 @@
 {
- "updatedAt": "2027-01-01T03:34:52.929Z",
- "total": 28462,
- "reviewed": 21744,
- "quarantined": 577,
+ "updatedAt": "2027-01-01T10:11:31.313Z",
+ "total": 28452,
+ "reviewed": 22034,
+ "quarantined": 587,
  "byLevel": {
   "elementary": {
-   "vocab": 3283,
-   "grammar": 4308,
+   "vocab": 3281,
+   "grammar": 4306,
    "reading": 1815,
    "listening": 0
   },
   "middle": {
-   "vocab": 3249,
-   "grammar": 4389,
+   "vocab": 3247,
+   "grammar": 4385,
    "reading": 1763,
    "listening": 0
   },
@@ -24,13 +24,13 @@
   }
  },
  "byTopic": {
-  "elementary|v-cloze": 3283,
+  "elementary|v-cloze": 3281,
   "elementary|g-be": 267,
   "elementary|g-have": 267,
   "elementary|g-pron": 1335,
   "elementary|g-art": 267,
   "elementary|g-prep": 260,
-  "elementary|g-modal": 125,
+  "elementary|g-modal": 123,
   "elementary|g-do": 256,
   "elementary|g-conj": 260,
   "elementary|g-wh": 254,
@@ -42,13 +42,13 @@
   "elementary|r-dialog": 352,
   "elementary|r-story": 450,
   "elementary|r-essay": 265,
-  "middle|v-cloze": 3249,
+  "middle|v-cloze": 3247,
   "middle|g-be": 267,
   "middle|g-have": 267,
   "middle|g-pron": 1333,
   "middle|g-art": 267,
   "middle|g-prep": 263,
-  "middle|g-modal": 191,
+  "middle|g-modal": 187,
   "middle|g-do": 257,
   "middle|g-conj": 256,
   "middle|g-wh": 257,
@@ -94,11 +94,11 @@
   "2026-12-24": 1498,
   "2026-12-25": 1492,
   "2026-12-26": 1497,
-  "2026-12-27": 1516,
+  "2026-12-27": 1512,
   "2026-12-28": 898,
   "2026-12-29": 2138,
   "2026-12-30": 1509,
   "2026-12-31": 1511,
-  "2027-01-01": 873
+  "2027-01-01": 867
  }
 }

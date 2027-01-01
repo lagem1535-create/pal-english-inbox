@@ -576,6 +576,16 @@
   "3aee8122645752c5": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
   "87a3a8390937e400": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
   "c2dc107f9c7d1e8d": "중학생 수준에 부적절한 폭력적 표현(I'll kill you)",
-  "36de771b605ffcda": "중학생 수준에 부적절한 폭력적 표현(I'll kill you)"
+  "36de771b605ffcda": "중학생 수준에 부적절한 폭력적 표현(I'll kill you)",
+  "86094b76a286fc2c": "shop, market, show 모두 자연스러움",
+  "029bb636e0addbce": "문맥 없이 뜻이 불분명함",
+  "e3243f6149aefcf1": "can, must, will 모두 자연스러움",
+  "e100674f22d460b5": "Can, May, Could 모두 자연스러움",
+  "8b97700ee992e210": "중학생에게 부적절한 표현(die with her) 포함",
+  "167487324f67882f": "probably, quickly, easily 모두 자연스러움",
+  "8ebde7e1fbd243ab": "should, could, might, will 모두 자연스러움",
+  "812fbce6457aef38": "will, might, should, can 모두 자연스러움",
+  "fd8433cf8070f382": "could, might, should, may 모두 자연스러움",
+  "708395f34caa678d": "might, may, must, should 모두 자연스러움"
  }
 }
