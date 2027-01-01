@@ -1106,5 +1106,20 @@
   "at": "2027-01-01",
   "ok": 290,
   "drop": 10
+ },
+ "reading-20270101-2011-elementary.json": {
+  "at": "2027-01-01",
+  "added": 12,
+  "skipped": 0
+ },
+ "reading-20270101-2011-high.json": {
+  "at": "2027-01-01",
+  "added": 12,
+  "skipped": 0
+ },
+ "reading-20270101-2011-middle.json": {
+  "at": "2027-01-01",
+  "added": 12,
+  "skipped": 0
  }
 }
