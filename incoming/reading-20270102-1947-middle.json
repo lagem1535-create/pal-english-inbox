@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "middle",
+    "tp": "r-dialog",
+    "d": 2,
+    "p": "Jiwon: Liam, why didn't you buy the brand-name headphones that were on sale at the mall yesterday?\nLiam: I almost did, yet I paused and checked my notebook first. Buying them because of a big red discount sign would still cost forty thousand won I didn't plan to spend.\nJiwon: That's smart! I always get fooled by '50% off' posters and end up buying things I barely use.\nLiam: Me too in the past. Now I use a simple two-day rule: if I still want the item after forty-eight hours, I consider whether it truly fits my budget.\nJiwon: A sale only saves you money if you actually needed the item beforehand.\nLiam: Exactly! Skipping an unplanned purchase feels almost like earning extra pocket money.",
+    "qs": [
+      {
+        "s": "Why did Liam decide NOT to buy the discounted headphones?",
+        "c": [
+          "The headphones were completely broken in the box.",
+          "He had not planned to spend forty thousand won on them.",
+          "The mall did not accept cash payments yesterday.",
+          "He already owned five pairs of identical headphones."
+        ],
+        "a": 1,
+        "why": "리암은 할인 표시가 있어도 원래 계획에 없던 4만 원 지출이기 때문에 사지 않기로 결정했다고 말합니다."
+      },
+      {
+        "s": "What is Liam's 'two-day rule'?",
+        "c": [
+          "Return every purchased item within two days.",
+          "Wait forty-eight hours and check if he still wants it and can afford it.",
+          "Buy twice as many snacks when a sale lasts two days.",
+          "Visit the mall only on Saturdays and Sundays."
+        ],
+        "a": 1,
+        "why": "'if I still want the item after forty-eight hours, I consider whether it truly fits my budget.'에 정확히 설명되어 있습니다."
+      },
+      {
+        "s": "When does Jiwon say a sale actually saves money?",
+        "c": [
+          "Only when the discount sign is painted bright red",
+          "Only if you already needed the item beforehand",
+          "Whenever you buy more than three items together",
+          "When you borrow money from a friend to pay"
+        ],
+        "a": 1,
+        "why": "'A sale only saves you money if you actually needed the item beforehand.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-essay",
+    "d": 2,
+    "p": "Many students believe that meaningful volunteer work must take place far away, such as building houses abroad or cleaning distant mountain trails. While those larger projects are certainly valuable, you do not need a passport or a long weekend to support your own community. Right inside your neighborhood, public libraries often look for teenagers to sort returned picture books, and local animal shelters welcome helpers who can refill water bowls and sweep quiet hallways. Even offering an hour each week to explain math homework to a younger student makes a real, lasting difference. When we stop waiting for dramatic opportunities and begin noticing small needs right outside our front door, helping others becomes a natural, joyful part of everyday life.",
+    "qs": [
+      {
+        "s": "What is the author's main argument?",
+        "c": [
+          "Teenagers should travel abroad before helping their neighbors.",
+          "Meaningful volunteer work can start with small needs right in your own neighborhood.",
+          "Public libraries never allow students to sort returned books.",
+          "Only math teachers can help younger students with homework."
+        ],
+        "a": 1,
+        "why": "멀리 떠나지 않아도 동네 도서관 정리나 보호소 돕기, 숙제 지도 같은 일상 속 작은 봉사가 충분히 의미 있다는 주장입니다."
+      },
+      {
+        "s": "Which local volunteer task is mentioned for public libraries?",
+        "c": [
+          "Sorting returned picture books",
+          "Building tall wooden bookshelves",
+          "Cooking lunch for library visitors",
+          "Painting the outside brick walls"
+        ],
+        "a": 0,
+        "why": "'public libraries often look for teenagers to sort returned picture books'에 명시되어 있습니다."
+      },
+      {
+        "s": "What happens when we start noticing small needs close to home?",
+        "c": [
+          "Helping others becomes a natural part of everyday life.",
+          "Neighbors stop visiting local parks and libraries.",
+          "Homework assignments disappear completely from school.",
+          "Weekend projects become too expensive to join."
+        ],
+        "a": 0,
+        "why": "마지막 문장 'helping others becomes a natural, joyful part of everyday life.'에 근거가 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-info",
+    "d": 2,
+    "p": "Long before electric lamps brightened city streets, travelers relied on tiny flickering candles and smoky oil lanterns that offered only dim light at night. In the late nineteenth century, inventors struggled to create a glowing bulb that would last longer than a few minutes without burning out inside its glass shell. The breakthrough finally came from carefully testing thousands of thin inner threads, called filaments, inside a sealed bulb with almost all the oxygen pumped out. Without oxygen inside the glass, the glowing thread could shine steadily for hundreds of hours instead of catching fire immediately. This steady electric light transformed daily life around the world, allowing factories, libraries, and families to read, work, and gather safely long after sunset.",
+    "qs": [
+      {
+        "s": "What is the main topic of the passage?",
+        "c": [
+          "How to make smoky oil lanterns out of glass jars",
+          "How inventing a lasting electric light bulb changed daily life",
+          "Why candles shine brighter than modern street lamps",
+          "How factories pump fresh oxygen into public libraries"
+        ],
+        "a": 1,
+        "why": "산소를 뺀 유리 전구와 필라멘트 실험을 통해 오래가는 전구가 발명되고, 일상이 변화한 과정을 설명합니다."
+      },
+      {
+        "s": "Why was almost all the oxygen pumped out of the sealed glass bulb?",
+        "c": [
+          "To make the bulb float toward the ceiling",
+          "So the glowing filament would shine steadily without catching fire",
+          "To turn the clear glass shell completely dark",
+          "To keep insects from crawling inside the wires"
+        ],
+        "a": 1,
+        "why": "'Without oxygen inside the glass, the glowing thread could shine steadily for hundreds of hours instead of catching fire immediately.'에 이유가 나와 있습니다."
+      },
+      {
+        "s": "How did steady electric light change daily life according to the passage?",
+        "c": [
+          "People went to sleep earlier every single evening.",
+          "People could read, work, and gather safely long after sunset.",
+          "Libraries stopped lending books during winter months.",
+          "Travelers began carrying larger oil lanterns indoors."
+        ],
+        "a": 1,
+        "why": "마지막 문장 'allowing factories, libraries, and families to read, work, and gather safely long after sunset.'에서 알 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "middle",
+    "tp": "r-story",
+    "d": 2,
+    "p": "While hiking along a quiet forest trail with his uncle last Saturday morning, Haru noticed a curious woodpecker tapping loudly against a tall pine tree. Haru worried the small bird might get a terrible headache from pounding its beak against hard bark over and over. His uncle handed him binoculars and explained that a woodpecker's tongue actually wraps around the back of its skull, acting like a built-in safety cushion for its brain. Moments later, the bird pulled a tiny beetle out from beneath the loose bark with its sticky tip and flew gracefully to a higher branch. Haru lowered the binoculars in amazement, realizing that nature had already engineered tiny protective helmets long before humans ever built bicycles or skateboards.",
+    "qs": [
+      {
+        "s": "Why was Haru worried when he first saw the woodpecker?",
+        "c": [
+          "He thought it might lose its way in the dark forest.",
+          "He worried it might get a headache from tapping hard bark repeatedly.",
+          "He thought the tall pine tree was about to fall over.",
+          "He feared the bird could not fly to higher branches."
+        ],
+        "a": 1,
+        "why": "'Haru worried the small bird might get a terrible headache from pounding its beak against hard bark over and over.'에 나와 있습니다."
+      },
+      {
+        "s": "What acts like a built-in safety cushion for the woodpecker's brain?",
+        "c": [
+          "Its soft tail feathers",
+          "Its tongue wrapped around the back of its skull",
+          "A thick layer of green tree moss",
+          "A tiny pile of smooth forest pebbles"
+        ],
+        "a": 1,
+        "why": "'a woodpecker's tongue actually wraps around the back of its skull, acting like a built-in safety cushion for its brain.'에 명시되어 있습니다."
+      },
+      {
+        "s": "What did the woodpecker catch beneath the loose bark?",
+        "c": [
+          "A tiny beetle",
+          "A golden acorn",
+          "A small red berry",
+          "A piece of string"
+        ],
+        "a": 0,
+        "why": "'the bird pulled a tiny beetle out from beneath the loose bark with its sticky tip'에서 확인할 수 있습니다."
+      }
+    ]
+  }
+]
