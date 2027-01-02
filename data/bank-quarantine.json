@@ -601,6 +601,15 @@
   "6d18c5eb527812fa": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
   "c7003d91ed812632": "정답 포함 보기 3개 이상이 자연스럽게 맞음",
   "325684a56e154a01": "정답 오류(the news는 단수 취급이므로 does가 맞음)",
-  "4a297ebbc0c4cf92": "초등 수준에 부적절한 민감한 표현(gay)"
+  "4a297ebbc0c4cf92": "초등 수준에 부적절한 민감한 표현(gay)",
+  "ba17cc8fb81f2f53": "중학생에게 부적절하거나 어색한 보기(lesbian) 포함",
+  "1e1de31ff6a674eb": "tried, planned, failed 모두 자연스러움",
+  "89451bc8df7f632d": "중학생에게 부적절한 표현(beer) 포함",
+  "97d5609f61969f5c": "중학생에게 부적절하거나 어색한 보기(lesbian) 포함",
+  "bc0079e5786bf371": "can, could, might, will 모두 자연스러움",
+  "673cab217a091ba9": "Can, Could, Will 모두 자연스러움",
+  "76c8e91f8802d1e5": "must, would, will, might 모두 자연스러움",
+  "a639c05b9ab31c1c": "why, when, where 모두 자연스러움",
+  "ffecee6acb2ff878": "will, should, can, may 모두 자연스러움"
  }
 }
