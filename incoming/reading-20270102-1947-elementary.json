@@ -1,0 +1,166 @@
+[
+  {
+    "lv": "elementary",
+    "tp": "r-dialog",
+    "d": 1,
+    "p": "Sora: Look at this toy robot, Minjun! It costs ten dollars, and I have eight dollars.\nMinjun: You only need two more dollars. Are you going to buy a cheaper toy instead?\nSora: No, I really want the robot. I will save my pocket money from next Monday.\nMinjun: Good idea! Waiting a week is worth it when you buy something you truly like.\nSora: Yes, and I will keep my coins safely in my blue wallet until then.",
+    "qs": [
+      {
+        "s": "How much more money does Sora need to buy the toy robot?",
+        "c": [
+          "One dollar",
+          "Two dollars",
+          "Eight dollars",
+          "Ten dollars"
+        ],
+        "a": 1,
+        "why": "로봇은 10달러이고 소라는 8달러를 가지고 있으므로 민준이가 'You only need two more dollars.'라고 말해 2달러가 더 필요합니다."
+      },
+      {
+        "s": "What does Sora plan to do instead of buying a cheaper toy?",
+        "c": [
+          "Borrow money from the store owner",
+          "Save her pocket money from next Monday",
+          "Ask Minjun to build a wooden robot",
+          "Forget about buying toys forever"
+        ],
+        "a": 1,
+        "why": "'I will save my pocket money from next Monday.'에 소라의 계획이 나와 있습니다."
+      },
+      {
+        "s": "Where will Sora keep her coins?",
+        "c": [
+          "Inside a glass jar",
+          "In her blue wallet",
+          "Under her school desk",
+          "Inside her jacket pocket"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'I will keep my coins safely in my blue wallet until then.'에 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-essay",
+    "d": 1,
+    "p": "Helping someone else does not have to be a big or expensive job. Even young students can make their neighborhood happier with small, kind actions every day. You can hold a heavy door open for a neighbor carrying groceries. You can also read a picture book aloud to a younger child or pick up litter beside the school gate. Small acts of service may look tiny at first, yet they spread warm smiles to everyone around you.",
+    "qs": [
+      {
+        "s": "What is the main idea of the passage?",
+        "c": [
+          "Only rich adults can help their neighbors.",
+          "Small, kind actions by young students can make a neighborhood happier.",
+          "Picking up litter is too hard for children.",
+          "Picture books should stay locked inside the school."
+        ],
+        "a": 1,
+        "why": "거창하거나 비싼 일이 아니어도 학생들의 작고 친절한 행동이 이웃을 더 행복하게 만든다는 글입니다."
+      },
+      {
+        "s": "Which helpful action is mentioned in the passage?",
+        "c": [
+          "Painting a neighbor's tall fence blue",
+          "Holding a heavy door open for someone carrying groceries",
+          "Washing cars along a busy street",
+          "Baking twenty loaves of bread after school"
+        ],
+        "a": 1,
+        "why": "'You can hold a heavy door open for a neighbor carrying groceries.'에 나와 있습니다."
+      },
+      {
+        "s": "What do small acts of service spread to everyone around you?",
+        "c": [
+          "Loud noises",
+          "Warm smiles",
+          "Heavy rain",
+          "Old paper bags"
+        ],
+        "a": 1,
+        "why": "마지막 문장 'yet they spread warm smiles to everyone around you.'에서 확인할 수 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-info",
+    "d": 1,
+    "p": "Zippers are clever little inventions that help us close coats, backpacks, and pencil cases in just one second. Before zippers were invented, people used tiny buttons or long strings to close their winter jackets. Fastening twenty small buttons took a long time, especially when fingers felt cold outside. Today, a zipper joins two rows of metal or plastic teeth together smoothly with one quick pull. This simple tool saves time every morning before school.",
+    "qs": [
+      {
+        "s": "What is this passage mainly about?",
+        "c": [
+          "How to sew colorful buttons on a hat",
+          "How zippers make closing clothes and bags fast and easy",
+          "Why winter jackets should be washed in cold water",
+          "How to build a wooden pencil case"
+        ],
+        "a": 1,
+        "why": "지퍼가 발명되면서 단추나 끈보다 훨씬 빠르고 쉽게 옷과 가방을 닫을 수 있게 되었다는 설명입니다."
+      },
+      {
+        "s": "What did people use to close jackets before zippers were invented?",
+        "c": [
+          "Paper clips and glue",
+          "Tiny buttons or long strings",
+          "Plastic bags and tape",
+          "Heavy metal locks"
+        ],
+        "a": 1,
+        "why": "'Before zippers were invented, people used tiny buttons or long strings to close their winter jackets.'라고 적혀 있습니다."
+      },
+      {
+        "s": "What are zipper teeth usually made of today?",
+        "c": [
+          "Glass or paper",
+          "Metal or plastic",
+          "Wood or cotton",
+          "Rubber or stone"
+        ],
+        "a": 1,
+        "why": "'joins two rows of metal or plastic teeth together smoothly'에 명시되어 있습니다."
+      }
+    ]
+  },
+  {
+    "lv": "elementary",
+    "tp": "r-story",
+    "d": 1,
+    "p": "One chilly morning, Yujin walked past the quiet pond near her house and heard a soft splash. Three tiny ducklings were paddling carefully behind their mother through the clear water. Suddenly, one little duckling drifted too close to a pile of floating sticks and looked confused. Its mother turned around quickly, gave two gentle quacks, and guided it back beside its brothers. Yujin smiled warmly as the whole family glided safely toward the sunny bank.",
+    "qs": [
+      {
+        "s": "What is the best title for the story?",
+        "c": [
+          "Fishing in a Deep River",
+          "A Mother Duck Helps Her Duckling",
+          "Collecting Sticks in the Snow",
+          "Walking to School in the Rain"
+        ],
+        "a": 1,
+        "why": "어미 오리가 떠내려간 새끼 오리를 부드러운 울음소리로 이끌어 가족 곁으로 안전하게 데려온 이야기입니다."
+      },
+      {
+        "s": "What happened to one little duckling?",
+        "c": [
+          "It flew over the tall trees.",
+          "It drifted too close to a pile of floating sticks.",
+          "It fell asleep on the sunny bank.",
+          "It chased a big red fish."
+        ],
+        "a": 1,
+        "why": "'one little duckling drifted too close to a pile of floating sticks and looked confused.'에 나와 있습니다."
+      },
+      {
+        "s": "How did the mother duck help the confused duckling?",
+        "c": [
+          "She gave two gentle quacks and guided it back.",
+          "She hid behind the sticks and waited for night.",
+          "She pushed the sticks out of the pond.",
+          "She called Yujin to carry the duckling."
+        ],
+        "a": 0,
+        "why": "'Its mother turned around quickly, gave two gentle quacks, and guided it back beside its brothers.'에 근거가 있습니다."
+      }
+    ]
+  }
+]
